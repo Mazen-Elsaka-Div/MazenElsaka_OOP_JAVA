@@ -1,0 +1,550 @@
+{
+  "course": "Object Oriented Programming - Java",
+  "lecture": {
+    "id": "lecture_9",
+    "title": "Class Relationships: Association, Aggregation, Composition and Abstraction",
+    "questions": [
+      {
+        "id": "L9_MCQ_C_001",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "Which relationship type is described as 'is-a'?",
+        "options": {
+          "a": "Association",
+          "b": "Composition",
+          "c": "Aggregation",
+          "d": "Inheritance"
+        },
+        "answer": "d",
+        "explanation": "Inheritance = 'is-a'. Car IS-A Vehicle. The other three (Association, Aggregation, Composition) are all forms of 'has-a' relationships."
+      },
+      {
+        "id": "L9_MCQ_C_002",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is a Reference in Java?",
+        "options": {
+          "a": "A copy of an object's data",
+          "b": "A variable that stores the memory address of an object and points to it",
+          "c": "A method that returns an object",
+          "d": "A keyword used to inherit classes"
+        },
+        "answer": "b",
+        "explanation": "A reference is a variable that stores the MEMORY ADDRESS of an object. It points to the object. Example: Car myCar = new Car('Toyota') — myCar is the reference, new Car() is the object."
+      },
+      {
+        "id": "L9_MCQ_C_003",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is Association in Java OOP?",
+        "options": {
+          "a": "When a class creates another class inside itself",
+          "b": "When a child class inherits from a parent class",
+          "c": "A relationship where one class uses or knows about another class, and both can exist independently",
+          "d": "When a part cannot exist without the whole"
+        },
+        "answer": "c",
+        "explanation": "Association = Uses-A. One class uses another. Both exist completely independently. Neither owns the other. Example: Driver uses Car."
+      },
+      {
+        "id": "L9_MCQ_C_004",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is the simple meaning of Aggregation?",
+        "options": {
+          "a": "Uses-A",
+          "b": "Is-A",
+          "c": "Part-Of",
+          "d": "Has-A (weak ownership — parts can exist without the whole)"
+        },
+        "answer": "d",
+        "explanation": "Aggregation = Has-A (weak). The whole contains parts, but parts can exist independently. Example: Garage has Cars — destroy the garage, cars still exist."
+      },
+      {
+        "id": "L9_MCQ_C_005",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is the KEY characteristic of Composition?",
+        "options": {
+          "a": "The part can exist independently of the whole",
+          "b": "The part is passed from outside the class",
+          "c": "The part is created INSIDE the whole and cannot exist without it",
+          "d": "There is no ownership between classes"
+        },
+        "answer": "c",
+        "explanation": "Composition = strong Has-A / Part-Of. The part is created INSIDE the whole using 'new'. If the whole is destroyed, the part is destroyed too. Example: Car owns Engine."
+      },
+      {
+        "id": "L9_MCQ_C_006",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "In Aggregation, where do the parts come from?",
+        "options": {
+          "a": "Created inside the class with new",
+          "b": "Passed in from OUTSIDE the class",
+          "c": "Inherited from the parent class",
+          "d": "Generated randomly"
+        },
+        "answer": "b",
+        "explanation": "In Aggregation, parts come from OUTSIDE — passed as parameters. The Garage doesn't create Cars; Cars are created outside and added to the Garage."
+      },
+      {
+        "id": "L9_MCQ_C_007",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is the code pattern for Composition?",
+        "options": {
+          "a": "Part[] parts — array with parts added from outside",
+          "b": "Private Part part — part created INSIDE with new in the constructor",
+          "c": "Public Part part — part set from outside with a setter",
+          "d": "static Part part — shared across all objects"
+        },
+        "answer": "b",
+        "explanation": "Composition pattern: private Part part; inside constructor: this.part = new Part(); The new keyword INSIDE the constructor is the key identifier of Composition."
+      },
+      {
+        "id": "L9_MCQ_C_008",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What does Abstraction mean in OOP?",
+        "options": {
+          "a": "Hiding data fields using private keyword",
+          "b": "Creating objects from a class",
+          "c": "Hiding complex implementation details and exposing only essential features — show WHAT, hide HOW",
+          "d": "Inheriting methods from a parent class"
+        },
+        "answer": "c",
+        "explanation": "Abstraction = Show WHAT an object does, hide HOW it does it. The user sees a simple interface without knowing the complex internal logic."
+      },
+      {
+        "id": "L9_MCQ_C_009",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "In the bad code (no abstraction) example from the lecture, what problem does the user face?",
+        "options": {
+          "a": "The code doesn't compile",
+          "b": "User must call 4 methods manually in the correct order and knows all internal steps",
+          "c": "The car object cannot be created",
+          "d": "The methods are private"
+        },
+        "answer": "b",
+        "explanation": "Without abstraction: user must call startEngine(), checkFuel(), engageGear(), releaseBrake() in order. Must know internal implementation. Easy to forget a step."
+      },
+      {
+        "id": "L9_MCQ_C_010",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "How is Abstraction achieved in the good code example from the lecture?",
+        "options": {
+          "a": "By making all methods public",
+          "b": "By making internal methods private and exposing ONE simple public method",
+          "c": "By using static methods",
+          "d": "By using inheritance"
+        },
+        "answer": "b",
+        "explanation": "Internal steps (startEngine, checkFuel, etc.) are made PRIVATE. One simple public drive() method wraps them all. User calls only drive()."
+      },
+      {
+        "id": "L9_MCQ_C_011",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What does UML stand for?",
+        "options": {
+          "a": "Universal Machine Language",
+          "b": "Unified Modeling Language",
+          "c": "Unified Method Library",
+          "d": "Universal Modeling Logic"
+        },
+        "answer": "b",
+        "explanation": "UML = Unified Modeling Language. A standard set of diagrams used by developers to design, visualize, and document software systems."
+      },
+      {
+        "id": "L9_MCQ_C_012",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "Which tool mentioned in the lecture can auto-generate code from UML diagrams?",
+        "options": {
+          "a": "Eclipse",
+          "b": "IntelliJ IDEA",
+          "c": "Sparx Systems Enterprise Architect",
+          "d": "NetBeans"
+        },
+        "answer": "c",
+        "explanation": "The lecture specifically mentions Sparx Systems Enterprise Architect as a tool that can automatically generate corresponding code when a UML diagram is built correctly."
+      },
+      {
+        "id": "L9_MCQ_C_013",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What is the code pattern difference between Association and Aggregation?",
+        "options": {
+          "a": "Association uses inheritance; Aggregation uses composition",
+          "b": "Association uses a single reference with object from outside; Aggregation uses an array/collection with objects from outside",
+          "c": "Association creates objects inside; Aggregation creates objects outside",
+          "d": "They have identical code patterns"
+        },
+        "answer": "b",
+        "explanation": "Association: single reference (private Car car), set from outside. Aggregation: array/collection (private Car[] cars), parts added from outside. Key difference: single vs collection."
+      },
+      {
+        "id": "L9_MCQ_C_014",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What happens to the parts in Aggregation when the whole is destroyed?",
+        "options": {
+          "a": "Parts are destroyed immediately",
+          "b": "Parts still exist independently — they outlive the whole",
+          "c": "Parts become null",
+          "d": "Parts are transferred to another object automatically"
+        },
+        "answer": "b",
+        "explanation": "In Aggregation, parts can outlive the whole. The lecture example: garage = null (destroyed), but car1 and car2 still exist and can be accessed."
+      },
+      {
+        "id": "L9_MCQ_C_015",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What is the difference between Encapsulation and Abstraction?",
+        "options": {
+          "a": "They are the same concept",
+          "b": "Encapsulation hides DATA (fields) using private + getters/setters; Abstraction hides COMPLEXITY (implementation) using private methods + simple public interface",
+          "c": "Encapsulation uses inheritance; Abstraction uses interfaces",
+          "d": "Abstraction hides fields; Encapsulation hides methods"
+        },
+        "answer": "b",
+        "explanation": "Encapsulation = hiding DATA (private fields, controlled by getters/setters). Abstraction = hiding COMPLEXITY (private internal methods, simple public method exposed to user)."
+      },
+      {
+        "id": "L9_MCQ_C_016",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "In Composition, the part cannot exist without the whole. Which code element proves this?",
+        "options": {
+          "a": "The part field is declared public",
+          "b": "The part object is created using 'new' INSIDE the whole's constructor",
+          "c": "The part is passed as a parameter to the constructor",
+          "d": "The part is stored in an array"
+        },
+        "answer": "b",
+        "explanation": "In Composition: this.engine = new Engine() is written INSIDE the Car constructor. The Engine is born with the Car and has no independent existence."
+      },
+      {
+        "id": "L9_MCQ_C_017",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "Which relationship has the strongest ownership?",
+        "options": {
+          "a": "Association",
+          "b": "Aggregation",
+          "c": "Composition",
+          "d": "Inheritance"
+        },
+        "answer": "c",
+        "explanation": "Ownership strength: Association (none) < Aggregation (weak) < Composition (strongest). In Composition the part literally cannot exist without the whole."
+      },
+      {
+        "id": "L9_MCQ_C_018",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What is the lifespan difference between Association and Aggregation?",
+        "options": {
+          "a": "They have the same lifespan behavior",
+          "b": "In Association objects have different lifecycles; in Aggregation the part outlives the whole",
+          "c": "In Association the part outlives the whole; in Aggregation they have the same lifecycle",
+          "d": "Both always die at the same time"
+        },
+        "answer": "b",
+        "explanation": "Association: completely different lifecycles, no dependency. Aggregation: part outlives whole — if garage is destroyed, cars survive. This is a key distinction in the lecture's comparison table."
+      },
+      {
+        "id": "L9_MCQ_C_019",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "All three relationships (Association, Aggregation, Composition) share what common mechanism in code?",
+        "options": {
+          "a": "They all use the extends keyword",
+          "b": "They all use a reference variable in one class that points to another class",
+          "c": "They all create objects inside the constructor",
+          "d": "They all use arrays"
+        },
+        "answer": "b",
+        "explanation": "All three use REFERENCES. The difference is how and where the referenced object is created and whether parts can live independently."
+      },
+      {
+        "id": "L9_MCQ_C_020",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "Which of the following is the correct relationship type for: 'A University has Departments, but if the University closes, the Departments cease to exist'?",
+        "options": {
+          "a": "Association",
+          "b": "Aggregation",
+          "c": "Inheritance",
+          "d": "Composition"
+        },
+        "answer": "d",
+        "explanation": "Composition: parts die with the whole. If University is destroyed, Departments cannot exist independently. This matches Composition's 'part-of' strong ownership."
+      },
+      {
+        "id": "L9_MCQ_C_021",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "Which relationship is 'A School has Students, but if the School closes, Students still exist'?",
+        "options": {
+          "a": "Composition",
+          "b": "Association",
+          "c": "Aggregation",
+          "d": "Inheritance"
+        },
+        "answer": "c",
+        "explanation": "Aggregation: whole has parts, but parts survive the whole. Students exist independently of the School. If School closes (destroyed), Students still exist."
+      },
+      {
+        "id": "L9_MCQ_C_022",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "Which relationship is 'A Teacher uses a Projector in class, but neither owns the other'?",
+        "options": {
+          "a": "Aggregation",
+          "b": "Composition",
+          "c": "Inheritance",
+          "d": "Association"
+        },
+        "answer": "d",
+        "explanation": "Association: one uses or knows about the other, both are completely independent, no ownership. Teacher and Projector can both exist without each other."
+      },
+      {
+        "id": "L9_MCQ_O_001",
+        "type": "mcq_output",
+        "difficulty": "easy",
+        "question": "What is the output?\n\nclass Car {\n    private String model;\n    public Car(String model) { this.model = model; }\n    public String getModel() { return model; }\n}\nclass Driver {\n    private String name;\n    private Car car;\n    public Driver(String name) { this.name = name; }\n    public void assignCar(Car car) { this.car = car; }\n    public void drive() {\n        if (car != null)\n            System.out.println(name + \" drives \" + car.getModel());\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car toyota = new Car(\"Toyota\");\n        Driver ahmed = new Driver(\"Ahmed\");\n        ahmed.assignCar(toyota);\n        ahmed.drive();\n    }\n}",
+        "options": {
+          "a": "Toyota drives Ahmed",
+          "b": "Ahmed drives Toyota",
+          "c": "null",
+          "d": "Compile error"
+        },
+        "answer": "b",
+        "explanation": "ahmed.drive() checks car != null (true), prints name + ' drives ' + car.getModel() = 'Ahmed drives Toyota'."
+      },
+      {
+        "id": "L9_MCQ_O_002",
+        "type": "mcq_output",
+        "difficulty": "easy",
+        "question": "What is the output?\n\nclass Car {\n    private String model;\n    public Car(String model) { this.model = model; }\n    public String getModel() { return model; }\n}\nclass Driver {\n    private String name;\n    private Car car;\n    public Driver(String name) { this.name = name; }\n    public void assignCar(Car car) { this.car = car; }\n    public void drive() {\n        if (car != null)\n            System.out.println(name + \" drives \" + car.getModel());\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car toyota = new Car(\"Toyota\");\n        Driver ahmed = new Driver(\"Ahmed\");\n        ahmed.assignCar(toyota);\n        ahmed.assignCar(null);\n        ahmed.drive();\n        System.out.println(\"Car: \" + toyota.getModel());\n    }\n}",
+        "options": {
+          "a": "Ahmed drives Toyota\nCar: Toyota",
+          "b": "Car: Toyota",
+          "c": "Ahmed drives Toyota\nCar: null",
+          "d": "null\nCar: Toyota"
+        },
+        "answer": "b",
+        "explanation": "car is set to null, so drive() prints nothing (car == null check fails). toyota still exists independently. Output: Car: Toyota."
+      },
+      {
+        "id": "L9_MCQ_O_003",
+        "type": "mcq_output",
+        "difficulty": "easy",
+        "question": "What is the output?\n\nclass Engine {\n    String type;\n    Engine(String type) {\n        this.type = type;\n        System.out.println(\"Engine: \" + type);\n    }\n}\nclass Car {\n    Engine engine;\n    Car(String engineType) {\n        this.engine = new Engine(engineType);\n        System.out.println(\"Car ready\");\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car(\"V6\");\n    }\n}",
+        "options": {
+          "a": "Car ready\nEngine: V6",
+          "b": "Engine: V6",
+          "c": "Car ready",
+          "d": "Engine: V6\nCar ready"
+        },
+        "answer": "d",
+        "explanation": "Inside Car constructor, new Engine('V6') is called first — prints 'Engine: V6'. Then the next line prints 'Car ready'. Order: Engine first, then Car."
+      },
+      {
+        "id": "L9_MCQ_O_004",
+        "type": "mcq_output",
+        "difficulty": "easy",
+        "question": "What is the output?\n\nclass Car {\n    private String model;\n    public Car(String model) { this.model = model; }\n    public String getModel() { return model; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car car1 = new Car(\"Toyota\");\n        Car car2 = new Car(\"Honda\");\n        car1 = null;\n        System.out.println(car2.getModel());\n    }\n}",
+        "options": {
+          "a": "Toyota",
+          "b": "null",
+          "c": "Honda",
+          "d": "Compile error"
+        },
+        "answer": "c",
+        "explanation": "car1 is set to null but car2 is independent. car2.getModel() returns 'Honda'. This shows independence — setting one reference to null doesn't affect other objects."
+      },
+      {
+        "id": "L9_MCQ_O_005",
+        "type": "mcq_output",
+        "difficulty": "easy",
+        "question": "What is the output of the GOOD abstraction code?\n\nclass Car {\n    private void startEngine()  { System.out.println(\"Engine started\"); }\n    private void checkFuel()    { System.out.println(\"Fuel OK\"); }\n    private void engageGear()   { System.out.println(\"Gear engaged\"); }\n    private void releaseBrake() { System.out.println(\"Brake released\"); }\n    public void drive() {\n        startEngine();\n        checkFuel();\n        engageGear();\n        releaseBrake();\n        System.out.println(\"Car is moving\");\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car myCar = new Car();\n        myCar.drive();\n    }\n}",
+        "options": {
+          "a": "Car is moving",
+          "b": "Engine started\nFuel OK\nGear engaged\nBrake released\nCar is moving",
+          "c": "Compile error — private methods can't be called",
+          "d": "Engine started\nCar is moving"
+        },
+        "answer": "b",
+        "explanation": "drive() calls all 4 private methods in order. Private methods ARE accessible within the same class. All 5 lines print in sequence."
+      },
+      {
+        "id": "L9_MCQ_O_006",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Car {\n    private String model;\n    public Car(String model) { this.model = model; }\n    public String getModel() { return model; }\n}\nclass Garage {\n    private Car[] cars;\n    private int count;\n    public Garage(int capacity) {\n        this.cars = new Car[capacity];\n        this.count = 0;\n    }\n    public void addCar(Car car) {\n        if (count < cars.length) cars[count++] = car;\n    }\n    public int getCount() { return count; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c1 = new Car(\"Toyota\");\n        Car c2 = new Car(\"Honda\");\n        Garage g = new Garage(5);\n        g.addCar(c1);\n        g.addCar(c2);\n        g = null;\n        System.out.println(c1.getModel() + \" \" + c2.getModel());\n    }\n}",
+        "options": {
+          "a": "null null",
+          "b": "Toyota Honda",
+          "c": "NullPointerException",
+          "d": "Compile error"
+        },
+        "answer": "b",
+        "explanation": "This is Aggregation. g = null destroys the Garage reference, but c1 and c2 are independent — they still exist in memory. Output: Toyota Honda."
+      },
+      {
+        "id": "L9_MCQ_O_007",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Engine {\n    String type;\n    Engine(String t) {\n        type = t;\n        System.out.println(\"Engine \" + t + \" born\");\n    }\n}\nclass Car {\n    Engine e1, e2;\n    Car() {\n        e1 = new Engine(\"V6\");\n        e2 = new Engine(\"V8\");\n        System.out.println(\"Car born\");\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car();\n    }\n}",
+        "options": {
+          "a": "Car born\nEngine V6 born\nEngine V8 born",
+          "b": "Engine V6 born\nEngine V8 born\nCar born",
+          "c": "Engine V8 born\nEngine V6 born\nCar born",
+          "d": "Car born"
+        },
+        "answer": "b",
+        "explanation": "Inside Car constructor: e1 = new Engine('V6') runs first → prints 'Engine V6 born'. Then e2 = new Engine('V8') → 'Engine V8 born'. Then 'Car born'. Top to bottom order."
+      },
+      {
+        "id": "L9_MCQ_O_008",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Car {\n    private String model;\n    public Car(String model) { this.model = model; }\n    public String getModel() { return model; }\n}\nclass Driver {\n    private Car car;\n    public Driver() { }\n    public void setCar(Car car) { this.car = car; }\n    public void drive() {\n        if (car != null)\n            System.out.println(\"Driving \" + car.getModel());\n        else\n            System.out.println(\"No car assigned\");\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Driver d = new Driver();\n        d.drive();\n        Car c = new Car(\"BMW\");\n        d.setCar(c);\n        d.drive();\n    }\n}",
+        "options": {
+          "a": "Driving BMW\nNo car assigned",
+          "b": "No car assigned\nNo car assigned",
+          "c": "No car assigned\nDriving BMW",
+          "d": "Compile error"
+        },
+        "answer": "c",
+        "explanation": "First drive(): car is null → 'No car assigned'. Then setCar(c) assigns BMW. Second drive(): car != null → 'Driving BMW'. Output in order."
+      },
+      {
+        "id": "L9_MCQ_O_009",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Wheel {\n    int size;\n    Wheel(int size) { this.size = size; }\n}\nclass Car {\n    Wheel[] wheels;\n    Car() {\n        wheels = new Wheel[4];\n        for (int i = 0; i < 4; i++)\n            wheels[i] = new Wheel(18);\n        System.out.println(\"Car with \" + wheels.length + \" wheels created\");\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car();\n        System.out.println(\"Wheel size: \" + c.wheels[0].size);\n    }\n}",
+        "options": {
+          "a": "Compile error",
+          "b": "Car with 4 wheels created\nWheel size: 18",
+          "c": "Car with 4 wheels created",
+          "d": "Wheel size: 18\nCar with 4 wheels created"
+        },
+        "answer": "b",
+        "explanation": "Car constructor creates 4 Wheel objects internally (Composition) and prints 'Car with 4 wheels created'. Then c.wheels[0].size accesses the first wheel's size = 18."
+      },
+      {
+        "id": "L9_MCQ_O_010",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Car {\n    private void step1() { System.out.println(\"Step1\"); }\n    private void step2() { System.out.println(\"Step2\"); }\n    public void run() { step1(); step2(); System.out.println(\"Done\"); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car();\n        c.step1();\n    }\n}",
+        "options": {
+          "a": "Step1",
+          "b": "Step1\nStep2\nDone",
+          "c": "Compile error — step1() is private, cannot be called from Main",
+          "d": "Nothing"
+        },
+        "answer": "c",
+        "explanation": "step1() is private — only accessible within Car. Calling c.step1() from Main causes a compile error. This is Abstraction in action: private methods are hidden from outside."
+      },
+      {
+        "id": "L9_MCQ_O_011",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Car {\n    private String model;\n    public Car(String model) { this.model = model; }\n    public String getModel() { return model; }\n}\nclass Garage {\n    private Car[] cars = new Car[3];\n    private int count = 0;\n    public void add(Car c) { cars[count++] = c; }\n    public String getFirst() { return cars[0].getModel(); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car(\"Kia\");\n        Garage g = new Garage();\n        g.add(c);\n        c = null;\n        System.out.println(g.getFirst());\n    }\n}",
+        "options": {
+          "a": "null",
+          "b": "Kia",
+          "c": "NullPointerException",
+          "d": "Compile error"
+        },
+        "answer": "b",
+        "explanation": "c = null only nulls the local reference c. The Garage's cars[0] still points to the same Car object in memory. getFirst() returns 'Kia' — the object still exists."
+      },
+      {
+        "id": "L9_MCQ_O_012",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Engine {\n    String type;\n    Engine(String type) { this.type = type; }\n    void start() { System.out.println(type + \" running\"); }\n}\nclass Car {\n    private Engine engine;\n    Car(String t) { this.engine = new Engine(t); }\n    void start() { engine.start(); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car car = new Car(\"V8\");\n        car.start();\n        car = null;\n        System.out.println(\"Car gone\");\n    }\n}",
+        "options": {
+          "a": "V8 running\nCar gone",
+          "b": "Car gone\nV8 running",
+          "c": "V8 running",
+          "d": "NullPointerException"
+        },
+        "answer": "a",
+        "explanation": "car.start() calls engine.start() → 'V8 running'. Then car=null (sets reference to null). Then prints 'Car gone'. No error since we don't use car after null."
+      },
+      {
+        "id": "L9_MCQ_E_001",
+        "type": "mcq_error",
+        "difficulty": "easy",
+        "question": "What is the error in this code trying to use Composition?\n\nclass Car {\n    Engine engine;\n    Car() { }\n}\nclass Engine {\n    String type;\n    Engine(String t) { this.type = t; }\n}",
+        "options": {
+          "a": "Engine class has wrong syntax",
+          "b": "The Car constructor does not create the Engine — engine is null (not initialized). True Composition requires new Engine() INSIDE the Car constructor",
+          "c": "Car cannot have an Engine field",
+          "d": "Nothing is wrong"
+        },
+        "answer": "b",
+        "explanation": "For Composition, the part must be created INSIDE the constructor: this.engine = new Engine('V6'). Without it, engine is null. This is not Composition — it's just an uninitialized reference."
+      },
+      {
+        "id": "L9_MCQ_E_002",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "What is the error?\n\nclass Car {\n    private void startEngine() { System.out.println(\"Engine started\"); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car();\n        c.startEngine();\n    }\n}",
+        "options": {
+          "a": "Car class has no constructor",
+          "b": "startEngine() is private — cannot be accessed from outside the Car class",
+          "c": "startEngine() should be static",
+          "d": "Nothing is wrong"
+        },
+        "answer": "b",
+        "explanation": "startEngine() is private — accessible ONLY within Car. Calling it from Main causes: 'startEngine() has private access in Car' compile error. This is Abstraction — implementation is hidden."
+      },
+      {
+        "id": "L9_MCQ_E_003",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "A student wrote this claiming it is Composition. What is wrong?\n\nclass Library {\n    private Book[] books;\n    private int count;\n    Library(int size) {\n        books = new Book[size];\n        count = 0;\n    }\n    void addBook(Book b) { books[count++] = b; }\n}",
+        "options": {
+          "a": "Library cannot have an array",
+          "b": "This is actually Aggregation not Composition — Book objects are passed from OUTSIDE via addBook(). Composition requires creating Book objects INSIDE Library",
+          "c": "Books array is wrong data type",
+          "d": "Nothing is wrong — this is correct Composition"
+        },
+        "answer": "b",
+        "explanation": "Books are passed from OUTSIDE as parameters (addBook(Book b)). This is AGGREGATION. For Composition, books must be created inside: books[i] = new Book(title) inside the Library constructor."
+      },
+      {
+        "id": "L9_MCQ_E_004",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "What is conceptually wrong here?\n\nclass Department {\n    private String name;\n    Department(String n) { this.name = n; }\n}\nclass University {\n    private Department dept;\n    University(Department d) { this.dept = d; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Department d = new Department(\"CS\");\n        University u = new University(d);\n        u = null;\n        System.out.println(d.name);\n    }\n}",
+        "options": {
+          "a": "University cannot have a Department",
+          "b": "d.name is private — compile error",
+          "c": "This claims to be Composition but is actually Aggregation — Department exists independently and is passed from outside. Real Composition would create Dept inside University",
+          "d": "Nothing is wrong"
+        },
+        "answer": "b",
+        "explanation": "Two issues: (1) d.name is private — compile error from Main. (2) Conceptually this is Aggregation not Composition — Department is created outside and passed in. Real Composition: this.dept = new Department('CS') inside University."
+      },
+      {
+        "id": "L9_CODE_001",
+        "type": "code_write",
+        "difficulty": "easy",
+        "question": "Write a complete Java program demonstrating an Association relationship between a 'Pen' class and a 'Writer' class. The 'Pen' class should have a private field 'ink' (String) with a getter. The 'Writer' class should cleanly accept and use the Pen from the outside.",
+        "options": null,
+        "answer": "class Pen {\n    private String ink;\n    public Pen(String ink) { this.ink = ink; }\n    public String getInk() { return ink; }\n}\nclass Writer {\n    private String name;\n    public Writer(String name) { this.name = name; }\n    public void writeWith(Pen pen) {\n        System.out.println(name + \" is writing with \" + pen.getInk() + \" ink.\");\n    }\n}",
+        "explanation": "This shows Association because the Writer uses the Pen dynamically without lifecycle or ownership constraints."
+      }
+    ]
+  }
+}

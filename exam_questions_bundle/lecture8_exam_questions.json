@@ -1,0 +1,870 @@
+{
+  "course": "Object Oriented Programming - Java",
+  "lecture": {
+    "id": "lecture_8",
+    "title": "OOP Fundamentals: Modifiers, Encapsulation, Constructors, Inheritance, Polymorphism",
+    "questions": [
+      {
+        "id": "L8_MCQ_C_001",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What are the two categories of modifiers in Java?",
+        "options": {
+          "a": "Static modifiers and dynamic modifiers",
+          "b": "Access modifiers and non-access modifiers",
+          "c": "Public modifiers and private modifiers",
+          "d": "Class modifiers and method modifiers"
+        },
+        "answer": "b",
+        "explanation": "Two categories: (1) Access Modifiers \u2014 control visibility (public, protected, private, default). (2) Non-Access Modifiers \u2014 control other properties (static, final, abstract)."
+      },
+      {
+        "id": "L8_MCQ_C_002",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What does the 'final' keyword do when applied to a variable?",
+        "options": {
+          "a": "Makes the variable static",
+          "b": "The variable cannot be reassigned after initialization",
+          "c": "The variable is only accessible within the same class",
+          "d": "The variable is shared across all objects"
+        },
+        "answer": "b",
+        "explanation": "final on a variable means its value cannot be changed after it is set. Trying to reassign it causes a compile error."
+      },
+      {
+        "id": "L8_MCQ_C_003",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What does the 'static' modifier mean for a method?",
+        "options": {
+          "a": "The method can only be used once",
+          "b": "The method belongs to the class itself, not to instances (objects)",
+          "c": "The method cannot be overridden",
+          "d": "The method is private"
+        },
+        "answer": "b",
+        "explanation": "static means the method belongs to the CLASS, not to any specific object. It can be called without creating an object: ClassName.method()."
+      },
+      {
+        "id": "L8_MCQ_C_004",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "Which access modifier allows access ONLY from within the same class?",
+        "options": {
+          "a": "public",
+          "b": "protected",
+          "c": "default",
+          "d": "private"
+        },
+        "answer": "d",
+        "explanation": "private restricts access to the same class only. It is the most restrictive access modifier."
+      },
+      {
+        "id": "L8_MCQ_C_005",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is the Golden Rule for access modifiers in OOP?",
+        "options": {
+          "a": "All attributes and methods should be public",
+          "b": "All attributes and methods should be private",
+          "c": "Attributes should be private; methods that others need should be public",
+          "d": "Attributes should be public; methods should be private"
+        },
+        "answer": "c",
+        "explanation": "The Golden Rule: Attributes (data) should be PRIVATE to hide them. Methods that outside code needs should be PUBLIC to allow controlled access."
+      },
+      {
+        "id": "L8_MCQ_C_006",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is a Getter method?",
+        "options": {
+          "a": "A method that deletes a private variable",
+          "b": "A public method that allows outside code to READ a private variable",
+          "c": "A private method that modifies a variable",
+          "d": "A method that creates new objects"
+        },
+        "answer": "b",
+        "explanation": "A getter is a public method used to READ (return) the value of a private variable. Naming: getFieldName(), no parameters, return type matches field type."
+      },
+      {
+        "id": "L8_MCQ_C_007",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is the return type of a Setter method?",
+        "options": {
+          "a": "Same type as the field",
+          "b": "boolean",
+          "c": "String",
+          "d": "void"
+        },
+        "answer": "d",
+        "explanation": "Setters always have return type void \u2014 they set a value but return nothing. They take one parameter of the field type."
+      },
+      {
+        "id": "L8_MCQ_C_008",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What does the 'this' keyword refer to?",
+        "options": {
+          "a": "The parent class",
+          "b": "The current object (instance) whose method is being called",
+          "c": "The next object to be created",
+          "d": "The class itself (static context)"
+        },
+        "answer": "b",
+        "explanation": "this is a reference to the CURRENT OBJECT \u2014 the specific instance on which the method is being called. Used to distinguish between field and parameter when names are the same."
+      },
+      {
+        "id": "L8_MCQ_C_009",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is Encapsulation?",
+        "options": {
+          "a": "The ability of a class to inherit from another class",
+          "b": "Having one method name with multiple implementations",
+          "c": "Grouping data and methods together, hiding data from outside, and providing controlled access through public methods",
+          "d": "Creating objects from a class"
+        },
+        "answer": "c",
+        "explanation": "Encapsulation: (1) Data and methods grouped in a class, (2) data is HIDDEN (private), (3) controlled access through public getters/setters with validation."
+      },
+      {
+        "id": "L8_MCQ_C_010",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is a Constructor in Java?",
+        "options": {
+          "a": "A method that destroys an object",
+          "b": "A special method with the same name as the class, no return type, called automatically when 'new' is used",
+          "c": "A static method that creates class variables",
+          "d": "A method that must return void"
+        },
+        "answer": "b",
+        "explanation": "Constructor: same name as class, NO return type (not even void), automatically called when 'new' is used, used to initialize the object."
+      },
+      {
+        "id": "L8_MCQ_C_011",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is Inheritance in Java?",
+        "options": {
+          "a": "When an object calls another object's method",
+          "b": "When a child class receives attributes and methods from a parent class",
+          "c": "When a method is defined multiple times",
+          "d": "When a class has private fields"
+        },
+        "answer": "b",
+        "explanation": "Inheritance: a child class (subclass) inherits attributes and methods from a parent class (superclass) using the 'extends' keyword."
+      },
+      {
+        "id": "L8_MCQ_C_012",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "Which keyword is used to inherit from a class in Java?",
+        "options": {
+          "a": "implements",
+          "b": "inherits",
+          "c": "super",
+          "d": "extends"
+        },
+        "answer": "d",
+        "explanation": "The 'extends' keyword is used for inheritance: class Car extends Vehicle means Car is a child of Vehicle."
+      },
+      {
+        "id": "L8_MCQ_C_013",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is Method Overriding?",
+        "options": {
+          "a": "Defining multiple methods with the same name in the same class",
+          "b": "When a subclass provides its own implementation of a method already defined in the parent class",
+          "c": "Calling a parent method from a child class",
+          "d": "Making a method static"
+        },
+        "answer": "b",
+        "explanation": "Overriding: child class provides its OWN implementation of a parent method. Same name, same parameters, same return type \u2014 but different body."
+      },
+      {
+        "id": "L8_MCQ_C_014",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is the simple definition of Polymorphism?",
+        "options": {
+          "a": "One class, many objects",
+          "b": "One name, many forms",
+          "c": "One object, many classes",
+          "d": "Many names, one form"
+        },
+        "answer": "b",
+        "explanation": "Polymorphism = One name, many forms. A single method name can have multiple implementations (overloading) or multiple behaviors (overriding)."
+      },
+      {
+        "id": "L8_MCQ_C_015",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What does 'protected' access modifier allow?",
+        "options": {
+          "a": "Access from every class anywhere",
+          "b": "Access from same class only",
+          "c": "Access from same package and subclasses",
+          "d": "Access from same package only"
+        },
+        "answer": "c",
+        "explanation": "protected allows access from: (1) the same package, AND (2) subclasses (child classes), even if in a different package."
+      },
+      {
+        "id": "L8_MCQ_C_016",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What is the correct getter name for a private field called 'maxSpeed'?",
+        "options": {
+          "a": "getmaxspeed()",
+          "b": "MaxSpeed()",
+          "c": "getMaxSpeed()",
+          "d": "get_max_speed()"
+        },
+        "answer": "c",
+        "explanation": "Getter naming convention: 'get' + field name with FIRST LETTER CAPITALIZED. maxSpeed \u2192 getMaxSpeed(). No parameters, return type matches field."
+      },
+      {
+        "id": "L8_MCQ_C_017",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What happens when you define ONLY a parameterized constructor and no default constructor?",
+        "options": {
+          "a": "Java automatically provides both constructors",
+          "b": "The default constructor still works",
+          "c": "Calling new ClassName() with no arguments causes a compile error",
+          "d": "Nothing changes"
+        },
+        "answer": "c",
+        "explanation": "Java ONLY provides an implicit default constructor when NO constructor is defined. Once you define any constructor, the implicit default is gone. Calling new Vehicle() would fail if only parameterized constructor exists."
+      },
+      {
+        "id": "L8_MCQ_C_018",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What is the difference between this. and this() in Java?",
+        "options": {
+          "a": "They are identical \u2014 both refer to current object",
+          "b": "this. refers to an instance field of the current object; this() calls another constructor in the same class",
+          "c": "this. calls parent constructor; this() calls current constructor",
+          "d": "this. is for static methods; this() is for instance methods"
+        },
+        "answer": "b",
+        "explanation": "this.name = refers to the FIELD of the current object. this('arg') = calls ANOTHER CONSTRUCTOR in the same class (constructor chaining). Very different uses!"
+      },
+      {
+        "id": "L8_MCQ_C_019",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What are the rules for Method Overriding? Select the correct complete list.",
+        "options": {
+          "a": "Same name, different parameters, any return type",
+          "b": "Same name, same parameters, same return type \u2014 cannot override final or static methods",
+          "c": "Same name, same parameters, different return type",
+          "d": "Different name, same parameters, same return type"
+        },
+        "answer": "b",
+        "explanation": "Override rules: (1) same method name, (2) same parameters, (3) same return type, (4) CANNOT override final methods, (5) CANNOT override static methods."
+      },
+      {
+        "id": "L8_MCQ_C_020",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What is the difference between Compile-time polymorphism and Runtime polymorphism?",
+        "options": {
+          "a": "Compile-time is overriding; Runtime is overloading",
+          "b": "Compile-time is overloading (decided at compile); Runtime is overriding (decided when program runs)",
+          "c": "They are the same thing",
+          "d": "Compile-time uses inheritance; Runtime uses interfaces"
+        },
+        "answer": "b",
+        "explanation": "Overloading = Compile-time polymorphism (compiler decides which method to call based on parameters). Overriding = Runtime polymorphism (JVM decides which version to call while running)."
+      },
+      {
+        "id": "L8_MCQ_C_021",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "Can you create an object directly from an abstract class?",
+        "options": {
+          "a": "Yes, always",
+          "b": "Yes, but only if it has no abstract methods",
+          "c": "No, you cannot instantiate an abstract class",
+          "d": "Yes, using the 'abstract' keyword with new"
+        },
+        "answer": "c",
+        "explanation": "You CANNOT do: new AbstractClass(). Abstract classes are incomplete blueprints. You must create a concrete subclass that implements all abstract methods, then instantiate that subclass."
+      },
+      {
+        "id": "L8_MCQ_C_022",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "In inheritance, where must the super() call be placed in the child constructor?",
+        "options": {
+          "a": "Anywhere in the constructor body",
+          "b": "At the end of the constructor",
+          "c": "It must be the FIRST statement in the child constructor",
+          "d": "Before the class declaration"
+        },
+        "answer": "c",
+        "explanation": "super() must be the FIRST statement in the child constructor. Placing it anywhere else causes a compile error."
+      },
+      {
+        "id": "L8_MCQ_C_023",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "Can a child class access private fields of its parent class directly?",
+        "options": {
+          "a": "Yes, child classes have full access to all parent fields",
+          "b": "Yes, but only through the extends keyword",
+          "c": "No, private fields are only accessible within the same class \u2014 even child classes cannot access them directly",
+          "d": "Yes, if the child class is in the same package"
+        },
+        "answer": "c",
+        "explanation": "private means same class ONLY. Even a child class cannot access parent's private fields directly. Use protected instead if subclasses need access."
+      },
+      {
+        "id": "L8_MCQ_C_024",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What does the @Override annotation do?",
+        "options": {
+          "a": "It is required to override a method",
+          "b": "It prevents the method from being overridden again",
+          "c": "It is optional but recommended \u2014 tells compiler this method overrides a parent method, and catches typos",
+          "d": "It makes the method static"
+        },
+        "answer": "c",
+        "explanation": "@Override is OPTIONAL but recommended. It tells the compiler 'I intend to override a parent method.' If you misspell the method name, @Override catches it as a compile error instead of silently creating a new method."
+      },
+      {
+        "id": "L8_MCQ_C_025",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What does toString() do in Java?",
+        "options": {
+          "a": "Converts a String to int",
+          "b": "A built-in method that returns a String representation of an object, called automatically when printing an object",
+          "c": "Prints an object to the console",
+          "d": "Converts all fields to String type"
+        },
+        "answer": "b",
+        "explanation": "toString() is a built-in method inherited from Object class. When you do System.out.println(myObject), Java automatically calls myObject.toString(). You can override it to customize output."
+      },
+      {
+        "id": "L8_MCQ_O_001",
+        "type": "mcq_output",
+        "difficulty": "easy",
+        "question": "What is the output?\n\npublic class Main {\n    final int x = 10;\n    public static void main(String[] args) {\n        Main obj = new Main();\n        System.out.println(obj.x);\n    }\n}",
+        "options": {
+          "a": "0",
+          "b": "Compile error",
+          "c": "null",
+          "d": "10"
+        },
+        "answer": "d",
+        "explanation": "final int x = 10 sets x to 10 and it cannot be changed. Reading it is fine. Output: 10."
+      },
+      {
+        "id": "L8_MCQ_O_002",
+        "type": "mcq_output",
+        "difficulty": "easy",
+        "question": "What is the output?\n\npublic class Main {\n    static void hello() {\n        System.out.println(\"Hello from static\");\n    }\n    public static void main(String[] args) {\n        hello();\n    }\n}",
+        "options": {
+          "a": "Compile error \u2014 need object to call method",
+          "b": "Hello from static",
+          "c": "null",
+          "d": "Nothing"
+        },
+        "answer": "b",
+        "explanation": "Static methods can be called without creating an object. Inside main (which is also static), you can call hello() directly. Output: Hello from static."
+      },
+      {
+        "id": "L8_MCQ_O_003",
+        "type": "mcq_output",
+        "difficulty": "easy",
+        "question": "What is the output?\n\nclass Vehicle {\n    private String name;\n    public String getName() { return name; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle();\n        System.out.println(v.getName());\n    }\n}",
+        "options": {
+          "a": "\"\"",
+          "b": "0",
+          "c": "null",
+          "d": "Compile error"
+        },
+        "answer": "c",
+        "explanation": "name is a private String field. Default value for String is null. getName() returns name which is null. Output: null."
+      },
+      {
+        "id": "L8_MCQ_O_004",
+        "type": "mcq_output",
+        "difficulty": "easy",
+        "question": "What is the output?\n\nclass Vehicle {\n    private int maxSpeed;\n    public void setMaxSpeed(int maxSpeed) { this.maxSpeed = maxSpeed; }\n    public int getMaxSpeed() { return maxSpeed; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle();\n        v.setMaxSpeed(200);\n        System.out.println(v.getMaxSpeed());\n    }\n}",
+        "options": {
+          "a": "0",
+          "b": "null",
+          "c": "Compile error",
+          "d": "200"
+        },
+        "answer": "d",
+        "explanation": "Setter stores 200 in maxSpeed using this.maxSpeed = maxSpeed. Getter returns it. Output: 200."
+      },
+      {
+        "id": "L8_MCQ_O_005",
+        "type": "mcq_output",
+        "difficulty": "easy",
+        "question": "What is the output?\n\nclass Vehicle {\n    private String name;\n    public Vehicle(String name) {\n        this.name = name;\n    }\n    public String getName() { return name; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle(\"Toyota\");\n        System.out.println(v.getName());\n    }\n}",
+        "options": {
+          "a": "null",
+          "b": "name",
+          "c": "Toyota",
+          "d": "Compile error"
+        },
+        "answer": "c",
+        "explanation": "Parameterized constructor sets name to 'Toyota' using this.name = name. getName() returns it. Output: Toyota."
+      },
+      {
+        "id": "L8_MCQ_O_006",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    private String name;\n    public void setName(String name) {\n        name = name;\n    }\n    public String getName() { return name; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle();\n        v.setName(\"Toyota\");\n        System.out.println(v.getName());\n    }\n}",
+        "options": {
+          "a": "Toyota",
+          "b": "name",
+          "c": "Compile error",
+          "d": "null"
+        },
+        "answer": "d",
+        "explanation": "The setter has a naming conflict. 'name = name' assigns the parameter to itself \u2014 the private field is NEVER updated. 'this' is missing. getName() still returns the default: null."
+      },
+      {
+        "id": "L8_MCQ_O_007",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    private int maxSpeed;\n    public void setMaxSpeed(int maxSpeed) {\n        if (maxSpeed >= 0 && maxSpeed <= 300) {\n            this.maxSpeed = maxSpeed;\n        } else {\n            System.out.println(\"Invalid speed\");\n        }\n    }\n    public int getMaxSpeed() { return maxSpeed; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle();\n        v.setMaxSpeed(500);\n        System.out.println(v.getMaxSpeed());\n    }\n}",
+        "options": {
+          "a": "500",
+          "b": "300",
+          "c": "Invalid speed\n0",
+          "d": "0"
+        },
+        "answer": "c",
+        "explanation": "500 fails the validation (>300). Prints 'Invalid speed'. maxSpeed stays at default value 0. Then getMaxSpeed() returns 0. Output: Invalid speed then 0."
+      },
+      {
+        "id": "L8_MCQ_O_008",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    private String name;\n    private int maxSpeed;\n    public Vehicle() {\n        this.name = \"Unknown\";\n        this.maxSpeed = 0;\n    }\n    public String toString() {\n        return name + \"-\" + maxSpeed;\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle();\n        System.out.println(v);\n    }\n}",
+        "options": {
+          "a": "Vehicle@hashcode",
+          "b": "null-0",
+          "c": "Unknown-0",
+          "d": "Compile error"
+        },
+        "answer": "c",
+        "explanation": "Default constructor sets name='Unknown', maxSpeed=0. println(v) calls toString() which returns 'Unknown-0'. Output: Unknown-0."
+      },
+      {
+        "id": "L8_MCQ_O_009",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    protected String name;\n    public Vehicle(String name) { this.name = name; }\n    public void move() { System.out.println(name + \" moves\"); }\n}\nclass Car extends Vehicle {\n    public Car(String name) { super(name); }\n    @Override\n    public void move() { System.out.println(name + \" drives\"); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car(\"Toyota\");\n        c.move();\n    }\n}",
+        "options": {
+          "a": "Toyota moves",
+          "b": "moves",
+          "c": "null drives",
+          "d": "Toyota drives"
+        },
+        "answer": "d",
+        "explanation": "Car overrides move(). When c.move() is called on a Car object, Car's version runs. name is 'Toyota' from super(name). Output: Toyota drives."
+      },
+      {
+        "id": "L8_MCQ_O_010",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    protected String name;\n    public Vehicle(String name) { this.name = name; }\n    public void move() { System.out.println(name + \" moves\"); }\n}\nclass Car extends Vehicle {\n    public Car(String name) { super(name); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car(\"Toyota\");\n        c.move();\n    }\n}",
+        "options": {
+          "a": "Toyota drives",
+          "b": "null moves",
+          "c": "Compile error",
+          "d": "Toyota moves"
+        },
+        "answer": "d",
+        "explanation": "Car does NOT override move(). So it INHERITS Vehicle's move(). name='Toyota'. Output: Toyota moves."
+      },
+      {
+        "id": "L8_MCQ_O_011",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    private String name;\n    private int maxSpeed;\n    public Vehicle() {\n        this(\"Default\", 0);\n    }\n    public Vehicle(String name, int maxSpeed) {\n        this.name = name;\n        this.maxSpeed = maxSpeed;\n    }\n    public String getName() { return name; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle();\n        System.out.println(v.getName());\n    }\n}",
+        "options": {
+          "a": "null",
+          "b": "Default",
+          "c": "Compile error",
+          "d": "0"
+        },
+        "answer": "b",
+        "explanation": "new Vehicle() calls default constructor. Default constructor chains with this('Default', 0) which calls the full constructor. name becomes 'Default'. Output: Default."
+      },
+      {
+        "id": "L8_MCQ_O_012",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    protected String name;\n    protected int maxSpeed;\n    public Vehicle(String name, int maxSpeed) {\n        this.name = name;\n        this.maxSpeed = maxSpeed;\n    }\n    public void move() {\n        System.out.println(name + \" moves at \" + maxSpeed);\n    }\n}\nclass Car extends Vehicle {\n    public Car(String name, int maxSpeed) {\n        super(name, maxSpeed);\n    }\n    public void honk() {\n        System.out.println(name + \": Beep!\");\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car(\"BMW\", 250);\n        c.move();\n        c.honk();\n    }\n}",
+        "options": {
+          "a": "BMW moves at 250\nBMW: Beep!",
+          "b": "moves at 250\nBeep!",
+          "c": "Compile error",
+          "d": "null moves at 0\nBeep!"
+        },
+        "answer": "a",
+        "explanation": "Car inherits move() from Vehicle. Car's own honk() method also works. name='BMW', maxSpeed=250. Output: BMW moves at 250 then BMW: Beep!"
+      },
+      {
+        "id": "L8_MCQ_O_013",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    public void move() { System.out.println(\"Vehicle moves\"); }\n}\nclass Car extends Vehicle {\n    @Override\n    public void move() { System.out.println(\"Car drives\"); }\n}\nclass Bike extends Vehicle {\n    @Override\n    public void move() { System.out.println(\"Bike cycles\"); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle();\n        Car c = new Car();\n        Bike b = new Bike();\n        v.move();\n        c.move();\n        b.move();\n    }\n}",
+        "options": {
+          "a": "Vehicle moves\nVehicle moves\nVehicle moves",
+          "b": "Car drives\nBike cycles\nVehicle moves",
+          "c": "Vehicle moves\nCar drives\nBike cycles",
+          "d": "Compile error"
+        },
+        "answer": "c",
+        "explanation": "Each object calls its OWN version of move(). v is Vehicle \u2192 Vehicle moves. c is Car \u2192 Car drives. b is Bike \u2192 Bike cycles. This is runtime polymorphism."
+      },
+      {
+        "id": "L8_MCQ_O_014",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    private int maxSpeed;\n    public Vehicle(int maxSpeed) {\n        this.maxSpeed = maxSpeed;\n    }\n    public int getMaxSpeed() { return maxSpeed; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle();\n        System.out.println(v.getMaxSpeed());\n    }\n}",
+        "options": {
+          "a": "0",
+          "b": "null",
+          "c": "Compile error \u2014 no default constructor",
+          "d": "Runtime error"
+        },
+        "answer": "c",
+        "explanation": "Vehicle defines ONLY a parameterized constructor. Java no longer provides a default constructor. new Vehicle() with no args causes a compile error."
+      },
+      {
+        "id": "L8_MCQ_O_015",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nabstract class Vehicle {\n    abstract void start();\n    void stop() { System.out.println(\"Vehicle stopped\"); }\n}\nclass Car extends Vehicle {\n    void start() { System.out.println(\"Car started\"); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car();\n        c.start();\n        c.stop();\n    }\n}",
+        "options": {
+          "a": "Compile error \u2014 cannot use abstract class",
+          "b": "Car started\nVehicle stopped",
+          "c": "Car started",
+          "d": "Vehicle stopped\nCar started"
+        },
+        "answer": "b",
+        "explanation": "Car implements the abstract start() method and inherits the non-abstract stop() from Vehicle. Both work. Output: Car started then Vehicle stopped."
+      },
+      {
+        "id": "L8_MCQ_O_016",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    private String name = \"Generic\";\n    public String getName() { return name; }\n}\nclass Car extends Vehicle {\n    private String name = \"Toyota\";\n    public String getCarName() { return name; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car();\n        System.out.println(c.getName());\n        System.out.println(c.getCarName());\n    }\n}",
+        "options": {
+          "a": "Toyota\nToyota",
+          "b": "Generic\nToyota",
+          "c": "Toyota\nGeneric",
+          "d": "Generic\nGeneric"
+        },
+        "answer": "b",
+        "explanation": "Car inherits getName() from Vehicle which accesses Vehicle's private name='Generic'. Car's own getCarName() accesses Car's private name='Toyota'. Output: Generic then Toyota."
+      },
+      {
+        "id": "L8_MCQ_E_001",
+        "type": "mcq_error",
+        "difficulty": "easy",
+        "question": "What is the error?\n\npublic class Main {\n    final int x = 10;\n    public static void main(String[] args) {\n        Main obj = new Main();\n        obj.x = 50;\n    }\n}",
+        "options": {
+          "a": "x is not initialized",
+          "b": "Cannot assign a value to a final variable",
+          "c": "x must be static to access in main",
+          "d": "Nothing is wrong"
+        },
+        "answer": "b",
+        "explanation": "final variables cannot be reassigned after initialization. obj.x = 50 causes: 'cannot assign a value to a final variable' compile error."
+      },
+      {
+        "id": "L8_MCQ_E_002",
+        "type": "mcq_error",
+        "difficulty": "easy",
+        "question": "What is the error?\n\nclass Vehicle {\n    private String name;\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle();\n        v.name = \"Toyota\";\n    }\n}",
+        "options": {
+          "a": "Vehicle cannot be instantiated",
+          "b": "name has private access \u2014 cannot be accessed from outside the class",
+          "c": "String is wrong type for name",
+          "d": "Missing semicolon"
+        },
+        "answer": "b",
+        "explanation": "name is private \u2014 it can only be accessed from within the Vehicle class. Accessing it from Main causes: 'name has private access in Vehicle' compile error."
+      },
+      {
+        "id": "L8_MCQ_E_003",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "What is the error?\n\nclass Vehicle {\n    private String name;\n    public void setName(String name) {\n        name = name;\n    }\n}",
+        "options": {
+          "a": "Missing return statement",
+          "b": "Naming conflict \u2014 'name = name' assigns the parameter to itself; the private field is never updated. Should be this.name = name",
+          "c": "void methods cannot have parameters",
+          "d": "Nothing is wrong"
+        },
+        "answer": "b",
+        "explanation": "name = name is a naming conflict. Java gives priority to the local parameter. The field is never updated. Fix: this.name = name (this.name = field, name = parameter)."
+      },
+      {
+        "id": "L8_MCQ_E_004",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "What is the error?\n\nabstract class Vehicle {\n    abstract void start();\n}\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Vehicle();\n        v.start();\n    }\n}",
+        "options": {
+          "a": "start() has no return type",
+          "b": "Vehicle is abstract \u2014 cannot be instantiated with new",
+          "c": "abstract methods cannot exist",
+          "d": "Missing import statement"
+        },
+        "answer": "b",
+        "explanation": "Abstract classes cannot be instantiated. new Vehicle() causes: 'Vehicle is abstract; cannot be instantiated' compile error. Must create a concrete subclass."
+      },
+      {
+        "id": "L8_MCQ_E_005",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "What is the error?\n\nclass Vehicle {\n    public Vehicle(String name) {\n        System.out.println(name);\n    }\n}\nclass Car extends Vehicle {\n    public Car(String name, int doors) {\n        this.doors = doors;\n        super(name);\n    }\n}",
+        "options": {
+          "a": "Vehicle constructor is wrong",
+          "b": "super(name) must be the FIRST statement in the child constructor \u2014 cannot place it after other statements",
+          "c": "Car cannot extend Vehicle",
+          "d": "Missing return type"
+        },
+        "answer": "b",
+        "explanation": "super() MUST be the first statement in the child constructor. Placing this.doors = doors before super(name) causes a compile error."
+      },
+      {
+        "id": "L8_MCQ_E_006",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "What is the error?\n\nclass Vehicle {\n    final void move() {\n        System.out.println(\"Moving\");\n    }\n}\nclass Car extends Vehicle {\n    @Override\n    void move() {\n        System.out.println(\"Driving\");\n    }\n}",
+        "options": {
+          "a": "@Override is wrong syntax",
+          "b": "Car cannot extend Vehicle",
+          "c": "Cannot override a final method",
+          "d": "Nothing is wrong"
+        },
+        "answer": "c",
+        "explanation": "final methods CANNOT be overridden. Trying to override move() in Car causes: 'move() in Car cannot override move() in Vehicle; overriding method is final' compile error."
+      },
+      {
+        "id": "L8_MCQ_E_007",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "What is the error?\n\nclass Vehicle {\n    int String getModel() {\n        return 2022;\n    }\n}",
+        "options": {
+          "a": "Missing public keyword",
+          "b": "Syntax error \u2014 a method cannot have two return types. Should be either int or String",
+          "c": "Method name is wrong",
+          "d": "Missing semicolon"
+        },
+        "answer": "b",
+        "explanation": "A method can only have ONE return type. 'int String' is invalid syntax. It should be either 'int getModel()' or 'String getModel()' \u2014 not both."
+      },
+      {
+        "id": "L8_MCQ_E_008",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "What is wrong with this constructor?\n\nclass Vehicle {\n    private String name;\n    public void Vehicle(String name) {\n        this.name = name;\n    }\n}",
+        "options": {
+          "a": "Constructor name doesn't match class",
+          "b": "Missing parameters",
+          "c": "Constructors must not have a return type \u2014 'void' makes this a regular method, NOT a constructor",
+          "d": "Private field cannot be set in constructor"
+        },
+        "answer": "c",
+        "explanation": "Constructors have NO return type \u2014 not even void. Adding 'void' makes it a regular method called 'Vehicle', not a constructor. The real constructor is never defined."
+      },
+      {
+        "id": "L8_CODE_001",
+        "type": "code_write",
+        "difficulty": "easy",
+        "question": "Create a complete Java class called 'Student' with:\n- private fields: name (String), grade (int)\n- public getter for name: getName()\n- public getter for grade: getGrade()\n- public setter for name: setName()\n- public setter for grade: setGrade()\nThen in a Main class, create a Student object, set name to 'Ali' and grade to 90, then print both.",
+        "model_answer": "class Student {\n    private String name;\n    private int grade;\n\n    public String getName() { return name; }\n    public int getGrade() { return grade; }\n\n    public void setName(String name) {\n        this.name = name;\n    }\n    public void setGrade(int grade) {\n        this.grade = grade;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Student s = new Student();\n        s.setName(\"Ali\");\n        s.setGrade(90);\n        System.out.println(\"Name: \" + s.getName());\n        System.out.println(\"Grade: \" + s.getGrade());\n    }\n}"
+      },
+      {
+        "id": "L8_CODE_002",
+        "type": "code_write",
+        "difficulty": "easy",
+        "question": "Create a class 'BankAccount' with:\n- private field: balance (double)\n- setter with validation: balance cannot be negative\n- getter for balance\nIn Main: create account, try setting balance to -500 (should print error), then set to 1000, then print balance.",
+        "model_answer": "class BankAccount {\n    private double balance;\n\n    public void setBalance(double balance) {\n        if (balance >= 0) {\n            this.balance = balance;\n        } else {\n            System.out.println(\"Error: Balance cannot be negative\");\n        }\n    }\n\n    public double getBalance() { return balance; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        BankAccount acc = new BankAccount();\n        acc.setBalance(-500);\n        acc.setBalance(1000);\n        System.out.println(\"Balance: \" + acc.getBalance());\n    }\n}"
+      },
+      {
+        "id": "L8_CODE_003",
+        "type": "code_write",
+        "difficulty": "easy",
+        "question": "Create a class 'Car' with:\n- private fields: brand (String), year (int)\n- A parameterized constructor that takes brand and year\n- getters for both fields\n- toString() that returns: 'Car{brand=X, year=Y}'\nIn Main: create a Car('BMW', 2023) and print it.",
+        "model_answer": "class Car {\n    private String brand;\n    private int year;\n\n    public Car(String brand, int year) {\n        this.brand = brand;\n        this.year = year;\n    }\n\n    public String getBrand() { return brand; }\n    public int getYear() { return year; }\n\n    public String toString() {\n        return \"Car{brand=\" + brand + \", year=\" + year + \"}\";\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car(\"BMW\", 2023);\n        System.out.println(c);\n    }\n}"
+      },
+      {
+        "id": "L8_CODE_004",
+        "type": "code_write",
+        "difficulty": "hard",
+        "question": "Create a complete 'Vehicle' class with:\n- private fields: name (String), maxSpeed (int), price (float), model (int)\n- Default constructor setting name='Unknown', maxSpeed=0, price=0, model=2000\n- Parameterized constructor for all 4 fields using this keyword\n- Getter and setter for each field\n- Setter validations: maxSpeed between 0-300, price >= 0, model between 2000-2026\n- toString() method\nIn Main: create one valid vehicle and one with invalid values to show validation.",
+        "model_answer": "class Vehicle {\n    private String name;\n    private int maxSpeed;\n    private float price;\n    private int model;\n\n    public Vehicle() {\n        this.name = \"Unknown\";\n        this.maxSpeed = 0;\n        this.price = 0;\n        this.model = 2000;\n    }\n\n    public Vehicle(String name, int maxSpeed, float price, int model) {\n        this.name = name;\n        this.maxSpeed = maxSpeed;\n        this.price = price;\n        this.model = model;\n    }\n\n    public String getName() { return name; }\n    public int getMaxSpeed() { return maxSpeed; }\n    public float getPrice() { return price; }\n    public int getModel() { return model; }\n\n    public void setName(String name) {\n        if (name != null && !name.isEmpty()) this.name = name;\n        else System.out.println(\"Error: Name invalid\");\n    }\n    public void setMaxSpeed(int maxSpeed) {\n        if (maxSpeed >= 0 && maxSpeed <= 300) this.maxSpeed = maxSpeed;\n        else System.out.println(\"Error: Speed must be 0-300\");\n    }\n    public void setPrice(float price) {\n        if (price >= 0) this.price = price;\n        else System.out.println(\"Error: Price cannot be negative\");\n    }\n    public void setModel(int model) {\n        if (model >= 2000 && model <= 2026) this.model = model;\n        else System.out.println(\"Error: Model must be 2000-2026\");\n    }\n\n    public String toString() {\n        return \"Vehicle{name='\" + name + \"', maxSpeed=\" + maxSpeed + \", price=\" + price + \", model=\" + model + \"}\";\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v1 = new Vehicle(\"Toyota\", 220, 25000.99f, 2022);\n        System.out.println(v1);\n        Vehicle v2 = new Vehicle();\n        v2.setMaxSpeed(-100);\n        v2.setModel(1900);\n    }\n}"
+      },
+      {
+        "id": "L8_CODE_005",
+        "type": "code_write",
+        "difficulty": "hard",
+        "question": "Create an inheritance example:\n- Parent class 'Animal' with protected field name (String), constructor, and method speak() printing '[name] makes a sound'\n- Child class 'Dog' that extends Animal, adds field breed (String), constructor using super(), overrides speak() to print '[name] says: Woof!'\n- Child class 'Cat' that extends Animal, overrides speak() to print '[name] says: Meow!'\nIn Main: create one Dog and one Cat, call speak() on each.",
+        "model_answer": "class Animal {\n    protected String name;\n\n    public Animal(String name) {\n        this.name = name;\n    }\n\n    public void speak() {\n        System.out.println(name + \" makes a sound\");\n    }\n}\n\nclass Dog extends Animal {\n    private String breed;\n\n    public Dog(String name, String breed) {\n        super(name);\n        this.breed = breed;\n    }\n\n    @Override\n    public void speak() {\n        System.out.println(name + \" says: Woof!\");\n    }\n}\n\nclass Cat extends Animal {\n    public Cat(String name) {\n        super(name);\n    }\n\n    @Override\n    public void speak() {\n        System.out.println(name + \" says: Meow!\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Dog d = new Dog(\"Rex\", \"Labrador\");\n        Cat c = new Cat(\"Whiskers\");\n        d.speak();\n        c.speak();\n    }\n}"
+      },
+      {
+        "id": "L8_CODE_006",
+        "type": "code_write",
+        "difficulty": "hard",
+        "question": "Create a class 'Calculator' that demonstrates Method Overloading (compile-time polymorphism):\n- Method add(int a, int b) \u2014 returns sum of two ints\n- Method add(double a, double b) \u2014 returns sum of two doubles\n- Method add(int a, int b, int c) \u2014 returns sum of three ints\nIn Main: call all three versions and print results.",
+        "model_answer": "class Calculator {\n    public int add(int a, int b) {\n        return a + b;\n    }\n\n    public double add(double a, double b) {\n        return a + b;\n    }\n\n    public int add(int a, int b, int c) {\n        return a + b + c;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Calculator calc = new Calculator();\n        System.out.println(calc.add(3, 5));\n        System.out.println(calc.add(2.5, 3.5));\n        System.out.println(calc.add(1, 2, 3));\n    }\n}"
+      },
+      {
+        "id": "L8_CODE_007",
+        "type": "code_write",
+        "difficulty": "hard",
+        "question": "Create an abstract class example:\n- Abstract class 'Shape' with abstract method getArea() returning double, and non-abstract method describe() printing 'This is a shape'\n- Concrete class 'Circle' extends Shape, has private field radius, constructor, overrides getArea() returning Math.PI * radius * radius\n- Concrete class 'Rectangle' extends Shape, has width and height, overrides getArea() returning width * height\nIn Main: create Circle(5) and Rectangle(4,6), call describe() and getArea() on each.",
+        "model_answer": "abstract class Shape {\n    abstract double getArea();\n\n    public void describe() {\n        System.out.println(\"This is a shape\");\n    }\n}\n\nclass Circle extends Shape {\n    private double radius;\n\n    public Circle(double radius) {\n        this.radius = radius;\n    }\n\n    @Override\n    public double getArea() {\n        return Math.PI * radius * radius;\n    }\n}\n\nclass Rectangle extends Shape {\n    private double width, height;\n\n    public Rectangle(double width, double height) {\n        this.width = width;\n        this.height = height;\n    }\n\n    @Override\n    public double getArea() {\n        return width * height;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Circle c = new Circle(5);\n        Rectangle r = new Rectangle(4, 6);\n        c.describe();\n        System.out.println(\"Circle area: \" + c.getArea());\n        r.describe();\n        System.out.println(\"Rectangle area: \" + r.getArea());\n    }\n}"
+      },
+      {
+        "id": "L8_MCQ_C_026",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "Which of the following is a Non-Access modifier?",
+        "options": {
+          "a": "public",
+          "b": "private",
+          "c": "static",
+          "d": "protected"
+        },
+        "answer": "c",
+        "explanation": "static is a Non-Access modifier. public, private, and protected are ALL Access modifiers. Non-access modifiers: static, final, abstract."
+      },
+      {
+        "id": "L8_MCQ_C_027",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is the naming convention for a setter method for a field called 'price'?",
+        "options": {
+          "a": "setprice(float price)",
+          "b": "Price(float price)",
+          "c": "setPrice(float price)",
+          "d": "updatePrice(float price)"
+        },
+        "answer": "c",
+        "explanation": "Setter naming: 'set' + field name with FIRST LETTER CAPITALIZED + one parameter of field type + void return type. price \u2192 setPrice(float price)."
+      },
+      {
+        "id": "L8_MCQ_C_028",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "In the Overloading vs Overriding comparison \u2014 what must be DIFFERENT in overloading but must be the SAME in overriding?",
+        "options": {
+          "a": "The class name",
+          "b": "The return type",
+          "c": "The method parameters",
+          "d": "The access modifier"
+        },
+        "answer": "c",
+        "explanation": "Overloading: same name, DIFFERENT parameters (this is what distinguishes overloaded methods). Overriding: same name, SAME parameters (replaces the parent method)."
+      },
+      {
+        "id": "L8_MCQ_C_029",
+        "type": "mcq_concept",
+        "difficulty": "hard",
+        "question": "What is the 'is-a' relationship in inheritance?",
+        "options": {
+          "a": "A class has an object of another class",
+          "b": "A child class IS A more specific version of the parent class",
+          "c": "A class implements an interface",
+          "d": "Two classes share the same method names"
+        },
+        "answer": "b",
+        "explanation": "The is-a relationship: Car IS-A Vehicle. Dog IS-A Animal. This describes inheritance \u2014 the child is a specialized type of the parent."
+      },
+      {
+        "id": "L8_MCQ_C_030",
+        "type": "mcq_concept",
+        "difficulty": "easy",
+        "question": "What is the default value of a private String field that is declared but not initialized?",
+        "options": {
+          "a": "\"\"",
+          "b": "0",
+          "c": "null",
+          "d": "undefined"
+        },
+        "answer": "c",
+        "explanation": "String is an object type. Default value for all object types (including String) is null. Numeric types default to 0, boolean to false."
+      },
+      {
+        "id": "L8_MCQ_O_017",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass A {\n    public A() { System.out.println(\"A created\"); }\n}\nclass B extends A {\n    public B() {\n        System.out.println(\"B created\");\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        B obj = new B();\n    }\n}",
+        "options": {
+          "a": "B created",
+          "b": "A created\nB created",
+          "c": "B created\nA created",
+          "d": "A created"
+        },
+        "answer": "b",
+        "explanation": "When B's constructor is called, Java automatically calls super() (A's constructor) FIRST. So A's constructor runs first printing 'A created', then B's constructor prints 'B created'."
+      },
+      {
+        "id": "L8_MCQ_O_018",
+        "type": "mcq_output",
+        "difficulty": "hard",
+        "question": "What is the output?\n\nclass Vehicle {\n    protected int speed = 100;\n}\nclass Car extends Vehicle {\n    private int speed = 200;\n    public void show() {\n        System.out.println(super.speed + \" \" + this.speed);\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Car c = new Car();\n        c.show();\n    }\n}",
+        "options": {
+          "a": "200 200",
+          "b": "100 100",
+          "c": "100 200",
+          "d": "200 100"
+        },
+        "answer": "c",
+        "explanation": "super.speed refers to Vehicle's speed = 100. this.speed refers to Car's own speed = 200. Output: 100 200."
+      },
+      {
+        "id": "L8_MCQ_E_009",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "What is the error?\n\nclass Vehicle {\n    protected String name;\n    public Vehicle(String name) { this.name = name; }\n}\nclass Car extends Vehicle {\n    public Car(String name) { }\n}",
+        "options": {
+          "a": "Car cannot have same field as Vehicle",
+          "b": "There is no explicit super() call and Vehicle has no no-arg constructor \u2014 compile error",
+          "c": "name should be private not protected",
+          "d": "Nothing is wrong"
+        },
+        "answer": "b",
+        "explanation": "Vehicle only has a parameterized constructor. When Car's constructor doesn't call super(name), Java tries to call super() with no args \u2014 but that doesn't exist. Compile error: no suitable constructor found."
+      },
+      {
+        "id": "L8_MCQ_E_010",
+        "type": "mcq_error",
+        "difficulty": "hard",
+        "question": "What is the error?\n\nclass Vehicle {\n    private int maxSpeed;\n}\nclass Car extends Vehicle {\n    public void show() {\n        System.out.println(maxSpeed);\n    }\n}",
+        "options": {
+          "a": "show() should be static",
+          "b": "Car must use extends Vehicle",
+          "c": "maxSpeed is private in Vehicle \u2014 child class cannot access it directly",
+          "d": "Nothing is wrong"
+        },
+        "answer": "c",
+        "explanation": "private fields are accessible ONLY within the same class. Even child classes cannot access them. Change to protected, or use a public getter in Vehicle."
+      }
+    ]
+  }
+}

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaExam Pro – OOP Java Practice Exam</title>
+  <meta name="description" content="Interactive Java OOP exam platform for university students. Practice MCQs, code output prediction, error detection, and code writing questions across all lectures." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========== DUAA TOAST POPUP (non-blocking) =========== -->
+  <div id="duaa-toast" class="duaa-toast" role="alertdialog" aria-label="دعاء المذاكرة" dir="rtl">
+    <!-- Header row -->
+    <div class="duaa-toast-header">
+      <span class="duaa-toast-icon">🤲</span>
+      <div class="duaa-toast-title-wrap">
+        <span class="duaa-toast-label">دعاء المذاكرة</span>
+        <span class="duaa-toast-step" id="duaa-step-label">١ / ٣</span>
+      </div>
+      <button class="duaa-toast-close" onclick="closeDuaaPopup()" aria-label="إغلاق">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <!-- Single duaa text (shown one at a time) -->
+    <p class="duaa-toast-text" id="duaa-toast-text">«اللهم إني أسألك فهم النبيين، وحفظ المرسلين، والملائكة المقربين»</p>
+    <!-- Dot progress bar -->
+    <div class="duaa-toast-dots">
+      <span class="duaa-dot active" id="duaa-dot-0"></span>
+      <span class="duaa-dot" id="duaa-dot-1"></span>
+      <span class="duaa-dot" id="duaa-dot-2"></span>
+    </div>
+    <!-- Action row -->
+    <div class="duaa-toast-actions">
+      <button class="duaa-toast-skip" onclick="closeDuaaPopup()">تخطي</button>
+      <button class="duaa-toast-next" id="duaa-next-btn" onclick="duaaNext()">الدعاء التالي ←</button>
+    </div>
+  </div>
+
+  <!-- ===================== LANDING PAGE ===================== -->
+  <div id="page-landing" class="page active">
+    <div class="landing-bg">
+      <div class="bg-orb orb1"></div>
+      <div class="bg-orb orb2"></div>
+      <div class="bg-orb orb3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <nav class="navbar">
+      <div class="nav-brand">
+        <span class="nav-icon">☕</span>
+        <span class="nav-title">JavaExam <span class="accent">Pro</span></span>
+      </div>
+      <div class="nav-badge">OOP Java · University Edition</div>
+      <div class="nav-signature">
+        <span class="nav-sig-prefix">✦</span>
+        <span class="nav-sig-name" id="nav-typewriter"></span><span class="nav-sig-cursor" id="nav-cursor">|</span>
+      </div>
+    </nav>
+
+    <main class="landing-main">
+      <div class="hero-section">
+        <div class="hero-tag">
+          <span class="tag-dot"></span>
+          Object-Oriented Programming in Java
+        </div>
+        <h1 class="hero-title">
+          Ace Your <span class="gradient-text">Java Exam</span><br/>
+          Starting Right Now
+        </h1>
+        <p class="hero-subtitle">
+          Practice all four question types across every lecture. Get instant feedback, detailed explanations, and track your score in real-time.
+        </p>
+
+        <div class="stats-row">
+          <div class="stat-chip">
+            <span class="stat-num" id="stat-total-q">—</span>
+            <span class="stat-label">Questions</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-num" id="stat-total-lec">5</span>
+            <span class="stat-label">Lectures</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Question Types</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lecture-grid" id="lecture-grid">
+        <!-- Lecture cards rendered by JS -->
+      </div>
+
+      <div class="legend-row">
+        <div class="legend-item">
+          <span class="badge badge-concept">Concept MCQ</span>
+        </div>
+        <div class="legend-item">
+          <span class="badge badge-output">Output MCQ</span>
+        </div>
+        <div class="legend-item">
+          <span class="badge badge-error">Error MCQ</span>
+        </div>
+        <div class="legend-item">
+          <span class="badge badge-code">Code Writing</span>
+        </div>
+      </div>
+
+      <!-- Final Exam Section — rendered by JS -->
+      <div id="final-exam-section"></div>
+
+      <!-- Closing Duaa Section -->
+      <div class="closing-duaa-section" dir="rtl">
+        <div class="closing-duaa-inner">
+          <div class="closing-duaa-icon">🌙</div>
+          <div class="closing-duaa-label">دعاء بعد الانتهاء من المذاكرة</div>
+          <blockquote class="closing-duaa-text">
+            «اللهم إني أستودعك ما علّمتنيه، فاردده إليّ عند حاجتي إليه، ولا تنسينه يا أرحم الراحمين»
+          </blockquote>
+          <div class="closing-duaa-ameen">آمين 🤍</div>
+        </div>
+      </div>
+
+      <!-- Site Footer -->
+      <footer class="site-footer">
+        <div class="footer-line"></div>
+        <div class="footer-content">
+          <span class="footer-copy">JavaExam Pro · OOP Java Practice Platform</span>
+          <span class="footer-dot">·</span>
+          <span class="footer-credit">Created by <span class="footer-author">Mazen Elsakka</span></span>
+          <span class="footer-dot">·</span>
+          <span class="footer-credit">Crafted with ❤️ for students who dream big</span>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- ===================== QUIZ PAGE ===================== -->
+  <div id="page-quiz" class="page">
+    <!-- Top bar -->
+    <div class="quiz-topbar">
+      <button class="btn-back" id="btn-back" onclick="goHome()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        Lectures
+      </button>
+
+      <div class="quiz-title-bar">
+        <span class="quiz-lecture-label" id="quiz-lecture-label">Lecture</span>
+      </div>
+
+      <div class="score-display">
+        <span class="score-label">Score</span>
+        <span class="score-value" id="score-display">0 / 0</span>
+      </div>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="progress-track">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+    <div class="progress-meta">
+      <span id="progress-text">Question 1 of 20</span>
+      <span id="progress-pct">0%</span>
+    </div>
+
+    <!-- Question number pills -->
+    <div class="question-nav" id="question-nav"></div>
+
+    <!-- Main quiz card -->
+    <div class="quiz-area">
+      <div class="quiz-card" id="quiz-card">
+
+        <!-- Question header -->
+        <div class="q-header">
+          <div class="q-meta-row">
+            <span class="q-number" id="q-number">Q1</span>
+            <span class="q-type-badge" id="q-type-badge">MCQ</span>
+            <span class="q-difficulty" id="q-difficulty">Easy</span>
+            <button class="btn-flag" id="btn-flag" onclick="toggleFlag()" title="Flag for review">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+              Flag
+            </button>
+          </div>
+        </div>
+
+        <!-- Question text -->
+        <div class="q-body">
+          <p class="q-text" id="q-text"></p>
+          <!-- Code block for questions with code -->
+          <div class="q-code-block" id="q-code-block" style="display:none">
+            <div class="code-header">
+              <span class="code-lang">Java</span>
+              <span class="code-dots"><span></span><span></span><span></span></span>
+            </div>
+            <pre class="code-pre" id="q-code-pre"></pre>
+          </div>
+        </div>
+
+        <!-- Answer section (MCQ) -->
+        <div class="options-grid" id="options-grid"></div>
+
+        <!-- Answer section (Code Write) -->
+        <div class="code-answer-area" id="code-answer-area" style="display:none">
+          <div class="code-editor-header">
+            <span>✏️ Your Java Answer</span>
+            <button class="btn-clear" id="btn-clear-code">Clear</button>
+          </div>
+          <textarea class="code-textarea" id="code-textarea" spellcheck="false" placeholder="// Write your Java code here..."></textarea>
+          <button class="btn-submit-code" id="btn-submit-code">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Submit Answer
+          </button>
+        </div>
+
+        <!-- Feedback panel -->
+        <div class="feedback-panel" id="feedback-panel" style="display:none">
+          <div class="feedback-header" id="feedback-header">
+            <span class="feedback-icon" id="feedback-icon">✓</span>
+            <span class="feedback-title" id="feedback-title">Correct!</span>
+          </div>
+          <div class="feedback-body">
+            <div class="model-answer-block" id="model-answer-block" style="display:none">
+              <div class="model-answer-label">📌 Model Answer</div>
+              <div class="code-header">
+                <span class="code-lang">Java</span>
+                <span class="code-dots"><span></span><span></span><span></span></span>
+              </div>
+              <pre class="code-pre model-code" id="model-answer-pre"></pre>
+            </div>
+            <div class="explanation-block">
+              <div class="explanation-label">💡 Explanation</div>
+              <p class="explanation-text" id="explanation-text"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation controls -->
+    <div class="quiz-nav-controls">
+      <button class="btn-nav btn-prev" id="btn-prev" onclick="prevQuestion()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        Previous
+      </button>
+
+      <div class="nav-center-info">
+        <span id="nav-q-counter">1 / 20</span>
+      </div>
+
+      <button class="btn-nav btn-next" id="btn-next" onclick="nextQuestion()">
+        Next
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================== RESULTS PAGE ===================== -->
+  <div id="page-results" class="page">
+    <div class="results-bg">
+      <div class="bg-orb orb1"></div>
+      <div class="bg-orb orb2"></div>
+    </div>
+    <div class="results-container">
+      <div class="results-card">
+        <div class="results-badge" id="results-badge">🎉</div>
+        <h2 class="results-title" id="results-title">Quiz Complete!</h2>
+        <div class="results-score-circle" id="results-score-circle">
+          <svg viewBox="0 0 120 120" class="score-ring">
+            <circle cx="60" cy="60" r="52" class="ring-bg"/>
+            <circle cx="60" cy="60" r="52" class="ring-fill" id="ring-fill"/>
+          </svg>
+          <div class="score-inner">
+            <span class="score-pct-big" id="score-pct-big">0%</span>
+            <span class="score-fraction" id="score-fraction">0/0</span>
+          </div>
+        </div>
+        <p class="results-message" id="results-message"></p>
+
+        <div class="results-stats-grid">
+          <div class="r-stat">
+            <span class="r-stat-val green" id="r-correct">0</span>
+            <span class="r-stat-label">Correct</span>
+          </div>
+          <div class="r-stat">
+            <span class="r-stat-val red" id="r-wrong">0</span>
+            <span class="r-stat-label">Wrong</span>
+          </div>
+          <div class="r-stat">
+            <span class="r-stat-val blue" id="r-skipped">0</span>
+            <span class="r-stat-label">Skipped</span>
+          </div>
+        </div>
+
+        <div class="results-breakdown" id="results-breakdown"></div>
+
+        <div class="results-actions">
+          <button class="btn-results-home" onclick="goHome()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+            Back to Home
+          </button>
+          <button class="btn-results-flashcard" id="btn-flashcard" onclick="showFlashcards()" style="display:none">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            Review Mistakes
+          </button>
+          <button class="btn-results-retry" id="btn-retry" onclick="retryQuiz()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 .49-3.1"></path></svg>
+            Try Again
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================== FLASHCARD PAGE =================== -->
+  <div id="page-flashcards" class="page">
+    <div class="fc-topbar">
+      <button class="btn-back" onclick="closeFlashcards()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        Back to Results
+      </button>
+      <div class="fc-topbar-center">
+        <span class="fc-label">📚 Wrong Answer Review</span>
+        <span class="fc-counter" id="fc-counter">1 / 0</span>
+      </div>
+      <button class="btn-flag fc-flag-btn" id="fc-flag-btn" onclick="toggleFcFlag()" title="Flag this card">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+      </button>
+    </div>
+
+    <div class="fc-progress-track"><div class="fc-progress-fill" id="fc-progress-fill"></div></div>
+
+    <div class="fc-main">
+      <!-- Flashcard -->
+      <div class="fc-scene" onclick="flipFlashcard()">
+        <div class="fc-card" id="fc-card">
+          <!-- Front: Question -->
+          <div class="fc-face fc-front">
+            <div class="fc-face-label">Question</div>
+            <p class="fc-question-text" id="fc-q-text"></p>
+            <pre class="fc-code-block" id="fc-code-block" style="display:none"></pre>
+            <div class="fc-flip-hint">👆 Tap to reveal answer</div>
+          </div>
+          <!-- Back: Answer -->
+          <div class="fc-face fc-back">
+            <div class="fc-face-label fc-face-label--answer">Correct Answer</div>
+            <div class="fc-answer-badge" id="fc-answer-badge"></div>
+            <p class="fc-answer-text" id="fc-answer-text"></p>
+            <div class="fc-explanation" id="fc-explanation"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="fc-nav">
+        <button class="fc-nav-btn" id="fc-prev" onclick="prevFlashcard()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          Prev
+        </button>
+        <div class="fc-dot-nav" id="fc-dot-nav"></div>
+        <button class="fc-nav-btn fc-nav-btn--next" id="fc-next" onclick="nextFlashcard()">
+          Next
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+
+      <p class="fc-tip">Click the card to flip · Navigate with buttons · Flagged = needs more review</p>
+    </div>
+  </div>
+
+  <!-- =================== RESUME DIALOG MODAL =================== -->
+  <div id="resume-modal" class="modal-overlay" style="display:none">
+    <div class="modal-card">
+      <div class="modal-icon">🔄</div>
+      <h3 class="modal-title">Saved Session Found</h3>
+      <p class="modal-message">We found a saved progress of <span id="resume-pct-value" class="highlight">0%</span> for this lecture. Would you like to resume where you left off or start fresh?</p>
+      <div class="modal-actions">
+        <button class="btn-modal btn-modal-fresh" onclick="handleResumeDecision(false)">Start Fresh</button>
+        <button class="btn-modal btn-modal-resume" onclick="handleResumeDecision(true)">Resume Session</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

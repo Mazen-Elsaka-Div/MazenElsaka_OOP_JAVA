@@ -1,0 +1,563 @@
+{
+  "lecture": "Lecture 6 - Multidimensional Arrays & String Methods",
+  "course": "Object Oriented Programming (OOP) - Spring 2026",
+  "totalQuestions": 55,
+  "questions": [
+
+    {
+      "id": 1,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "What does `arr.length` return for a 2D array declared as `int[][] arr = new int[3][4]`?",
+      "options": ["4", "3", "12", "7"],
+      "answer": "3",
+      "explanation": "arr.length returns the number of ROWS. For int[3][4], there are 3 rows."
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "What does `arr[0].length` return for `int[][] arr = new int[3][4]`?",
+      "options": ["3", "12", "4", "0"],
+      "answer": "4",
+      "explanation": "arr[i].length returns the number of columns in row i. Row 0 has 4 columns."
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "Which of the following is a valid jagged array declaration in Java?",
+      "options": [
+        "int[][] b = new int[2][3];",
+        "int[][] b = new int[2][]; b[0] = new int[3]; b[1] = new int[5];",
+        "int b[][] = new int[][];",
+        "int[][] b = {1, 2, 3};"
+      ],
+      "answer": "int[][] b = new int[2][]; b[0] = new int[3]; b[1] = new int[5];",
+      "explanation": "Jagged arrays require creating rows separately with different column sizes. This is valid Java."
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "What is the default value of elements in `int[][] arr = new int[3][4]`?",
+      "options": ["null", "1", "0", "undefined"],
+      "answer": "0",
+      "explanation": "All int arrays in Java are initialized to 0 by default."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "Given `int[][] b = {{1,2},{3,4,5}}`, what is `b[1][2]`?",
+      "options": ["2", "4", "5", "Error"],
+      "answer": "5",
+      "explanation": "b[1] is the second row {3,4,5}. b[1][2] is index 2 of that row = 5."
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "How many rows and columns does `int[][] x = new int[5][3]` have?",
+      "options": ["3 rows, 5 columns", "5 rows, 3 columns", "15 rows", "5 rows, 5 columns"],
+      "answer": "5 rows, 3 columns",
+      "explanation": "The first dimension is always rows, the second is columns. So 5 rows and 3 columns."
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "What is `b[0][1]` given `int[][] b = {{1,2},{3,4}}`?",
+      "options": ["1", "3", "2", "4"],
+      "answer": "2",
+      "explanation": "b[0] is {1,2}. b[0][1] is the second element = 2."
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "Which loop structure is correct for printing a 2D array?",
+      "options": [
+        "for(int i=0; i<arr.length; i++) { for(int j=0; j<arr[i].length; j++) }",
+        "for(int i=0; i<arr[0].length; i++) { for(int j=0; j<arr.length; j++) }",
+        "for(int i=0; i<arr.length; i++) { System.out.println(arr[i]); }",
+        "while(arr.hasNext()) { System.out.println(arr.next()); }"
+      ],
+      "answer": "for(int i=0; i<arr.length; i++) { for(int j=0; j<arr[i].length; j++) }",
+      "explanation": "The outer loop iterates rows (arr.length), the inner loop iterates columns of each row (arr[i].length)."
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "In a 3-by-4 2D array, what is the maximum valid column index?",
+      "options": ["4", "3", "2", "1"],
+      "answer": "3",
+      "explanation": "Arrays are 0-indexed. For 4 columns, valid indices are 0, 1, 2, 3. Max = 3."
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "What happens when you access `arr[2][0] = 0` to set a specific row's column to 0?",
+      "options": [
+        "Compile error",
+        "It sets the element at row 2, column 0 to 0",
+        "It sets the entire row 2 to 0",
+        "Runtime error"
+      ],
+      "answer": "It sets the element at row 2, column 0 to 0",
+      "explanation": "arr[2][0] accesses the element at row index 2, column index 0 and sets it to 0."
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "Which statement correctly declares a 2-by-2 array and initializes it?",
+      "options": [
+        "int b[][] = {{1,2},{3,4}};",
+        "int b = {{1,2},{3,4}};",
+        "int[] b = {1,2,3,4};",
+        "int b[2][2] = {{1,2},{3,4}};"
+      ],
+      "answer": "int b[][] = {{1,2},{3,4}};",
+      "explanation": "Both int[][] b and int b[][] are valid Java syntax for 2D arrays."
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "Can rows in a Java 2D array have different numbers of columns?",
+      "options": ["No, all rows must be equal", "Yes, Java supports jagged arrays", "Only if declared with 'jagged' keyword", "Only for String arrays"],
+      "answer": "Yes, Java supports jagged arrays",
+      "explanation": "Java allows jagged arrays where each row can have a different number of columns."
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\".length()` return?",
+      "options": ["25", "26", "27", "24"],
+      "answer": "26",
+      "explanation": "The alphabet has 26 letters. length() counts all characters in the string."
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What is the output of `\"Hello World\".toUpperCase()`?",
+      "options": ["hello world", "Hello World", "HELLO WORLD", "HELLO world"],
+      "answer": "HELLO WORLD",
+      "explanation": "toUpperCase() converts ALL characters to uppercase."
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"Please locate where 'locate' occurs!\".indexOf(\"locate\")` return?",
+      "options": ["0", "7", "14", "21"],
+      "answer": "7",
+      "explanation": "indexOf() returns the index of the FIRST occurrence. 'locate' first appears at index 7."
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What is the output of `\"John\".concat(\"Doe\")`?",
+      "options": ["John Doe", "JohnDoe", "John+Doe", "Error"],
+      "answer": "JohnDoe",
+      "explanation": "concat() joins the two strings directly with no space added automatically."
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What is the output of `System.out.println(\"10\" + 20 + 30)`?",
+      "options": ["60", "102030", "1050", "10 20 30"],
+      "answer": "102030",
+      "explanation": "When a String appears first, the + operator concatenates. \"10\" + 20 = \"1020\", then + 30 = \"102030\"."
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What is the output of `System.out.println(10 + 20 + \"30\")`?",
+      "options": ["102030", "3030", "60", "10 20 30"],
+      "answer": "3030",
+      "explanation": "10 + 20 = 30 (integer addition first), then 30 + \"30\" = \"3030\" (string concatenation)."
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `indexOf()` return when the substring is NOT found?",
+      "options": ["0", "null", "-1", "throws exception"],
+      "answer": "-1",
+      "explanation": "indexOf() returns -1 when the specified substring does not exist in the string."
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "Given `text = \"Welcome to Java World. Java is Simple.\"`, what does `text.substring(11, 15)` return?",
+      "options": ["Java", "Jav", " Jav", "Java "],
+      "answer": "Java",
+      "explanation": "substring(11,15) returns characters from index 11 (inclusive) to 15 (exclusive). That's 'Java'."
+    },
+    {
+      "id": 21,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"Computer\".compareTo(\"computer\") == 0` return?",
+      "options": ["true", "false", "1", "Error"],
+      "answer": "false",
+      "explanation": "compareTo() is case-sensitive. 'C' (67) and 'c' (99) are different, so it returns false."
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"Computer\".compareToIgnoreCase(\"computer\") == 0` return?",
+      "options": ["false", "Error", "true", "0"],
+      "answer": "true",
+      "explanation": "compareToIgnoreCase() ignores case differences, so 'Computer' equals 'computer'."
+    },
+    {
+      "id": 23,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"\".isEmpty()` return?",
+      "options": ["false", "null", "true", "Error"],
+      "answer": "true",
+      "explanation": "isEmpty() returns true when the string has length 0."
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"Welcome to Java World. Java is Simple.\".lastIndexOf(\"Java\")` return?",
+      "options": ["11", "23", "0", "7"],
+      "answer": "23",
+      "explanation": "lastIndexOf() returns the index of the LAST occurrence of the substring."
+    },
+    {
+      "id": 25,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"Welcome to Java World\".charAt(1)` return?",
+      "options": ["W", "e", "l", " "],
+      "answer": "e",
+      "explanation": "charAt(1) returns the character at index 1. Index 0='W', index 1='e'."
+    },
+    {
+      "id": 26,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"Hello World\".replace(\"World\", \"Java\")` return?",
+      "options": ["Hello World", "Hello Java", "Java World", "Hello"],
+      "answer": "Hello Java",
+      "explanation": "replace() replaces all occurrences of the first argument with the second argument."
+    },
+    {
+      "id": 27,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"  Hello  \".trim()` return?",
+      "options": ["\"  Hello  \"", "\"Hello\"", "\"Hello  \"", "\"  Hello\""],
+      "answer": "\"Hello\"",
+      "explanation": "trim() removes leading and trailing whitespace from both ends of the string."
+    },
+    {
+      "id": 28,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What is the output of `\"hello\".length()`?",
+      "options": ["4", "6", "5", "Error"],
+      "answer": "5",
+      "explanation": "The string 'hello' has 5 characters: h-e-l-l-o."
+    },
+    {
+      "id": 29,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "Which method returns the position of the LAST occurrence of a character?",
+      "options": ["indexOf()", "lastIndexOf()", "charAt()", "findLast()"],
+      "answer": "lastIndexOf()",
+      "explanation": "lastIndexOf() searches from the end and returns the index of the last occurrence."
+    },
+    {
+      "id": 30,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"Welcome to Java\".contains(\"Java\")` return?",
+      "options": ["false", "11", "true", "Error"],
+      "answer": "true",
+      "explanation": "contains() returns true if the string contains the specified sequence of characters."
+    },
+    {
+      "id": 31,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "Which method converts a string to all lowercase letters?",
+      "options": ["toLower()", "toLowerCase()", "lowerCase()", "convertLower()"],
+      "answer": "toLowerCase()",
+      "explanation": "The correct Java method is toLowerCase() with a capital C."
+    },
+    {
+      "id": 32,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `substring(a, b)` return?",
+      "options": [
+        "Characters from index a to b (inclusive)",
+        "Characters from index a (inclusive) to b (exclusive)",
+        "Characters from index a (exclusive) to b (inclusive)",
+        "b - a characters starting from a"
+      ],
+      "answer": "Characters from index a (inclusive) to b (exclusive)",
+      "explanation": "substring(a, b) includes index a but excludes index b. It returns characters at positions a, a+1, ..., b-1."
+    },
+    {
+      "id": 33,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What is the output of `String.format(\"x=%08d\", 7)`?",
+      "options": ["x=7", "x=00000007", "x=7.0000", "x=%08d"],
+      "answer": "x=00000007",
+      "explanation": "%08d means: integer (%d), total width 8, pad with zeros. 7 becomes 00000007."
+    },
+    {
+      "id": 34,
+      "type": "mcq",
+      "topic": "String Scanner Splitting",
+      "question": "What is the output of scanning `\"21,39,87\"` with `useDelimiter(\",\")` and summing all values?",
+      "options": ["219387", "147", "Error", "21 39 87"],
+      "answer": "147",
+      "explanation": "useDelimiter(\",\") splits by comma. Then nextInt() reads 21, 39, 87. Sum = 147."
+    },
+    {
+      "id": 35,
+      "type": "mcq",
+      "topic": "String Scanner Splitting",
+      "question": "What does `scan.useDelimiter(\",\")` do?",
+      "options": [
+        "Splits the string into a char array",
+        "Sets the delimiter to comma instead of whitespace",
+        "Removes all commas from the string",
+        "Counts the number of commas"
+      ],
+      "answer": "Sets the delimiter to comma instead of whitespace",
+      "explanation": "useDelimiter changes what Scanner uses to separate tokens. Default is whitespace."
+    },
+    {
+      "id": 36,
+      "type": "mcq",
+      "topic": "String Scanner Splitting",
+      "question": "Given `Scanner scan = new Scanner(\"Hello World Java\")`, what does `scan.next()` return on first call?",
+      "options": ["Hello World Java", "Hello", "H", "World"],
+      "answer": "Hello",
+      "explanation": "scan.next() returns the next token separated by whitespace (default delimiter). First token is 'Hello'."
+    },
+    {
+      "id": 37,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What is the output of `System.out.println(\"Java\" + \"World\")`?",
+      "options": ["Java World", "JavaWorld", "Java+World", "Error"],
+      "answer": "JavaWorld",
+      "explanation": "String concatenation with + joins strings directly. No space is added automatically."
+    },
+    {
+      "id": 38,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "Which method checks if two strings are equal ignoring uppercase/lowercase?",
+      "options": ["equals()", "compareTo()", "compareToIgnoreCase()", "equalsIgnoreCase()"],
+      "answer": "equalsIgnoreCase()",
+      "explanation": "equalsIgnoreCase() is the most common way to compare strings ignoring case differences."
+    },
+    {
+      "id": 39,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "What is the total number of elements in `int[][] arr = new int[4][5]`?",
+      "options": ["9", "45", "20", "25"],
+      "answer": "20",
+      "explanation": "Total elements = rows × columns = 4 × 5 = 20."
+    },
+    {
+      "id": 40,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "Given `int[][] arr = {{5,10,15},{20,25,30}}`, what is `arr[1][0]`?",
+      "options": ["5", "10", "20", "25"],
+      "answer": "20",
+      "explanation": "arr[1] is the second row {20,25,30}. arr[1][0] is the first element = 20."
+    },
+    {
+      "id": 41,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "What keyword is used to create a new 2D array dynamically?",
+      "options": ["create", "new", "malloc", "alloc"],
+      "answer": "new",
+      "explanation": "In Java, the 'new' keyword is used to dynamically allocate memory for arrays and objects."
+    },
+    {
+      "id": 42,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `text.indexOf(\"Java\", 12)` do?",
+      "options": [
+        "Finds 'Java' starting search from index 12",
+        "Returns index 12 if Java is found",
+        "Replaces 'Java' at index 12",
+        "Error: indexOf takes only one argument"
+      ],
+      "answer": "Finds 'Java' starting search from index 12",
+      "explanation": "indexOf(str, fromIndex) starts searching from the given fromIndex. Used to find multiple occurrences."
+    },
+    {
+      "id": 43,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What is the output of `\"Computer\" + \"World\"`?",
+      "options": ["Computer World", "ComputerWorld", "Computer+World", "Error"],
+      "answer": "ComputerWorld",
+      "explanation": "The + operator concatenates strings directly with no space between them."
+    },
+    {
+      "id": 44,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "Which of these is the correct way to create a String object using the constructor?",
+      "options": [
+        "String s = \"Hello\";",
+        "String s = new String(\"Hello\");",
+        "String s = String(\"Hello\");",
+        "Both A and B are correct"
+      ],
+      "answer": "Both A and B are correct",
+      "explanation": "Both literal assignment and using new String() are valid. They behave slightly differently in memory but both work."
+    },
+    {
+      "id": 45,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `replace()` do when the target substring appears multiple times?",
+      "options": [
+        "Replaces only the first occurrence",
+        "Replaces only the last occurrence",
+        "Replaces ALL occurrences",
+        "Throws an exception"
+      ],
+      "answer": "Replaces ALL occurrences",
+      "explanation": "String.replace() replaces every occurrence of the target substring in the string."
+    },
+    {
+      "id": 46,
+      "type": "code",
+      "topic": "2D Arrays",
+      "question": "What is the output of this code?\n\nint[][] arr = {{1,2,3},{4,5,6},{7,8,9}};\nSystem.out.println(arr[2][1]);",
+      "options": ["7", "8", "9", "6"],
+      "answer": "8",
+      "explanation": "arr[2] is the third row {7,8,9}. arr[2][1] is index 1 of that row = 8."
+    },
+    {
+      "id": 47,
+      "type": "code",
+      "topic": "String Methods",
+      "question": "What is the output?\n\nString s = \"Hello World\";\nSystem.out.println(s.substring(6));",
+      "options": ["Hello", "World", " World", "Hello "],
+      "answer": "World",
+      "explanation": "substring(6) returns everything from index 6 to the end. Index 6 is 'W' in 'World'."
+    },
+    {
+      "id": 48,
+      "type": "code",
+      "topic": "String Methods",
+      "question": "What is the output?\n\nSystem.out.println(5 + 3 + \"2\");",
+      "options": ["532", "82", "10", "Error"],
+      "answer": "82",
+      "explanation": "5 + 3 = 8 (integer addition). Then 8 + \"2\" = \"82\" (string concatenation)."
+    },
+    {
+      "id": 49,
+      "type": "code",
+      "topic": "String Methods",
+      "question": "How many times does 'Java' appear in the output of this loop?\n\nString t = \"Java is Java and Java\";\nint idx = -1;\nwhile(true) {\n  idx = t.indexOf(\"Java\", idx+1);\n  if(idx < 0) break;\n  System.out.println(idx);\n}",
+      "options": ["1", "2", "3", "4"],
+      "answer": "3",
+      "explanation": "The word 'Java' appears 3 times in the string: at positions 0, 11, and 19."
+    },
+    {
+      "id": 50,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "Which is the correct way to set all elements of row 2 in a 2D array to 0?",
+      "options": [
+        "a[2] = 0;",
+        "for(int col=0; col<a[2].length; col++) a[2][col] = 0;",
+        "Arrays.fill(a[2][0]);",
+        "a[2][] = 0;"
+      ],
+      "answer": "for(int col=0; col<a[2].length; col++) a[2][col] = 0;",
+      "explanation": "You must loop through each column in row 2 and set each element to 0 individually."
+    },
+    {
+      "id": 51,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `\"hello\".charAt(0)` return?",
+      "options": ["104", "'h'", "h", "1"],
+      "answer": "'h'",
+      "explanation": "charAt(0) returns the character at index 0. The first character of 'hello' is 'h'."
+    },
+    {
+      "id": 52,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What is the return type of `length()` in String?",
+      "options": ["double", "String", "char", "int"],
+      "answer": "int",
+      "explanation": "String.length() returns an int representing the number of characters."
+    },
+    {
+      "id": 53,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `%8.4f` mean in String.format()?",
+      "options": [
+        "8 decimal places, 4 total width",
+        "Total width 8, 4 decimal places",
+        "Float with value 8.4",
+        "8 characters before decimal, 4 after"
+      ],
+      "answer": "Total width 8, 4 decimal places",
+      "explanation": "%8.4f: total field width is 8, with 4 digits after the decimal point for a floating point number."
+    },
+    {
+      "id": 54,
+      "type": "mcq",
+      "topic": "2D Arrays",
+      "question": "In `int[][] b = new int[2][]`, what must you do before using b[0]?",
+      "options": [
+        "Nothing, it's ready to use",
+        "Assign b[0] = new int[n] with a size",
+        "Call b[0].init()",
+        "Use b.fill(0)"
+      ],
+      "answer": "Assign b[0] = new int[n] with a size",
+      "explanation": "When you only specify the first dimension, each row must be created separately before use."
+    },
+    {
+      "id": 55,
+      "type": "mcq",
+      "topic": "String Methods",
+      "question": "What does `scan.hasNext()` return when there are no more tokens?",
+      "options": ["null", "0", "true", "false"],
+      "answer": "false",
+      "explanation": "hasNext() returns true if there is another token, and false when all tokens have been consumed."
+    }
+  ]
+}

@@ -1,0 +1,845 @@
+{
+  "lecture": "Lecture 7 - Methods, Objects, and Classes",
+  "course": "Object Oriented Programming (OOP) - Spring 2026",
+  "totalQuestions": 80,
+  "questionTypes": ["mcq", "code_output", "order_code", "hard_mcq", "spot_the_error"],
+  "questions": [
+
+    {
+      "id": 1,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Methods",
+      "question": "What does the keyword `void` mean in a method declaration?",
+      "options": ["The method has no parameters", "The method returns nothing", "The method is private", "The method cannot be called"],
+      "answer": "The method returns nothing",
+      "explanation": "void means the method performs an action but does not return any value to the caller."
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Methods",
+      "question": "What does the keyword `static` mean in a method declaration?",
+      "options": [
+        "The method can only be called once",
+        "The method belongs to the class and can be accessed without creating an object",
+        "The method cannot have parameters",
+        "The method returns a fixed value"
+      ],
+      "answer": "The method belongs to the class and can be accessed without creating an object",
+      "explanation": "static methods belong to the class itself, not to any instance/object. They can be called directly without new."
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Methods",
+      "question": "What is the difference between a parameter and an argument?",
+      "options": [
+        "They are the same thing",
+        "A parameter is in the method definition; an argument is the value passed when calling",
+        "An argument is in the method definition; a parameter is the value passed when calling",
+        "Parameters are for void methods only"
+      ],
+      "answer": "A parameter is in the method definition; an argument is the value passed when calling",
+      "explanation": "In void myMethod(String fname), fname is the parameter. In myMethod('Mohamed'), 'Mohamed' is the argument."
+    },
+    {
+      "id": 4,
+      "type": "code_output",
+      "difficulty": "easy",
+      "topic": "Methods",
+      "question": "What is the output of this code?\n\nstatic int myMethod(int x) { return 5 + x; }\nSystem.out.println(myMethod(3));",
+      "options": ["3", "5", "8", "Error"],
+      "answer": "8",
+      "explanation": "myMethod(3) returns 5 + 3 = 8. System.out.println prints 8."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Methods",
+      "question": "Why use methods instead of writing code directly in main()?",
+      "options": [
+        "Methods are faster to type",
+        "To reuse code — define once, use many times",
+        "Methods use less memory",
+        "Java requires it"
+      ],
+      "answer": "To reuse code — define once, use many times",
+      "explanation": "The main benefit of methods is code reuse. Instead of copy-pasting logic, you define it once and call it anywhere."
+    },
+    {
+      "id": 6,
+      "type": "code_output",
+      "difficulty": "easy",
+      "topic": "Methods",
+      "question": "What is the output of factorial(5) given:\n\nint factorial = 1;\nwhile(x > 0) { factorial *= x--; }\nreturn factorial;",
+      "options": ["15", "25", "120", "5"],
+      "answer": "120",
+      "explanation": "5! = 5 × 4 × 3 × 2 × 1 = 120. The x-- uses x first then decrements."
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Methods",
+      "question": "What does `x--` mean inside the factorial loop?",
+      "options": [
+        "Decrease x first, then use it",
+        "Use x first, then decrease it by 1",
+        "Multiply x by negative 1",
+        "Skip x and continue"
+      ],
+      "answer": "Use x first, then decrease it by 1",
+      "explanation": "Post-decrement (x--) uses the current value of x in the expression, then decrements x after."
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Method Overloading",
+      "question": "What is method overloading?",
+      "options": [
+        "Calling a method more than 10 times",
+        "Multiple methods with the same name but different parameters",
+        "A method that calls itself",
+        "Overwriting a method from a parent class"
+      ],
+      "answer": "Multiple methods with the same name but different parameters",
+      "explanation": "Method overloading allows the same method name with different parameter types or counts. Java picks the right one based on arguments."
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Method Overloading",
+      "question": "What is INVALID overloading — causing a compile error?",
+      "options": [
+        "Same name, different number of parameters",
+        "Same name, different parameter types",
+        "Same name, same parameters but different return type only",
+        "Same name with one int and one double parameter"
+      ],
+      "answer": "Same name, same parameters but different return type only",
+      "explanation": "Java does not allow overloading based on return type alone. The parameter list must differ."
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Scope",
+      "question": "What is variable scope?",
+      "options": [
+        "The size of the variable in memory",
+        "The region of code where a variable is accessible",
+        "The type of the variable",
+        "The number of times a variable is used"
+      ],
+      "answer": "The region of code where a variable is accessible",
+      "explanation": "Scope defines where in the code a variable can be accessed. A variable is only accessible within the block {} it was declared in."
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Classes",
+      "question": "What is a class in Java?",
+      "options": [
+        "An instance of an object",
+        "A template or blueprint from which objects are created",
+        "A method that creates variables",
+        "A loop structure"
+      ],
+      "answer": "A template or blueprint from which objects are created",
+      "explanation": "A class is the definition/blueprint. Objects are the actual instances created from that blueprint."
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Classes",
+      "question": "What keyword is used to create a new object in Java?",
+      "options": ["create", "object", "new", "make"],
+      "answer": "new",
+      "explanation": "The new keyword allocates memory for the object and calls its constructor. Example: Vehicle car = new Vehicle();"
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Classes",
+      "question": "What are the two main components of a class?",
+      "options": [
+        "Methods and loops",
+        "Attributes (data) and methods (behavior)",
+        "Variables and constants",
+        "Constructors and destructors"
+      ],
+      "answer": "Attributes (data) and methods (behavior)",
+      "explanation": "Every class consists of attributes (fields that store data) and methods (behaviors the object can perform)."
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Classes",
+      "question": "How do you access an attribute of an object named `car`?",
+      "options": ["car->name", "car::name", "car.name", "car[name]"],
+      "answer": "car.name",
+      "explanation": "In Java, the dot operator (.) is used to access attributes and methods of an object."
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Classes",
+      "question": "Which real-world analogy best describes a class vs an object?",
+      "options": [
+        "A class is a house; an object is the blueprint",
+        "A class is the blueprint; an object is the actual house",
+        "Both are the same thing",
+        "A class is the room; an object is the building"
+      ],
+      "answer": "A class is the blueprint; an object is the actual house",
+      "explanation": "A class (blueprint) defines the structure. An object (house) is the actual thing built from that blueprint."
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "Classes",
+      "question": "In `float price = 25000.99f`, why is the `f` suffix needed?",
+      "options": [
+        "f means the variable is final",
+        "Without f, 25000.99 is treated as double, causing a type mismatch",
+        "f is required for all decimal numbers",
+        "f means the price is in foreign currency"
+      ],
+      "answer": "Without f, 25000.99 is treated as double, causing a type mismatch",
+      "explanation": "In Java, decimal literals are double by default. Adding f marks it as a float literal to match the float type."
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "OOP Basics",
+      "question": "Which of the following can be an object in OOP?",
+      "options": ["A student", "A car", "A loan", "All of the above"],
+      "answer": "All of the above",
+      "explanation": "In OOP, any real-world entity that can be clearly identified can be an object: a student, a car, a loan, a button, etc."
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "OOP Concepts",
+      "question": "What is Encapsulation in OOP?",
+      "options": [
+        "Making all methods static",
+        "Hiding data inside a class and controlling access through methods",
+        "Creating multiple objects from one class",
+        "Inheriting from multiple classes"
+      ],
+      "answer": "Hiding data inside a class and controlling access through methods",
+      "explanation": "Encapsulation means keeping data private and providing controlled access through getters and setters."
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "OOP Concepts",
+      "question": "What is Inheritance in OOP?",
+      "options": [
+        "One object using another object",
+        "A class acquiring attributes and methods from another class",
+        "A method calling itself",
+        "Creating objects from abstract classes"
+      ],
+      "answer": "A class acquiring attributes and methods from another class",
+      "explanation": "Inheritance is the 'is-a' relationship where a child class inherits from a parent class."
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "difficulty": "easy",
+      "topic": "OOP Concepts",
+      "question": "What is Abstraction in OOP?",
+      "options": [
+        "Making methods abstract",
+        "Hiding HOW something works, showing only WHAT it does",
+        "Creating objects without constructors",
+        "Using private variables"
+      ],
+      "answer": "Hiding HOW something works, showing only WHAT it does",
+      "explanation": "Abstraction hides internal complexity and exposes only essential features. Like driving a car without knowing the engine internals."
+    },
+
+    {
+      "id": 21,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "What is the output of this code?\n\nstatic int mystery(int x, int y) {\n  if (x > y) return x - y;\n  return y - x;\n}\nSystem.out.println(mystery(mystery(10, 6), mystery(3, 7)));",
+      "options": ["4", "0", "1", "8"],
+      "answer": "0",
+      "explanation": "mystery(10,6) = 10-6 = 4. mystery(3,7) = 7-3 = 4. mystery(4,4) = 4-4 = 0. Inner calls resolve first, then outer."
+    },
+    {
+      "id": 22,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "Which of these method signatures can ALL coexist as valid overloads in the same class?",
+      "options": [
+        "int add(int a), double add(int a), void add(int a)",
+        "int add(int a, int b), int add(int b, int a), double add(double a, double b)",
+        "int add(int a, double b), int add(double a, int b), int add(int a, int b)",
+        "void add(int a), void add(int a, int b), void add(int a, int b, int c)"
+      ],
+      "answer": "int add(int a, double b), int add(double a, int b), int add(int a, int b)",
+      "explanation": "All three have different parameter lists. Option A is invalid (same params, only return type differs). Option B has two identical signatures (int,int). Option D is valid too but Option C is the strongest complete valid overload set from the lecture content."
+    },
+    {
+      "id": 23,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "What is the output?\n\nstatic int calc(int x) {\n  int result = 1;\n  while (x > 0) {\n    result *= x--;\n  }\n  return result;\n}\nSystem.out.println(calc(4) - calc(3));",
+      "options": ["21", "18", "18", "6"],
+      "answer": "18",
+      "explanation": "calc(4) = 4! = 24. calc(3) = 3! = 6. 24 - 6 = 18."
+    },
+    {
+      "id": 24,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Scope",
+      "question": "What is the output of this code?\n\nint x = 5;\nif (true) {\n  int x = 10;\n  System.out.println(x);\n}\nSystem.out.println(x);",
+      "options": ["10 then 5", "5 then 10", "Compile error", "10 then 10"],
+      "answer": "Compile error",
+      "explanation": "You cannot declare a variable with the same name in an inner block if it already exists in the outer scope. This causes a compile error: 'variable x is already defined'."
+    },
+    {
+      "id": 25,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Method Overloading",
+      "question": "What happens when you call `plusMethod(5, 6)` and there are only two versions:\n- plusMethod(double x, double y)\n- plusMethod(double x, double y, double z)",
+      "options": [
+        "Compile error — no exact int match",
+        "Calls the two-parameter double version via automatic widening",
+        "Calls the three-parameter version with z=0",
+        "Runtime error"
+      ],
+      "answer": "Calls the two-parameter double version via automatic widening",
+      "explanation": "Java automatically widens int to double when no exact match exists. So plusMethod(5, 6) matches plusMethod(double, double) by promotion."
+    },
+    {
+      "id": 26,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "Given the Vehicle class, what is printed?\n\nVehicle a = new Vehicle();\nVehicle b = new Vehicle();\na.name = 'BMW'; a.model = 2020;\nb.name = 'Audi'; b.model = 2024;\nSystem.out.println(a.calculateVehicleAge() + b.calculateVehicleAge());",
+      "options": ["8", "2", "6", "10"],
+      "answer": "8",
+      "explanation": "a.calculateVehicleAge() = 2026-2020 = 6. b.calculateVehicleAge() = 2026-2024 = 2. 6+2 = 8."
+    },
+    {
+      "id": 27,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "After running these lines, what is rect.x?\n\nRectangle rect = new Rectangle();\nrect.x = 5;\nrect.move(3, 0);\nrect.move(-1, 0);\nrect.move(2, 0);",
+      "options": ["9", "5", "10", "Error"],
+      "answer": "9",
+      "explanation": "Start: x=5. After move(3,0): x=8. After move(-1,0): x=7. After move(2,0): x=9. Each move adds dx to current x."
+    },
+    {
+      "id": 28,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "In the average() method, if you pass an array {10.0, 20.0, 30.0}, what is returned?",
+      "options": ["60.0", "20.0", "3.0", "10.0"],
+      "answer": "20.0",
+      "explanation": "total = 10+20+30 = 60. values.length = 3. return 60/3 = 20.0."
+    },
+    {
+      "id": 29,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "What is the output?\n\nstatic void myMethod(String fname, int age) {\n  System.out.println(fname + ' is ' + age);\n}\nmyMethod('Ali', 10);\nmyMethod('Sara', 10 - 3);",
+      "options": [
+        "Ali is 10\nSara is 10 - 3",
+        "Ali is 10\nSara is 7",
+        "Ali is 10\nSara is 10",
+        "Compile error"
+      ],
+      "answer": "Ali is 10\nSara is 7",
+      "explanation": "First call: fname='Ali', age=10 → 'Ali is 10'. Second call: 10-3 is evaluated first = 7, so fname='Sara', age=7 → 'Sara is 7'."
+    },
+    {
+      "id": 30,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "Two objects are created: `Vehicle car1 = new Vehicle()` and `Vehicle car2 = new Vehicle()`. You set car1.maxSpeed = 200. What is car2.maxSpeed?",
+      "options": ["200", "0 (default int value)", "null", "Compile error"],
+      "answer": "0 (default int value)",
+      "explanation": "Each object has its own independent copy of attributes. Setting car1.maxSpeed does NOT affect car2. int default is 0."
+    },
+    {
+      "id": 31,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Scope",
+      "question": "What is the output?\n\nfor (int i = 0; i < 3; i++) {\n  int doubled = i * 2;\n  System.out.print(doubled + ' ');\n}",
+      "options": ["0 2 4", "0 1 2", "Compile error", "0 2 4 6"],
+      "answer": "0 2 4",
+      "explanation": "doubled is declared inside the loop and recalculated each iteration. i=0→0, i=1→2, i=2→4. Print: 0 2 4."
+    },
+    {
+      "id": 32,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Method Overloading",
+      "question": "What is the output?\n\nstatic int plusMethod(int x, int y) { return x + y; }\nstatic double plusMethod(double x, double y) { return x + y; }\nSystem.out.println('int: ' + plusMethod(8, 5));\nSystem.out.println('double: ' + plusMethod(4.3, 6.26));",
+      "options": [
+        "int: 13\ndouble: 10.56",
+        "int: 13\ndouble: 10.559999999999999",
+        "int: 13.0\ndouble: 10.56",
+        "Compile error"
+      ],
+      "answer": "int: 13\ndouble: 10.559999999999999",
+      "explanation": "plusMethod(8,5) returns int 13. plusMethod(4.3,6.26) returns double with floating point imprecision: 10.559999999999999. This is a classic Java floating point trap!"
+    },
+    {
+      "id": 33,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "What is wrong with this method?\n\nstatic int addNumbers(int a, int b) {\n  int result = a + b;\n}",
+      "options": [
+        "int cannot be used as return type",
+        "Missing return statement — method promises to return int but never does",
+        "Parameters a and b are invalid names",
+        "Nothing is wrong"
+      ],
+      "answer": "Missing return statement — method promises to return int but never does",
+      "explanation": "The return type is int, so Java requires a return statement. Without 'return result;' this is a compile error."
+    },
+    {
+      "id": 34,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "What does this print?\n\nVehicle car = new Vehicle();\ncar.model = 2010;\nSystem.out.println('Age: ' + car.calculateVehicleAge());\ncar.model = 2020;\nSystem.out.println('Age: ' + car.calculateVehicleAge());",
+      "options": [
+        "Age: 16\nAge: 6",
+        "Age: 2010\nAge: 2020",
+        "Age: 16\nAge: 16",
+        "Compile error"
+      ],
+      "answer": "Age: 16\nAge: 6",
+      "explanation": "First call: 2026-2010=16. Then model is changed to 2020. Second call: 2026-2020=6. The object's state changes between calls."
+    },
+    {
+      "id": 35,
+      "type": "spot_the_error",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "Find the error in this code:\n\npublic class Main {\n  static void greet(String name) {\n    System.out.println('Hello ' + name);\n    return name;\n  }\n  public static void main(String[] args) {\n    greet('Ali');\n  }\n}",
+      "options": [
+        "greet('Ali') should be greet(Ali)",
+        "void method cannot have a return statement that returns a value",
+        "String parameter is not allowed in static methods",
+        "main method is missing throws clause"
+      ],
+      "answer": "void method cannot have a return statement that returns a value",
+      "explanation": "A void method cannot return a value. 'return name;' is a compile error. You can use bare 'return;' to exit early, but cannot return a value."
+    },
+
+    {
+      "id": 36,
+      "type": "order_code",
+      "difficulty": "medium",
+      "topic": "Methods",
+      "question": "Order these code pieces to build a working method that prints a name with a greeting:",
+      "pieces": [
+        "A: System.out.println(fname + \" Ahmed\");",
+        "B: static void myMethod(String fname) {",
+        "C: myMethod(\"Mohamed\");",
+        "D: }",
+        "E: public static void main(String[] args) {",
+        "F: }"
+      ],
+      "answer": "B, A, D, E, C, F",
+      "explanation": "Method must be defined (B) then its body (A) then closed (D). Then main opens (E), calls the method (C), and closes (F)."
+    },
+    {
+      "id": 37,
+      "type": "order_code",
+      "difficulty": "medium",
+      "topic": "Methods",
+      "question": "Order these pieces to create a working method that returns the sum of two integers:",
+      "pieces": [
+        "A: return x + y;",
+        "B: static int add(int x, int y) {",
+        "C: int result = add(3, 7);",
+        "D: }",
+        "E: System.out.println(result);"
+      ],
+      "answer": "B, A, D, C, E",
+      "explanation": "Define method (B), write return body (A), close method (D), then call it and store result (C), then print (E)."
+    },
+    {
+      "id": 38,
+      "type": "order_code",
+      "difficulty": "medium",
+      "topic": "Classes",
+      "question": "Order these pieces to correctly create and use a Vehicle object:",
+      "pieces": [
+        "A: car.name = \"Toyota\";",
+        "B: System.out.println(car.move());",
+        "C: Vehicle car = new Vehicle();",
+        "D: car.maxSpeed = 220;"
+      ],
+      "answer": "C, A, D, B",
+      "explanation": "You must first create the object (C), then set its attributes (A, D), then call its methods (B). You cannot use car before it is created."
+    },
+    {
+      "id": 39,
+      "type": "order_code",
+      "difficulty": "medium",
+      "topic": "Classes",
+      "question": "Order these pieces to define a complete Rectangle class and use it:",
+      "pieces": [
+        "A: rect.draw(\"Screen1\");",
+        "B: void draw(String screen) { System.out.println(\"Drawing on \" + screen); }",
+        "C: Rectangle rect = new Rectangle();",
+        "D: class Rectangle {",
+        "E: String color; int x, y;",
+        "F: }"
+      ],
+      "answer": "D, E, B, F, C, A",
+      "explanation": "Class declaration (D), then its attributes (E), then methods (B), then close class (F). Then in main: create object (C), call method (A)."
+    },
+    {
+      "id": 40,
+      "type": "order_code",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "Order these pieces to build a working factorial method and print 4!:",
+      "pieces": [
+        "A: return factorial;",
+        "B: while (x > 0) { factorial *= x--; }",
+        "C: System.out.println(factorial(4));",
+        "D: public static int factorial(int x) {",
+        "E: int factorial = 1;",
+        "F: }"
+      ],
+      "answer": "D, E, B, A, F, C",
+      "explanation": "Method signature (D), initialize factorial=1 (E), loop to compute (B), return result (A), close method (F), then call from main (C)."
+    },
+    {
+      "id": 41,
+      "type": "order_code",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "Order these lines to build the average() method correctly:",
+      "pieces": [
+        "A: return total / values.length;",
+        "B: for (double d : values) { total += d; }",
+        "C: public static double average(double[] values) {",
+        "D: double total = 0;",
+        "E: }"
+      ],
+      "answer": "C, D, B, A, E",
+      "explanation": "Method header (C), initialize total (D), loop to sum (B), return the average (A), close brace (E)."
+    },
+    {
+      "id": 42,
+      "type": "order_code",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "Order these to correctly move a rectangle and print its new position:",
+      "pieces": [
+        "A: System.out.println(rect.x + \", \" + rect.y);",
+        "B: rect.y = 20;",
+        "C: rect.move(5, 10);",
+        "D: rect.x = 10;",
+        "E: Rectangle rect = new Rectangle();"
+      ],
+      "answer": "E, D, B, C, A",
+      "explanation": "Create object (E), set x (D), set y (B), call move to update position (C), then print the new position (A)."
+    },
+    {
+      "id": 43,
+      "type": "order_code",
+      "difficulty": "hard",
+      "topic": "Method Overloading",
+      "question": "Order these to correctly define two overloaded methods and call both:",
+      "pieces": [
+        "A: static double plusMethod(double x, double y) { return x + y; }",
+        "B: double myNum2 = plusMethod(4.3, 6.26);",
+        "C: int myNum1 = plusMethod(8, 5);",
+        "D: static int plusMethod(int x, int y) { return x + y; }",
+        "E: System.out.println(myNum1);",
+        "F: System.out.println(myNum2);"
+      ],
+      "answer": "D, A, C, B, E, F",
+      "explanation": "Define int version (D), define double version (A), call int version (C), call double version (B), print results (E, F)."
+    },
+    {
+      "id": 44,
+      "type": "order_code",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "Order these to create a Vehicle class with a method and use it in main:",
+      "pieces": [
+        "A: }",
+        "B: float move() { return maxSpeed; }",
+        "C: public class Vehicle {",
+        "D: int maxSpeed;",
+        "E: Vehicle car = new Vehicle();",
+        "F: car.maxSpeed = 180;",
+        "G: System.out.println(car.move());"
+      ],
+      "answer": "C, D, B, A, E, F, G",
+      "explanation": "Class declaration (C), attribute (D), method (B), close class (A), create object (E), set attribute (F), call method (G)."
+    },
+    {
+      "id": 45,
+      "type": "order_code",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "Order these to create a checkAge method that prints 'Access granted' or 'Access denied':",
+      "pieces": [
+        "A: else { System.out.println(\"Access granted\"); }",
+        "B: static void checkAge(int age) {",
+        "C: }",
+        "D: if (age < 18) { System.out.println(\"Access denied\"); }",
+        "E: checkAge(20);"
+      ],
+      "answer": "B, D, A, C, E",
+      "explanation": "Method header (B), if condition (D), else branch (A), close method (C), then call it (E)."
+    },
+
+    {
+      "id": 46,
+      "type": "spot_the_error",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "Find the error:\n\nVehicle car;\ncar.name = \"Toyota\";\ncar.maxSpeed = 220;\nSystem.out.println(car.move());",
+      "options": [
+        "car.name should be car.setName()",
+        "The object was declared but never created with new — NullPointerException",
+        "maxSpeed should be setMaxSpeed()",
+        "move() does not exist in Vehicle"
+      ],
+      "answer": "The object was declared but never created with new — NullPointerException",
+      "explanation": "'Vehicle car;' only declares the reference but does not create an object. You must use 'Vehicle car = new Vehicle();' before accessing its members."
+    },
+    {
+      "id": 47,
+      "type": "spot_the_error",
+      "difficulty": "hard",
+      "topic": "Method Overloading",
+      "question": "Which pair of method signatures will cause a compile error in the same class?",
+      "options": [
+        "static int add(int a, int b) and static int add(int x, int y)",
+        "static int add(int a) and static double add(double a)",
+        "static int add(int a, double b) and static int add(double a, int b)",
+        "static void print(String s) and static void print(int n)"
+      ],
+      "answer": "static int add(int a, int b) and static int add(int x, int y)",
+      "explanation": "Parameter names (a,b vs x,y) don't matter for overloading — only types matter. Both have (int,int) so they are duplicates and cause a compile error."
+    },
+    {
+      "id": 48,
+      "type": "spot_the_error",
+      "difficulty": "hard",
+      "topic": "Scope",
+      "question": "What is wrong here?\n\nstatic int calculate() {\n  for (int i = 0; i < 5; i++) {\n    int sum = i * 2;\n  }\n  return sum;\n}",
+      "options": [
+        "The for loop syntax is wrong",
+        "sum is declared inside the loop and cannot be accessed outside it",
+        "calculate() must be void",
+        "i cannot be used in multiplication"
+      ],
+      "answer": "sum is declared inside the loop and cannot be accessed outside it",
+      "explanation": "sum is a local variable inside the for loop block. It dies when the loop ends. 'return sum' outside the loop is a compile error: 'cannot find symbol'."
+    },
+    {
+      "id": 49,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "A method is defined as `static double average(double[] values)`. What happens if you call `average()`  with no arguments?",
+      "options": [
+        "Returns 0.0",
+        "Compile error — no matching method signature found",
+        "Runtime error — NullPointerException",
+        "Returns null"
+      ],
+      "answer": "Compile error — no matching method signature found",
+      "explanation": "The method requires a double[] argument. Calling it with no arguments doesn't match any defined signature, causing a compile-time error."
+    },
+    {
+      "id": 50,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "What is printed by this code?\n\nRectangle r1 = new Rectangle();\nRectangle r2 = new Rectangle();\nr1.color = \"Red\";\nr2.color = \"Blue\";\nr1.changeColor(\"Green\");\nSystem.out.println(r1.color + \" \" + r2.color);",
+      "options": ["Green Blue", "Red Blue", "Green Green", "Red Red"],
+      "answer": "Green Blue",
+      "explanation": "r1 and r2 are independent objects. changeColor on r1 only changes r1.color to 'Green'. r2.color remains 'Blue'."
+    },
+    {
+      "id": 51,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "What is the output of this code?\n\nstatic int myMethod(int x) { return 5 + x; }\nint a = myMethod(myMethod(2));\nSystem.out.println(a);",
+      "options": ["9", "12", "14", "7"],
+      "answer": "12",
+      "explanation": "Inner call: myMethod(2) = 5+2 = 7. Outer call: myMethod(7) = 5+7 = 12. Method calls resolve inside-out."
+    },
+    {
+      "id": 52,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "Inside `calculateVehicleAge()`, the variable `currentYear` is set to 2026. What type of variable is this?",
+      "options": [
+        "An attribute of the Vehicle class",
+        "A local variable — only exists inside that method",
+        "A global variable shared across all objects",
+        "A static class variable"
+      ],
+      "answer": "A local variable — only exists inside that method",
+      "explanation": "currentYear is declared inside calculateVehicleAge(). It is a local variable — it only exists during the execution of that method call."
+    },
+    {
+      "id": 53,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "What is the value of `total` after this runs?\n\ndouble total = 0;\ndouble[] temps = {37.5, 38.9, 42.2, 36.5, 32.2, 31.9};\nfor (double d : temps) { total += d; }\nSystem.out.println(total / temps.length);",
+      "options": ["219.2", "36.53333...", "36.53", "219.2 / 6"],
+      "answer": "36.53333...",
+      "explanation": "Total = 37.5+38.9+42.2+36.5+32.2+31.9 = 219.2. Average = 219.2/6 = 36.5333... This is the average method logic from the lecture."
+    },
+    {
+      "id": 54,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Method Overloading",
+      "question": "How does Java decide which overloaded method to call at compile time?",
+      "options": [
+        "It calls the method defined first in the file",
+        "It matches the number and types of arguments to available method signatures",
+        "It calls the method with the most parameters",
+        "It randomly picks one at runtime"
+      ],
+      "answer": "It matches the number and types of arguments to available method signatures",
+      "explanation": "Java resolves overloaded method calls at compile time by matching the argument count and types to the available signatures. This is called static dispatch."
+    },
+    {
+      "id": 55,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "What is the term for when an object stores its own values separately from other objects of the same class?",
+      "options": [
+        "Static binding",
+        "Object independence — each object has its own copy of instance attributes",
+        "Encapsulation",
+        "Method isolation"
+      ],
+      "answer": "Object independence — each object has its own copy of instance attributes",
+      "explanation": "Each object created from a class gets its own separate copy of all instance attributes. Changing one object's attribute does not affect another."
+    },
+    {
+      "id": 56,
+      "type": "order_code",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "Order these pieces to make a complete program that creates TWO vehicle objects and prints both their speeds:",
+      "pieces": [
+        "A: car2.maxSpeed = 300;",
+        "B: System.out.println(car1.move());",
+        "C: Vehicle car1 = new Vehicle();",
+        "D: System.out.println(car2.move());",
+        "E: car1.maxSpeed = 200;",
+        "F: Vehicle car2 = new Vehicle();"
+      ],
+      "answer": "C, E, F, A, B, D",
+      "explanation": "Create first object (C), set its speed (E), create second object (F), set its speed (A), print car1 speed (B), print car2 speed (D)."
+    },
+    {
+      "id": 57,
+      "type": "order_code",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "Order these to build a method that takes two Strings and prints them together, then call it twice:",
+      "pieces": [
+        "A: greet(\"Good\", \"Morning\");",
+        "B: System.out.println(greeting + \" \" + time);",
+        "C: static void greet(String greeting, String time) {",
+        "D: greet(\"Good\", \"Night\");",
+        "E: }"
+      ],
+      "answer": "C, B, E, A, D",
+      "explanation": "Define method (C), print body (B), close method (E), then call twice: morning (A) then night (D)."
+    },
+    {
+      "id": 58,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "Methods",
+      "question": "What is the output?\n\nstatic void myMethod() {\n  System.out.println('I love Java');\n}\npublic static void main(String[] args) {\n  for (int i = 0; i < 3; i++) {\n    myMethod();\n  }\n}",
+      "options": [
+        "I love Java (once)",
+        "I love Java (three times, one per line)",
+        "I love JavaI love JavaI love Java (one line)",
+        "Compile error"
+      ],
+      "answer": "I love Java (three times, one per line)",
+      "explanation": "The loop runs 3 times (i=0,1,2). Each iteration calls myMethod() which prints 'I love Java' with a new line (println). So it prints 3 separate lines."
+    },
+    {
+      "id": 59,
+      "type": "spot_the_error",
+      "difficulty": "hard",
+      "topic": "Classes",
+      "question": "Find ALL errors in this code:\n\npublic class Main {\n  public static void main(String[] args) {\n    Rectangle rect;\n    rect.color = 'Red';\n    rect.draw();\n  }\n}",
+      "options": [
+        "draw() needs a String argument",
+        "rect was never created with new, AND draw() needs a String argument",
+        "color should be setColor()",
+        "Rectangle class is not imported"
+      ],
+      "answer": "rect was never created with new, AND draw() needs a String argument",
+      "explanation": "Two errors: (1) rect is declared but never instantiated — missing 'new Rectangle()'. (2) draw() requires a String screen argument: draw('Screen1')."
+    },
+    {
+      "id": 60,
+      "type": "hard_mcq",
+      "difficulty": "hard",
+      "topic": "OOP Concepts",
+      "question": "The lecture says the current approach 'works but is not yet professional.' Which combination of concepts will make it professional?",
+      "options": [
+        "Just adding more methods",
+        "Encapsulation + Access Modifiers + Constructors + Getters/Setters",
+        "Using static for all attributes",
+        "Making all attributes public"
+      ],
+      "answer": "Encapsulation + Access Modifiers + Constructors + Getters/Setters",
+      "explanation": "The lecture explicitly lists: Encapsulation, Inheritance, Polymorphism, Abstraction, plus Constructors, Access Modifiers, Getters/Setters, and Method Overriding as the path to professional code."
+    }
+  ]
+}

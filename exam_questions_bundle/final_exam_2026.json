@@ -1,0 +1,734 @@
+{
+  "course": "Object Oriented Programming - Java",
+  "exam": "Final Comprehensive Exam Mock",
+  "questions": [
+    {
+      "id": "FIN_001",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "Suppose you define a Java class as `public class Test {}`, the source code should be stored in a file named:",
+      "options": {
+        "a": "Test.class",
+        "b": "Test.doc",
+        "c": "Test.java",
+        "d": "Any name with extension .java"
+      },
+      "answer": "c",
+      "explanation": "Java source code files must have the same name as the public class they contain, followed by the .java extension.[cite: 19]"
+    },
+    {
+      "id": "FIN_002",
+      "type": "mcq_error",
+      "difficulty": "easy",
+      "question": "The following code has:\npublic class Test {\npublic static void main(String[] args) {\nSystem.out.println(\"Welcome to Java!);\n}\n}",
+      "options": {
+        "a": "a compile error",
+        "b": "a runtime error",
+        "c": "a logic error",
+        "d": "a successful run."
+      },
+      "answer": "a",
+      "explanation": "There is a missing closing double quote (\") after the word Java!, which causes a compile error.[cite: 19]"
+    },
+    {
+      "id": "FIN_003",
+      "type": "mcq_output",
+      "difficulty": "medium",
+      "question": "What is the output of the following code?\nint x=0;\nif (x<4) {\nx=x+1;\nSystem.out.println(\"x is \" + x);\n}",
+      "options": {
+        "a": "x is 0",
+        "b": "x is 1",
+        "c": "x is 2",
+        "d": "x is 3"
+      },
+      "answer": "b",
+      "explanation": "x starts at 0. Since 0 < 4 is true, x is incremented by 1. The output prints 'x is 1'.[cite: 19]"
+    },
+    {
+      "id": "FIN_004",
+      "type": "mcq_output",
+      "difficulty": "hard",
+      "question": "Based on analysis of the following code:\nboolean even = false;\nif (even = true) {\nSystem.out.println(\"It is even\");\n}",
+      "options": {
+        "a": "The program has a compile error.",
+        "b": "The program has a runtime error.",
+        "c": "The program runs fine, but displays nothing.",
+        "d": "The program runs fine and displays It is even."
+      },
+      "answer": "d",
+      "explanation": "(even = true) is an assignment, not a comparison (==). It assigns true to 'even' and evaluates to true. Therefore, the if-block executes.[cite: 19]"
+    },
+    {
+      "id": "FIN_005",
+      "type": "mcq_output",
+      "difficulty": "hard",
+      "question": "What is y after the following switch statement is executed?\nint x=3; int y=4;\nswitch (x+3) {\ncase 6: y=0;\ncase 7: y=1;\ndefault: y+=1;\n}",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "answer": "b",
+      "explanation": "x+3 evaluates to 6. It matches case 6, setting y=0. Since there are no break statements, it falls through to case 7 (y=1) and then to default (y+=1), resulting in y=2.[cite: 19]"
+    },
+    {
+      "id": "FIN_006",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "If you declare an array double[] list = new double[5], the highest index in array list is:",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "2",
+        "d": "4"
+      },
+      "answer": "d",
+      "explanation": "Array indices in Java are 0-based. An array of size 5 has indices 0, 1, 2, 3, and 4.[cite: 19]"
+    },
+    {
+      "id": "FIN_007",
+      "type": "mcq_output",
+      "difficulty": "medium",
+      "question": "How many times will the following code print \"Welcome to Java\"?\nint count=0;\nwhile (count < 10) {\nSystem.out.println(\"Welcome to Java\");\ncount++;\n}",
+      "options": {
+        "a": "8",
+        "b": "9",
+        "c": "10",
+        "d": "11"
+      },
+      "answer": "c",
+      "explanation": "The loop runs for count = 0, 1, 2, ..., 9. That is exactly 10 times.[cite: 19]"
+    },
+    {
+      "id": "FIN_008",
+      "type": "mcq_output",
+      "difficulty": "hard",
+      "question": "How many times will the following code print \"Welcome to Java\"?\nint count=0;\ndo {\nSystem.out.println(\"Welcome to Java\");\n} while (count++ < 10);",
+      "options": {
+        "a": "9",
+        "b": "10",
+        "c": "11",
+        "d": "0"
+      },
+      "answer": "c",
+      "explanation": "The do-while loop executes the body first, then evaluates the condition. count++ uses post-increment, so it checks against 0 up to 10, meaning it runs 11 times.[cite: 19]"
+    },
+    {
+      "id": "FIN_009",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "Is the following loop correct?\nfor ( ; ; );",
+      "options": {
+        "a": "Yes",
+        "b": "No",
+        "c": "Compile error",
+        "d": "Runtime error"
+      },
+      "answer": "a",
+      "explanation": "Yes, it is perfectly valid syntax in Java and creates an infinite loop.[cite: 19]"
+    },
+    {
+      "id": "FIN_010",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "Suppose your method does not return any value, which of the following keywords can be used as a return type?",
+      "options": {
+        "a": "void",
+        "b": "int",
+        "c": "double",
+        "d": "public"
+      },
+      "answer": "a",
+      "explanation": "The 'void' keyword is used to specify that a method does not return any value.[cite: 19]"
+    },
+    {
+      "id": "FIN_011",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "The signature of a method consists of:",
+      "options": {
+        "a": "method name",
+        "b": "method name and parameter list",
+        "c": "return type, method name, and parameter list",
+        "d": "parameter list"
+      },
+      "answer": "b",
+      "explanation": "A method signature in Java includes only the method's name and its parameter list (types and order). It does not include the return type.[cite: 19]"
+    },
+    {
+      "id": "FIN_012",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "A variable defined inside a method is referred to as:",
+      "options": {
+        "a": "a global variable",
+        "b": "a method variable",
+        "c": "a block variable",
+        "d": "a local variable"
+      },
+      "answer": "d",
+      "explanation": "Variables declared within a method are known as local variables and only exist within the scope of that method.[cite: 19]"
+    },
+    {
+      "id": "FIN_013",
+      "type": "code_completion",
+      "difficulty": "medium",
+      "question": "Fill in the blank to read an integer from the user using a Scanner object named 'sc':\nint number = _________;",
+      "options": {
+        "a": "sc.readInt()",
+        "b": "sc.next()",
+        "c": "sc.nextInt()",
+        "d": "sc.nextLine()"
+      },
+      "answer": "c",
+      "explanation": "The correct method to read an integer using Scanner is nextInt().[cite: 19]"
+    },
+    {
+      "id": "FIN_014",
+      "type": "code_completion",
+      "difficulty": "hard",
+      "question": "To correctly reverse an array of size 'n' in place, the for loop should run how many times?\nfor (int i=0; _______; i++)",
+      "options": {
+        "a": "i < n",
+        "b": "i <= n",
+        "c": "i < n / 2",
+        "d": "i < n - 1"
+      },
+      "answer": "c",
+      "explanation": "When swapping elements to reverse an array, you only loop up to n/2. If you loop to n, you will swap the elements back to their original positions.[cite: 19]"
+    },
+    {
+      "id": "FIN_015",
+      "type": "code_completion",
+      "difficulty": "hard",
+      "question": "Fill in the blank to complete the array swap logic inside a reverse loop:\narr[i] = arr[_______];",
+      "options": {
+        "a": "n - i",
+        "b": "n - 1 - i",
+        "c": "i - 1",
+        "d": "n / 2"
+      },
+      "answer": "b",
+      "explanation": "To get the opposite element from the end of the array, you subtract the current index (i) and 1 from the total length (n).[cite: 19]"
+    },
+    {
+      "id": "FIN_016",
+      "type": "code_ordering",
+      "difficulty": "medium",
+      "question": "Arrange the following lines to correctly complete the swapping process for reversing an array:\n1. arr[n-1-i] = temp;\n2. int temp = arr[i];\n3. arr[i] = arr[n-1-i];",
+      "options": {
+        "a": "1, 2, 3",
+        "b": "2, 3, 1",
+        "c": "3, 2, 1",
+        "d": "2, 1, 3"
+      },
+      "answer": "b",
+      "explanation": "To swap: first save arr[i] into a temp variable, then overwrite arr[i] with the element from the end, and finally put the temp value into the end position.[cite: 19]"
+    },
+    {
+      "id": "FIN_017",
+      "type": "mcq_output",
+      "difficulty": "hard",
+      "question": "What is the output after the following loop terminates?\nint number = 25; int i;\nboolean isPrime = true;\nfor (i=2; i < number && isPrime; i++) {\nif (number % i == 0) isPrime = false;\n}\nSystem.out.println(\"i is \" + i + \" isPrime is \" + isPrime);",
+      "options": {
+        "a": "i is 5 isPrime is false",
+        "b": "i is 6 isPrime is false",
+        "c": "i is 5 isPrime is true",
+        "d": "i is 25 isPrime is false"
+      },
+      "answer": "b",
+      "explanation": "When i=5, 25%5==0, so isPrime becomes false. The loop update (i++) runs one last time, making i=6. Then the condition (isPrime) is checked, evaluates to false, and the loop terminates.[cite: 19]"
+    },
+    {
+      "id": "FIN_018",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "How do you declare a two-dimensional array 'b' with 3 rows and 4 columns?",
+      "options": {
+        "a": "int b[3][4];",
+        "b": "int[][] b = new int[3][4];",
+        "c": "int b = new int[3,4];",
+        "d": "int[][] b = new int[4][3];"
+      },
+      "answer": "b",
+      "explanation": "The correct syntax in Java is to specify the type with brackets, followed by the 'new' keyword and dimensions: new int[rows][columns]."
+    },
+    {
+      "id": "FIN_019",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "Which String method returns the position of the first occurrence of a specified text?",
+      "options": {
+        "a": "find()",
+        "b": "charAt()",
+        "c": "indexOf()",
+        "d": "positionOf()"
+      },
+      "answer": "c",
+      "explanation": "The indexOf() method returns the index of the first occurrence of a specified substring."
+    },
+    {
+      "id": "FIN_020",
+      "type": "mcq_output",
+      "difficulty": "hard",
+      "question": "What is the output of the following code?\nString text = \"WelcometoJavaWorld\";\nSystem.out.println(text.substring(11, 15));",
+      "options": {
+        "a": "Java",
+        "b": "avaW",
+        "c": "vaWo",
+        "d": "World"
+      },
+      "answer": "c",
+      "explanation": "Index 11 is 'v' (W=0, e=1, l=2, c=3, o=4, m=5, e=6, t=7, o=8, J=9, a=10, v=11). Substring extracts from beginIndex to endIndex-1. The characters at 11, 12, 13, 14 are 'v', 'a', 'W', 'o'."
+    },
+    {
+      "id": "FIN_021",
+      "type": "code_completion",
+      "difficulty": "medium",
+      "question": "Fill in the blank to split a string using a Scanner with a comma delimiter:\nScanner scan = new Scanner(\"21,39,87\");\nscan.____________;",
+      "options": {
+        "a": "setDelimiter(\",\")",
+        "b": "useDelimiter(\",\")",
+        "c": "split(\",\")",
+        "d": "delimiter = \",\""
+      },
+      "answer": "b",
+      "explanation": "The Scanner class uses the method useDelimiter() to define what separates the tokens."
+    },
+    {
+      "id": "FIN_022",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "A class is a ________ from which objects are created.",
+      "options": {
+        "a": "memory address",
+        "b": "primitive type",
+        "c": "blueprint",
+        "d": "method"
+      },
+      "answer": "c",
+      "explanation": "A class acts as a template, prototype, or blueprint for creating objects."
+    },
+    {
+      "id": "FIN_023",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "With method overloading, multiple methods can have the same name as long as they have:",
+      "options": {
+        "a": "different return types",
+        "b": "different access modifiers",
+        "c": "different parameters",
+        "d": "different static modifiers"
+      },
+      "answer": "c",
+      "explanation": "Method overloading occurs when methods share the same name but have a different number or type of parameters."
+    },
+    {
+      "id": "FIN_024",
+      "type": "code_ordering",
+      "difficulty": "hard",
+      "question": "Arrange the following code lines to create a working method that calculates the average of a double array:\n1. return total/values.length;\n2. public static double average(double[] values) {\n3. }\n4. for (double d : values) { total += d; }\n5. double total = 0;",
+      "options": {
+        "a": "2, 5, 4, 1, 3",
+        "b": "2, 4, 5, 1, 3",
+        "c": "5, 2, 4, 1, 3",
+        "d": "2, 5, 1, 4, 3"
+      },
+      "answer": "a",
+      "explanation": "First define the method signature (2), initialize the accumulator (5), loop to sum the values (4), return the average (1), and close the method (3)."
+    },
+    {
+      "id": "FIN_025",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "Modifiers that control visibility (like public, private, protected) are called:",
+      "options": {
+        "a": "Access Modifiers",
+        "b": "Non-Access Modifiers",
+        "c": "Class Modifiers",
+        "d": "Static Modifiers"
+      },
+      "answer": "a",
+      "explanation": "Access modifiers control who can see or use classes, methods, and variables."
+    },
+    {
+      "id": "FIN_026",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "What does the 'final' keyword do when applied to a variable?",
+      "options": {
+        "a": "It hides the variable from other classes.",
+        "b": "It makes the variable accessible without an object.",
+        "c": "It prevents the variable from being changed after initialization.",
+        "d": "It forces subclasses to implement it."
+      },
+      "answer": "c",
+      "explanation": "A final variable acts as a constant; its value cannot be reassigned once initialized."
+    },
+    {
+      "id": "FIN_027",
+      "type": "mcq_concept",
+      "difficulty": "hard",
+      "question": "Can you instantiate an object directly from an abstract class using 'new'?",
+      "options": {
+        "a": "Yes, if it has a constructor.",
+        "b": "Yes, if all methods are implemented.",
+        "c": "No, abstract classes cannot be instantiated.",
+        "d": "No, unless you use the 'static' keyword."
+      },
+      "answer": "c",
+      "explanation": "Abstract classes are incomplete blueprints and cannot be directly instantiated. You must create a subclass that extends it."
+    },
+    {
+      "id": "FIN_028",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "According to the 'Golden Rule' of Encapsulation taught in class:",
+      "options": {
+        "a": "Attributes should be public, methods should be private.",
+        "b": "Attributes should be private, methods that others need should be public.",
+        "c": "Both attributes and methods should be protected.",
+        "d": "Everything should be public for easier access."
+      },
+      "answer": "b",
+      "explanation": "Encapsulation requires data hiding (private attributes) and controlled access (public getters/setters/methods)."
+    },
+    {
+      "id": "FIN_029",
+      "type": "mcq_error",
+      "difficulty": "hard",
+      "question": "What is wrong with this setter method?\npublic void setPrice(float price) {\nprice = price;\n}",
+      "options": {
+        "a": "Missing return statement.",
+        "b": "Naming conflict causes the parameter to assign to itself; the field is not updated.",
+        "c": "Syntax error, you cannot use the same name.",
+        "d": "Nothing is wrong."
+      },
+      "answer": "b",
+      "explanation": "Without the 'this' keyword, the parameter shadows the instance variable. It assigns the parameter's value to itself, leaving the object's field unchanged."
+    },
+    {
+      "id": "FIN_030",
+      "type": "code_completion",
+      "difficulty": "medium",
+      "question": "Fill in the blank to fix the naming conflict in a setter method:\npublic void setName(String name) {\n________.name = name;\n}",
+      "options": {
+        "a": "super",
+        "b": "class",
+        "c": "this",
+        "d": "object"
+      },
+      "answer": "c",
+      "explanation": "The 'this' keyword explicitly refers to the current object's instance variable."
+    },
+    {
+      "id": "FIN_031",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "Which of the following is true about Constructors?",
+      "options": {
+        "a": "They must have a void return type.",
+        "b": "They are called manually using object.constructor().",
+        "c": "They must have the exact same name as the class.",
+        "d": "A class can only have one constructor."
+      },
+      "answer": "c",
+      "explanation": "Constructors must exactly match the class name and have NO return type at all (not even void)."
+    },
+    {
+      "id": "FIN_032",
+      "type": "code_completion",
+      "difficulty": "hard",
+      "question": "Fill in the blank to achieve constructor chaining (calling another constructor in the same class):\npublic Vehicle() {\n_______(\"Unknown\", 0, 0, 2000);\n}",
+      "options": {
+        "a": "super",
+        "b": "Vehicle",
+        "c": "new",
+        "d": "this"
+      },
+      "answer": "d",
+      "explanation": "To call an overloaded constructor from within another constructor in the same class, use this()."
+    },
+    {
+      "id": "FIN_033",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "Inheritance represents what kind of relationship?",
+      "options": {
+        "a": "Has-a",
+        "b": "Uses-a",
+        "c": "Is-a",
+        "d": "Part-of"
+      },
+      "answer": "c",
+      "explanation": "Inheritance defines an 'is-a' relationship (e.g., A Car is a Vehicle)."
+    },
+    {
+      "id": "FIN_034",
+      "type": "code_completion",
+      "difficulty": "medium",
+      "question": "Fill in the blank to call the parent class's constructor from a child class:\npublic Car(String name, int maxSpeed) {\n_________(name, maxSpeed);\n}",
+      "options": {
+        "a": "this",
+        "b": "parent",
+        "c": "super",
+        "d": "base"
+      },
+      "answer": "c",
+      "explanation": "The 'super' keyword is used inside a child class constructor to invoke the parent class's constructor."
+    },
+    {
+      "id": "FIN_035",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "Which of the following prevents a method from being overridden?",
+      "options": {
+        "a": "public",
+        "b": "protected",
+        "c": "final",
+        "d": "abstract"
+      },
+      "answer": "c",
+      "explanation": "A method declared as 'final' cannot be overridden by subclasses."
+    },
+    {
+      "id": "FIN_036",
+      "type": "mcq_concept",
+      "difficulty": "hard",
+      "question": "What is the key difference between Overloading and Overriding?",
+      "options": {
+        "a": "Overloading is in different classes; Overriding is in the same class.",
+        "b": "Overloading requires the SAME parameters; Overriding requires DIFFERENT parameters.",
+        "c": "Overloading requires DIFFERENT parameters; Overriding requires the SAME parameters.",
+        "d": "There is no difference."
+      },
+      "answer": "c",
+      "explanation": "Overloading uses the same method name with different parameters in the same class. Overriding replaces a parent method in a child class, requiring the exact same parameters."
+    },
+    {
+      "id": "FIN_037",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "Association represents what kind of relationship?",
+      "options": {
+        "a": "Is-a",
+        "b": "Has-a",
+        "c": "Uses-a",
+        "d": "Part-of"
+      },
+      "answer": "c",
+      "explanation": "Association is the weakest relationship where one class 'uses' or knows about another, but both can exist independently."
+    },
+    {
+      "id": "FIN_038",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "In a Composition relationship (e.g., Car and Engine):",
+      "options": {
+        "a": "The Engine can exist independently of the Car.",
+        "b": "The Engine is passed into the Car from the outside.",
+        "c": "The Engine is created INSIDE the Car and destroyed when the Car is destroyed.",
+        "d": "They have an 'Is-a' relationship."
+      },
+      "answer": "c",
+      "explanation": "Composition is strict ownership. The part cannot exist without the whole. It is instantiated internally."
+    },
+    {
+      "id": "FIN_039",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "Which concept hides complex implementation details and exposes only the essential features of an object?",
+      "options": {
+        "a": "Polymorphism",
+        "b": "Inheritance",
+        "c": "Aggregation",
+        "d": "Abstraction"
+      },
+      "answer": "d",
+      "explanation": "Abstraction is about showing WHAT an object does while hiding HOW it does it (e.g., calling drive() instead of manually checking fuel, engaging gear, etc.)."
+    },
+    {
+      "id": "FIN_040",
+      "type": "code_ordering",
+      "difficulty": "hard",
+      "question": "Arrange the following lines to properly implement Aggregation between a Garage and Cars:\n1. public void addCar(Car car) { \n2. public class Garage { private Car[] cars; \n3. cars[count++] = car; }\n4. }",
+      "options": {
+        "a": "2, 1, 3, 4",
+        "b": "1, 3, 2, 4",
+        "c": "2, 3, 1, 4",
+        "d": "1, 2, 3, 4"
+      },
+      "answer": "a",
+      "explanation": "First define the Garage class with an array of Cars (2), then the addCar method taking an external Car (1), add it to the array (3), and close (4)."
+    },
+    {
+      "id": "FIN_041",
+      "type": "mcq_output",
+      "difficulty": "medium",
+      "question": "What is the output?\nString s1 = \"Hello\";\nString s2 = \"World\";\nSystem.out.println(s1.concat(s2));",
+      "options": {
+        "a": "Hello World",
+        "b": "HelloWorld",
+        "c": "Hello+World",
+        "d": "Compile error"
+      },
+      "answer": "b",
+      "explanation": "The concat() method appends s2 directly to the end of s1 without any spaces."
+    },
+    {
+      "id": "FIN_042",
+      "type": "mcq_output",
+      "difficulty": "hard",
+      "question": "What is the output?\nString text = \"Computer\";\nSystem.out.println(text.compareTo(\"computer\") == 0);",
+      "options": {
+        "a": "true",
+        "b": "false",
+        "c": "0",
+        "d": "Compile error"
+      },
+      "answer": "b",
+      "explanation": "compareTo is case-sensitive. 'C' is not equal to 'c', so it returns a non-zero value, making the equality check false."
+    },
+    {
+      "id": "FIN_043",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "Which access modifier allows access from ANY class in Java?",
+      "options": {
+        "a": "private",
+        "b": "protected",
+        "c": "default",
+        "d": "public"
+      },
+      "answer": "d",
+      "explanation": "The 'public' access modifier makes members visible to all classes everywhere."
+    },
+    {
+      "id": "FIN_044",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "Which access modifier allows access ONLY within the same package and subclasses?",
+      "options": {
+        "a": "private",
+        "b": "protected",
+        "c": "default",
+        "d": "public"
+      },
+      "answer": "b",
+      "explanation": "The 'protected' access modifier restricts access to the same package, plus subclasses in any package."
+    },
+    {
+      "id": "FIN_045",
+      "type": "mcq_output",
+      "difficulty": "hard",
+      "question": "What happens when you declare a method as 'static'?",
+      "options": {
+        "a": "It can only be accessed by creating an object of the class.",
+        "b": "It cannot change any variables.",
+        "c": "It belongs to the class itself and can be called without creating an object.",
+        "d": "It must be overridden by child classes."
+      },
+      "answer": "c",
+      "explanation": "Static methods belong to the class, not to specific instances. You can call ClassName.methodName() without using 'new'."
+    },
+    {
+      "id": "FIN_046",
+      "type": "code_completion",
+      "difficulty": "medium",
+      "question": "Fill in the blank for defining a parent class that forces children to implement a method:\n_______ class Vehicle {\n  abstract void start();\n}",
+      "options": {
+        "a": "final",
+        "b": "static",
+        "c": "abstract",
+        "d": "public"
+      },
+      "answer": "c",
+      "explanation": "A class containing an abstract method must be declared with the 'abstract' keyword."
+    },
+    {
+      "id": "FIN_047",
+      "type": "code_ordering",
+      "difficulty": "hard",
+      "question": "Arrange to properly execute Composition in Java:\n1. Engine engine; \n2. class Car {\n3. this.engine = new Engine(\"V6\");\n4. Car() { \n5. } }",
+      "options": {
+        "a": "2, 1, 4, 3, 5",
+        "b": "1, 2, 4, 3, 5",
+        "c": "2, 4, 1, 3, 5",
+        "d": "4, 3, 1, 2, 5"
+      },
+      "answer": "a",
+      "explanation": "Class declaration (2), Field declaration (1), Constructor signature (4), Internal instantiation for strict ownership (3), Closing braces (5)."
+    },
+    {
+      "id": "FIN_048",
+      "type": "mcq_output",
+      "difficulty": "hard",
+      "question": "If you don't write ANY constructor in your class, what happens?",
+      "options": {
+        "a": "Compilation error.",
+        "b": "Java provides an implicit default constructor with zero arguments.",
+        "c": "The class cannot be instantiated.",
+        "d": "All fields become null permanently."
+      },
+      "answer": "b",
+      "explanation": "Java automatically provides an invisible default constructor that leaves fields at their default values (0, null, false) if no explicit constructor is written."
+    },
+    {
+      "id": "FIN_049",
+      "type": "mcq_concept",
+      "difficulty": "medium",
+      "question": "When does Polymorphism determine which overridden method to call?",
+      "options": {
+        "a": "At Compile time",
+        "b": "At Runtime",
+        "c": "During code writing",
+        "d": "It is random"
+      },
+      "answer": "b",
+      "explanation": "Method Overriding is runtime polymorphism. Java decides which specific object's method to execute while the program is running."
+    },
+    {
+      "id": "FIN_050",
+      "type": "mcq_concept",
+      "difficulty": "easy",
+      "question": "What is the primary purpose of UML (Unified Modeling Language)?",
+      "options": {
+        "a": "To compile Java code faster.",
+        "b": "To design, visualize, and document software systems visually.",
+        "c": "To replace the Java compiler.",
+        "d": "To write front-end web pages."
+      },
+      "answer": "b",
+      "explanation": "UML is a standard set of diagrams used by software developers to design and visualize classes and their relationships."
+    },
+    {
+      "id": "FIN_051",
+      "type": "mcq_output",
+      "difficulty": "hard",
+      "question": "What is the output of formatting this string?\nint x=7;\nString text = String.format(\"x=%03d\", x);\nSystem.out.println(text);",
+      "options": {
+        "a": "x=7",
+        "b": "x=  7",
+        "c": "x=007",
+        "d": "x=700"
+      },
+      "answer": "c",
+      "explanation": "The format specifier %03d means pad the integer with leading zeros until it is 3 characters wide. 7 becomes 007."
+    },
+    {
+      "id": "FIN_052",
+      "type": "code_completion",
+      "difficulty": "medium",
+      "question": "Fill in the blank to inherit from a parent class named Shape:\npublic class Circle _______ Shape {",
+      "options": {
+        "a": "implements",
+        "b": "inherits",
+        "c": "extends",
+        "d": "super"
+      },
+      "answer": "c",
+      "explanation": "The keyword 'extends' is used in Java to establish an inheritance relationship between classes."
+    }
+  ]
+}

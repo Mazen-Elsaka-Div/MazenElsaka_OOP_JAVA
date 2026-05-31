@@ -1,0 +1,1800 @@
+{
+  "course": "Object Oriented Programming - Java",
+  "lectures": [
+    {
+      "id": "lecture_1",
+      "title": "Introduction to Java",
+      "questions": [
+        {
+          "id": "L1_MCQ_C_001",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Which of the following is NOT a primitive data type in Java?",
+          "options": {
+            "a": "int",
+            "b": "boolean",
+            "c": "String",
+            "d": "char"
+          },
+          "answer": "c",
+          "explanation": "String is a class (object type), not a primitive. The 8 primitives are: byte, short, int, long, float, double, char, boolean."
+        },
+        {
+          "id": "L1_MCQ_C_002",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the correct way to declare an integer variable in Java?",
+          "options": {
+            "a": "variable x = 5;",
+            "b": "int x = 5;",
+            "c": "x = 5;",
+            "d": "Integer x == 5;"
+          },
+          "answer": "b",
+          "explanation": "Java requires explicit type declaration. 'int x = 5;' is the correct syntax with type, name, and semicolon."
+        },
+        {
+          "id": "L1_MCQ_C_003",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Which Java platform is used for mobile applications?",
+          "options": {
+            "a": "Java EE",
+            "b": "JavaFX",
+            "c": "Java SE",
+            "d": "Java ME"
+          },
+          "answer": "d",
+          "explanation": "Java ME (Micro Edition) is designed for mobile and gaming applications."
+        },
+        {
+          "id": "L1_MCQ_C_004",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the correct way to print text WITHOUT a new line in Java?",
+          "options": {
+            "a": "System.out.println()",
+            "b": "print()",
+            "c": "System.out.print()",
+            "d": "System.out.write()"
+          },
+          "answer": "c",
+          "explanation": "System.out.print() prints without adding a new line. System.out.println() adds a new line after."
+        },
+        {
+          "id": "L1_MCQ_C_005",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Which of these is the correct single-line comment syntax in Java?",
+          "options": {
+            "a": "# This is a comment",
+            "b": "-- This is a comment",
+            "c": "/* This is a comment",
+            "d": "// This is a comment"
+          },
+          "answer": "d",
+          "explanation": "Java uses // for single-line comments, just like C and C++. Python uses #."
+        },
+        {
+          "id": "L1_MCQ_C_006",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the default value of an int variable in a Java class?",
+          "options": {
+            "a": "null",
+            "b": "undefined",
+            "c": "0",
+            "d": "1"
+          },
+          "answer": "c",
+          "explanation": "Numeric primitive types default to 0, boolean defaults to false, and objects (like String) default to null."
+        },
+        {
+          "id": "L1_MCQ_C_007",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Which Scanner method reads a full line of text including spaces?",
+          "options": {
+            "a": "nextLine()",
+            "b": "next()",
+            "c": "nextString()",
+            "d": "readLine()"
+          },
+          "answer": "a",
+          "explanation": "nextLine() reads the entire line. next() only reads one word and stops at a space."
+        },
+        {
+          "id": "L1_MCQ_C_008",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What must every Java program have as its entry point?",
+          "options": {
+            "a": "public void start()",
+            "b": "public static void main(String[] args)",
+            "c": "static void run()",
+            "d": "public main()"
+          },
+          "answer": "b",
+          "explanation": "Every Java application must have 'public static void main(String[] args)' as the entry point. Changing any word breaks it."
+        },
+        {
+          "id": "L1_MCQ_C_009",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Which data type stores a single character in Java?",
+          "options": {
+            "a": "String",
+            "b": "letter",
+            "c": "char",
+            "d": "character"
+          },
+          "answer": "c",
+          "explanation": "char stores exactly ONE character and uses single quotes: char c = 'A';"
+        },
+        {
+          "id": "L1_MCQ_C_010",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the correct way to import Scanner in Java?",
+          "options": {
+            "a": "import Scanner;",
+            "b": "include java.util.Scanner;",
+            "c": "import java.util.Scanner;",
+            "d": "using java.util.Scanner;"
+          },
+          "answer": "c",
+          "explanation": "Java uses 'import' keyword followed by the full package path: import java.util.Scanner;"
+        },
+        {
+          "id": "L1_MCQ_C_011",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "What happens when you use nextLine() immediately after nextInt()?",
+          "options": {
+            "a": "It works perfectly fine",
+            "b": "It causes a compile error",
+            "c": "It reads an empty string because the Enter key is still in the buffer",
+            "d": "It skips to the next integer"
+          },
+          "answer": "c",
+          "explanation": "nextInt() leaves the newline character in the buffer. nextLine() then reads that empty newline. Solution: add an extra scanner.nextLine() after nextInt() to consume it."
+        },
+        {
+          "id": "L1_MCQ_C_012",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "Why is String NOT a primitive data type in Java?",
+          "options": {
+            "a": "Because it is too long",
+            "b": "Because it has methods like length() and equals(), can use 'new', and needs .equals() for comparison",
+            "c": "Because Java does not support text",
+            "d": "Because it starts with a capital letter"
+          },
+          "answer": "b",
+          "explanation": "Primitives have no methods and use == for comparison. String has methods (length(), toUpperCase()), needs .equals() for content comparison, and can be created with 'new'."
+        },
+        {
+          "id": "L1_MCQ_C_013",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "Which widening conversion is automatic in Java?",
+          "options": {
+            "a": "double to int",
+            "b": "long to short",
+            "c": "int to double",
+            "d": "double to float"
+          },
+          "answer": "c",
+          "explanation": "Widening (small to large) is automatic: byte→short→int→long→float→double. Narrowing (large to small) requires explicit cast."
+        },
+        {
+          "id": "L1_MCQ_C_014",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "What does the %f format specifier do in System.out.printf()?",
+          "options": {
+            "a": "Formats a float with 2 decimal places always",
+            "b": "Prints a boolean value",
+            "c": "Formats a floating point number",
+            "d": "Formats a full line of text"
+          },
+          "answer": "c",
+          "explanation": "%f formats floating point numbers. Use %.2f for exactly 2 decimal places. %d is for integers, %s for strings."
+        },
+        {
+          "id": "L1_MCQ_C_015",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "What is the range of the byte data type in Java?",
+          "options": {
+            "a": "0 to 255",
+            "b": "-128 to 127",
+            "c": "-256 to 255",
+            "d": "-32768 to 32767"
+          },
+          "answer": "b",
+          "explanation": "byte range is -128 to 127 (8 bits signed). short is -32,768 to 32,767. Don't confuse with unsigned byte in other languages."
+        },
+        {
+          "id": "L1_MCQ_O_001",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output of the following code?\n\nint x = 5;\nSystem.out.println(x);",
+          "options": {
+            "a": "x",
+            "b": "int",
+            "c": "5",
+            "d": "Error"
+          },
+          "answer": "c",
+          "explanation": "System.out.println(x) prints the VALUE of x, which is 5, followed by a new line."
+        },
+        {
+          "id": "L1_MCQ_O_002",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nSystem.out.print(\"Hello\");\nSystem.out.print(\" World\");",
+          "options": {
+            "a": "Hello\n World",
+            "b": "Hello World",
+            "c": "Hello\nWorld",
+            "d": "HelloWorld"
+          },
+          "answer": "b",
+          "explanation": "print() does not add a new line, so both strings print on the same line: 'Hello World'."
+        },
+        {
+          "id": "L1_MCQ_O_003",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint age = 20;\nSystem.out.println(\"Age: \" + age);",
+          "options": {
+            "a": "Age: + age",
+            "b": "Error: cannot add String and int",
+            "c": "Age: 20",
+            "d": "\"Age: \" + 20"
+          },
+          "answer": "c",
+          "explanation": "Java automatically converts int to String when using + with a String. Output is: Age: 20"
+        },
+        {
+          "id": "L1_MCQ_O_004",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint x = 10;\nint y = 3;\nSystem.out.println(x / y);",
+          "options": {
+            "a": "3.33",
+            "b": "3.0",
+            "c": "4",
+            "d": "3"
+          },
+          "answer": "d",
+          "explanation": "Both x and y are int. Integer division truncates the decimal part. 10/3 = 3 (not 3.33)."
+        },
+        {
+          "id": "L1_MCQ_O_005",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint x = 10;\nint y = 3;\nSystem.out.println(x % y);",
+          "options": {
+            "a": "3",
+            "b": "0",
+            "c": "1",
+            "d": "10"
+          },
+          "answer": "c",
+          "explanation": "% is the modulo operator — it returns the remainder. 10 divided by 3 is 3 remainder 1. So 10 % 3 = 1."
+        },
+        {
+          "id": "L1_MCQ_O_006",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\ndouble a = 9.99;\nint b = (int) a;\nSystem.out.println(b);",
+          "options": {
+            "a": "10",
+            "b": "9",
+            "c": "9.99",
+            "d": "9.0"
+          },
+          "answer": "b",
+          "explanation": "Casting double to int TRUNCATES (cuts off) the decimal part. It does NOT round. 9.99 becomes 9."
+        },
+        {
+          "id": "L1_MCQ_O_007",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 5;\nint y = x++;\nSystem.out.println(x);\nSystem.out.println(y);",
+          "options": {
+            "a": "5\n5",
+            "b": "6\n6",
+            "c": "6\n5",
+            "d": "5\n6"
+          },
+          "answer": "c",
+          "explanation": "Post-increment: y gets x's current value (5) FIRST, then x is incremented to 6. So x=6, y=5."
+        },
+        {
+          "id": "L1_MCQ_O_008",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 5;\nint y = ++x;\nSystem.out.println(x);\nSystem.out.println(y);",
+          "options": {
+            "a": "5\n5",
+            "b": "6\n5",
+            "c": "5\n6",
+            "d": "6\n6"
+          },
+          "answer": "d",
+          "explanation": "Pre-increment: x is incremented to 6 FIRST, then y gets x's new value (6). So x=6, y=6."
+        },
+        {
+          "id": "L1_MCQ_O_009",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 5, y = 3, z;\nz = x + y * 3 - 2;\nSystem.out.println(z);",
+          "options": {
+            "a": "22",
+            "b": "16",
+            "c": "12",
+            "d": "8"
+          },
+          "answer": "c",
+          "explanation": "Operator precedence: * first. y*3 = 9. Then left to right: 5 + 9 - 2 = 12."
+        },
+        {
+          "id": "L1_MCQ_O_010",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 5, y = 3, z;\nz = (x + y) * (3 - 2);\nSystem.out.println(z);",
+          "options": {
+            "a": "12",
+            "b": "24",
+            "c": "8",
+            "d": "8"
+          },
+          "answer": "c",
+          "explanation": "Brackets first: (5+3)=8, (3-2)=1. Then 8 * 1 = 8."
+        },
+        {
+          "id": "L1_MCQ_O_011",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 5;\nx += 3;\nx *= 2;\nSystem.out.println(x);",
+          "options": {
+            "a": "13",
+            "b": "16",
+            "c": "11",
+            "d": "26"
+          },
+          "answer": "b",
+          "explanation": "x starts at 5. x+=3 makes x=8. x*=2 makes x=16."
+        },
+        {
+          "id": "L1_MCQ_O_012",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 10;\nx -= 3;\nx /= 2;\nSystem.out.println(x);",
+          "options": {
+            "a": "3",
+            "b": "3.5",
+            "c": "4",
+            "d": "2"
+          },
+          "answer": "a",
+          "explanation": "x=10. x-=3 → x=7. x/=2 → 7/2=3 (integer division truncates). x=3."
+        },
+        {
+          "id": "L1_MCQ_O_013",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint a = 5;\nint b = a++;\nint c = ++a;\nSystem.out.println(a + \" \" + b + \" \" + c);",
+          "options": {
+            "a": "7 5 7",
+            "b": "6 5 6",
+            "c": "7 6 7",
+            "d": "6 6 7"
+          },
+          "answer": "a",
+          "explanation": "b = a++ → b gets 5, then a becomes 6. c = ++a → a becomes 7 first, then c gets 7. Result: a=7, b=5, c=7."
+        },
+        {
+          "id": "L1_MCQ_O_014",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nSystem.out.printf(\"%.2f\", 90.767676);",
+          "options": {
+            "a": "90.77",
+            "b": "90.76",
+            "c": "90.767676",
+            "d": "90.8"
+          },
+          "answer": "a",
+          "explanation": "%.2f formats to exactly 2 decimal places with rounding. 90.767... rounds to 90.77."
+        },
+        {
+          "id": "L1_MCQ_O_015",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 7;\nSystem.out.println(x % 2);\nSystem.out.println(x / 2);",
+          "options": {
+            "a": "0\n3",
+            "b": "1\n3",
+            "c": "1\n3.5",
+            "d": "0\n3.5"
+          },
+          "answer": "b",
+          "explanation": "7 % 2 = 1 (remainder of 7/2). 7 / 2 = 3 (integer division, truncates). Output: 1 then 3."
+        },
+        {
+          "id": "L1_MCQ_E_001",
+          "type": "mcq_error",
+          "difficulty": "easy",
+          "question": "What is the error in this code?\n\nint x = 5\nSystem.out.println(x);",
+          "options": {
+            "a": "int is wrong type",
+            "b": "println should be print",
+            "c": "Missing semicolon after int x = 5",
+            "d": "x is not declared"
+          },
+          "answer": "c",
+          "explanation": "Every Java statement must end with a semicolon. 'int x = 5' is missing the semicolon."
+        },
+        {
+          "id": "L1_MCQ_E_002",
+          "type": "mcq_error",
+          "difficulty": "easy",
+          "question": "What is the error?\n\nchar letter = \"A\";",
+          "options": {
+            "a": "char cannot store letters",
+            "b": "char must use single quotes: char letter = 'A';",
+            "c": "Should be String letter = 'A';",
+            "d": "Nothing is wrong"
+          },
+          "answer": "b",
+          "explanation": "char uses SINGLE quotes for a single character. Double quotes create a String, not a char."
+        },
+        {
+          "id": "L1_MCQ_E_003",
+          "type": "mcq_error",
+          "difficulty": "hard",
+          "question": "What is the error?\n\ndouble price = 9.99;\nint cost = price;",
+          "options": {
+            "a": "price is wrong variable name",
+            "b": "double and int cannot exist in the same program",
+            "c": "Narrowing conversion — must cast: int cost = (int) price;",
+            "d": "int cannot store numbers"
+          },
+          "answer": "c",
+          "explanation": "Assigning double to int is narrowing conversion — Java won't do it automatically. You must explicitly cast: int cost = (int) price;"
+        },
+        {
+          "id": "L1_MCQ_E_004",
+          "type": "mcq_error",
+          "difficulty": "hard",
+          "question": "What is the error?\n\nString name = \"Ali\";\nif (name == \"Ali\") {\n    System.out.println(\"Match\");\n}",
+          "options": {
+            "a": "String cannot be compared",
+            "b": "== compares memory addresses for objects, not content. Use .equals()",
+            "c": "Missing semicolon after if",
+            "d": "Nothing is wrong"
+          },
+          "answer": "b",
+          "explanation": "For Strings, == checks if both variables point to the same memory location, not if content is equal. Use name.equals(\"Ali\") instead."
+        },
+        {
+          "id": "L1_CODE_001",
+          "type": "code_write",
+          "difficulty": "easy",
+          "question": "Write a complete Java program that:\n- Asks the user for their name (String)\n- Asks the user for their age (int)\n- Prints: 'Hello [name], you are [age] years old.'",
+          "model_answer": "import java.util.Scanner;\npublic class UserInfo {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter your name: \");\n        String name = sc.nextLine();\n        System.out.print(\"Enter your age: \");\n        int age = sc.nextInt();\n        System.out.println(\"Hello \" + name + \", you are \" + age + \" years old.\");\n    }\n}"
+        },
+        {
+          "id": "L1_CODE_002",
+          "type": "code_write",
+          "difficulty": "easy",
+          "question": "Write a complete Java program that:\n- Declares a double variable for price = 49.99\n- Declares an int variable for quantity = 3\n- Calculates the total\n- Prints the total using printf with 2 decimal places",
+          "model_answer": "public class TotalPrice {\n    public static void main(String[] args) {\n        double price = 49.99;\n        int quantity = 3;\n        double total = price * quantity;\n        System.out.printf(\"Total: %.2f%n\", total);\n    }\n}"
+        },
+        {
+          "id": "L1_CODE_003",
+          "type": "code_write",
+          "difficulty": "hard",
+          "question": "Write a complete Java program that:\n- Asks the user for two numbers (use double)\n- Prints their sum, difference, product, and division\n- For division, show result with 2 decimal places using printf\n- Handle the Scanner buffer trap if needed",
+          "model_answer": "import java.util.Scanner;\npublic class Calculator {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter first number: \");\n        double a = sc.nextDouble();\n        System.out.print(\"Enter second number: \");\n        double b = sc.nextDouble();\n        System.out.println(\"Sum: \" + (a + b));\n        System.out.println(\"Difference: \" + (a - b));\n        System.out.println(\"Product: \" + (a * b));\n        System.out.printf(\"Division: %.2f%n\", (a / b));\n    }\n}"
+        }
+      ]
+    },
+    {
+      "id": "lecture_2",
+      "title": "Selection Statements in Java",
+      "questions": [
+        {
+          "id": "L2_MCQ_C_001",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Which operator checks if two values are EQUAL in Java?",
+          "options": {
+            "a": "=",
+            "b": "===",
+            "c": "==",
+            "d": "equals"
+          },
+          "answer": "c",
+          "explanation": "== is the equality comparison operator. = is assignment. === does not exist in Java."
+        },
+        {
+          "id": "L2_MCQ_C_002",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What does a two-way IF-ELSE statement guarantee?",
+          "options": {
+            "a": "Only the if block runs",
+            "b": "Neither block may run",
+            "c": "Exactly one of the two blocks always runs",
+            "d": "Both blocks always run"
+          },
+          "answer": "c",
+          "explanation": "In a two-way if-else, if the condition is true the if-block runs; if false the else-block runs. Exactly one always executes."
+        },
+        {
+          "id": "L2_MCQ_C_003",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the correct way to compare two String values in Java?",
+          "options": {
+            "a": "s1 = s2",
+            "b": "s1 == s2",
+            "c": "s1.compare(s2)",
+            "d": "s1.equals(s2)"
+          },
+          "answer": "d",
+          "explanation": "For Strings, .equals() compares content. == compares memory addresses (references), which gives wrong results."
+        },
+        {
+          "id": "L2_MCQ_C_004",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "In a switch statement, what happens if you forget the 'break' keyword?",
+          "options": {
+            "a": "Compile error",
+            "b": "Only the matched case runs",
+            "c": "Fall-through: execution continues into the next case",
+            "d": "The default case runs"
+          },
+          "answer": "c",
+          "explanation": "Without break, Java falls through to the next case and continues executing until it hits a break or end of switch."
+        },
+        {
+          "id": "L2_MCQ_C_005",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Which data type CANNOT be used in a switch statement?",
+          "options": {
+            "a": "int",
+            "b": "char",
+            "c": "double",
+            "d": "String"
+          },
+          "answer": "c",
+          "explanation": "switch works with int, char, String, and byte/short. It does NOT work with double or float."
+        },
+        {
+          "id": "L2_MCQ_C_006",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "When should you use a switch statement instead of if-else?",
+          "options": {
+            "a": "When checking ranges like x > 10",
+            "b": "When one variable is checked against many exact values",
+            "c": "When you have two conditions",
+            "d": "When comparing Strings with >"
+          },
+          "answer": "b",
+          "explanation": "Switch is best when one variable is checked against many specific exact values. If-else is better for ranges and complex conditions."
+        },
+        {
+          "id": "L2_MCQ_C_007",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the purpose of the 'default' case in a switch statement?",
+          "options": {
+            "a": "It always runs first",
+            "b": "It runs when no other case matches",
+            "c": "It replaces the break statement",
+            "d": "It is required or there is a compile error"
+          },
+          "answer": "b",
+          "explanation": "The default case runs when no other case value matches the switch variable. It is optional, not required."
+        },
+        {
+          "id": "L2_MCQ_C_008",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "What is the difference between & and && in Java?",
+          "options": {
+            "a": "They are identical",
+            "b": "& is bitwise (checks both sides always), && is logical with short-circuit (stops if first is false)",
+            "c": "&& checks one condition, & checks two",
+            "d": "& is for integers, && is for booleans only"
+          },
+          "answer": "b",
+          "explanation": "& always evaluates both sides (bitwise). && short-circuits: if the first condition is false, it skips the second. Always use && for boolean conditions."
+        },
+        {
+          "id": "L2_MCQ_C_009",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "In a multi-way if-else if chain, why must you check from narrow to wide?",
+          "options": {
+            "a": "It runs faster",
+            "b": "Java requires it for syntax",
+            "c": "A wider condition catches all narrower cases first, making narrower cases unreachable",
+            "d": "It uses less memory"
+          },
+          "answer": "c",
+          "explanation": "If you check 'score >= 60' before 'score >= 90', a score of 95 would match the first condition and never reach the A grade check."
+        },
+        {
+          "id": "L2_MCQ_C_010",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "How do you read a single character operator (+, -, *) from Scanner?",
+          "options": {
+            "a": "scanner.nextChar()",
+            "b": "scanner.next().charAt(0)",
+            "c": "scanner.readChar()",
+            "d": "scanner.nextLine().charAt(0) always"
+          },
+          "answer": "b",
+          "explanation": "There is no nextChar() method. Use next() to read one word, then .charAt(0) to get the first character."
+        },
+        {
+          "id": "L2_MCQ_O_001",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint x = 10;\nif (x > 5) {\n    System.out.println(\"Big\");\n}\nSystem.out.println(\"Done\");",
+          "options": {
+            "a": "Done",
+            "b": "Big",
+            "c": "Big\nDone",
+            "d": "Nothing"
+          },
+          "answer": "c",
+          "explanation": "x=10 > 5 is true, so 'Big' prints. Then 'Done' always prints regardless. Output: Big then Done."
+        },
+        {
+          "id": "L2_MCQ_O_002",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint x = 3;\nif (x > 5) {\n    System.out.println(\"Big\");\n} else {\n    System.out.println(\"Small\");\n}",
+          "options": {
+            "a": "Big",
+            "b": "Big\nSmall",
+            "c": "Nothing",
+            "d": "Small"
+          },
+          "answer": "d",
+          "explanation": "x=3 is NOT > 5, so the else block runs. Output: Small."
+        },
+        {
+          "id": "L2_MCQ_O_003",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint score = 85;\nif (score >= 90) {\n    System.out.println(\"A\");\n} else if (score >= 80) {\n    System.out.println(\"B\");\n} else {\n    System.out.println(\"C\");\n}",
+          "options": {
+            "a": "A",
+            "b": "C",
+            "c": "A\nB",
+            "d": "B"
+          },
+          "answer": "d",
+          "explanation": "85 >= 90 is false. 85 >= 80 is true. Prints B. Once a match is found, the rest are skipped."
+        },
+        {
+          "id": "L2_MCQ_O_004",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 10;\nif (x > 5);\n{\n    System.out.println(\"Hello\");\n}",
+          "options": {
+            "a": "Nothing",
+            "b": "Hello",
+            "c": "Compile error",
+            "d": "Hello is printed only if x > 5"
+          },
+          "answer": "b",
+          "explanation": "The semicolon after if(x>5) ends the if statement with an empty body. The block {} becomes independent and always executes. 'Hello' always prints."
+        },
+        {
+          "id": "L2_MCQ_O_005",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint day = 2;\nswitch (day) {\n    case 1: System.out.println(\"Mon\");\n    case 2: System.out.println(\"Tue\");\n    case 3: System.out.println(\"Wed\"); break;\n    default: System.out.println(\"Other\");\n}",
+          "options": {
+            "a": "Tue",
+            "b": "Tue\nWed\nOther",
+            "c": "Tue\nWed",
+            "d": "Mon\nTue\nWed"
+          },
+          "answer": "c",
+          "explanation": "day=2 matches case 2. No break after case 2, so falls through to case 3 (prints Wed). Case 3 has break, so stops there. Output: Tue then Wed."
+        },
+        {
+          "id": "L2_MCQ_O_006",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint day = 1;\nswitch (day) {\n    case 1: System.out.println(\"Mon\");\n    case 2: System.out.println(\"Tue\");\n    case 3: System.out.println(\"Wed\"); break;\n    default: System.out.println(\"Other\");\n}",
+          "options": {
+            "a": "Mon",
+            "b": "Mon\nTue",
+            "c": "Mon\nTue\nWed",
+            "d": "Mon\nTue\nWed\nOther"
+          },
+          "answer": "c",
+          "explanation": "day=1 matches case 1. No break anywhere until case 3. Falls through: Mon, Tue, Wed. Stops at break after case 3."
+        },
+        {
+          "id": "L2_MCQ_O_007",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 5;\nif (x > 3 && x < 10) {\n    System.out.println(\"In range\");\n} else {\n    System.out.println(\"Out\");\n}",
+          "options": {
+            "a": "Out",
+            "b": "In range\nOut",
+            "c": "In range",
+            "d": "Compile error"
+          },
+          "answer": "c",
+          "explanation": "x=5. x>3 is true AND x<10 is true. Both conditions true with &&, so if block runs. Output: In range."
+        },
+        {
+          "id": "L2_MCQ_O_008",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nString s = \"hello\";\nif (s == \"hello\") {\n    System.out.println(\"Match\");\n} else {\n    System.out.println(\"No match\");\n}",
+          "options": {
+            "a": "Match always",
+            "b": "No match always",
+            "c": "Match",
+            "d": "Result is unpredictable — may be either"
+          },
+          "answer": "d",
+          "explanation": "== on Strings compares references (memory addresses), not content. String literals may or may not share the same reference depending on JVM. Always use .equals() for reliable String comparison."
+        },
+        {
+          "id": "L2_MCQ_O_009",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint month = 4;\nString season;\nswitch (month) {\n    case 12: case 1: case 2: season = \"Winter\"; break;\n    case 3: case 4: case 5: season = \"Spring\"; break;\n    default: season = \"Other\";\n}\nSystem.out.println(season);",
+          "options": {
+            "a": "Winter",
+            "b": "Other",
+            "c": "Spring",
+            "d": "Compile error"
+          },
+          "answer": "c",
+          "explanation": "month=4 matches case 4 which falls into the Spring group (cases 3,4,5). Prints Spring."
+        },
+        {
+          "id": "L2_MCQ_O_010",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint a = 5, b = 0;\nif (b != 0 && a / b > 2) {\n    System.out.println(\"Yes\");\n} else {\n    System.out.println(\"No\");\n}",
+          "options": {
+            "a": "Yes",
+            "b": "Division by zero error",
+            "c": "No",
+            "d": "Compile error"
+          },
+          "answer": "c",
+          "explanation": "Short-circuit evaluation: b!=0 is false, so Java skips a/b entirely (never divides by zero). Goes to else. Output: No."
+        },
+        {
+          "id": "L2_MCQ_O_011",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 60;\nif (x >= 90) {\n    System.out.println(\"A\");\n} else if (x >= 60) {\n    System.out.println(\"D\");\n} else if (x >= 70) {\n    System.out.println(\"C\");\n} else {\n    System.out.println(\"F\");\n}",
+          "options": {
+            "a": "F",
+            "b": "C",
+            "c": "D",
+            "d": "D\nC"
+          },
+          "answer": "c",
+          "explanation": "x=60. First check: 60>=90 false. Second: 60>=60 true — prints D and stops. Even though 70 check would also apply to some values, first match wins."
+        },
+        {
+          "id": "L2_MCQ_O_012",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 5;\nif (x > 0)\n    System.out.println(\"Pos\");\n    System.out.println(\"Always\");",
+          "options": {
+            "a": "Pos",
+            "b": "Always",
+            "c": "Pos\nAlways",
+            "d": "Nothing"
+          },
+          "answer": "c",
+          "explanation": "Without braces, only the FIRST statement belongs to the if. 'Pos' prints because x>0. 'Always' is NOT inside the if — it always runs. Both print."
+        },
+        {
+          "id": "L2_MCQ_E_001",
+          "type": "mcq_error",
+          "difficulty": "easy",
+          "question": "What is the error?\n\nif (x = 5) {\n    System.out.println(\"Five\");\n}",
+          "options": {
+            "a": "Missing semicolon",
+            "b": "= is assignment not comparison. Should be ==",
+            "c": "Condition must use boolean variable",
+            "d": "Nothing is wrong"
+          },
+          "answer": "b",
+          "explanation": "= is the assignment operator. == is the equality comparison operator. if(x=5) tries to assign 5 to x and use it as boolean, which causes a type error in Java."
+        },
+        {
+          "id": "L2_MCQ_E_002",
+          "type": "mcq_error",
+          "difficulty": "hard",
+          "question": "What is the error?\n\nif (score >= 60) {\n    System.out.println(\"D\");\n} else if (score >= 80) {\n    System.out.println(\"B\");\n} else if (score >= 90) {\n    System.out.println(\"A\");\n}",
+          "options": {
+            "a": "Missing default",
+            "b": "Wrong order — wide condition checked before narrow, making B and A unreachable for valid inputs",
+            "c": "else if is not valid",
+            "d": "Nothing is wrong"
+          },
+          "answer": "b",
+          "explanation": "Any score >= 80 or >= 90 also satisfies >= 60, so it always hits the first condition. B and A can never print. Should check from narrow (>=90) to wide (>=60)."
+        },
+        {
+          "id": "L2_MCQ_E_003",
+          "type": "mcq_error",
+          "difficulty": "hard",
+          "question": "What is the error?\n\n} else (food.equals(\"pizza\")) {\n    System.out.println(\"Pizza: $8\");\n}",
+          "options": {
+            "a": "Should use == not .equals()",
+            "b": "else cannot have a condition directly — needs 'else if'",
+            "c": "Missing break statement",
+            "d": "Nothing is wrong"
+          },
+          "answer": "b",
+          "explanation": "'else' alone cannot take a condition. It must be 'else if (condition)'. This is a syntax error."
+        },
+        {
+          "id": "L2_CODE_001",
+          "type": "code_write",
+          "difficulty": "easy",
+          "question": "Write a Java program that asks the user for a number and prints:\n- 'Positive' if greater than 0\n- 'Negative' if less than 0\n- 'Zero' if equal to 0",
+          "model_answer": "import java.util.Scanner;\npublic class CheckNumber {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter a number: \");\n        int num = sc.nextInt();\n        if (num > 0) {\n            System.out.println(\"Positive\");\n        } else if (num < 0) {\n            System.out.println(\"Negative\");\n        } else {\n            System.out.println(\"Zero\");\n        }\n    }\n}"
+        },
+        {
+          "id": "L2_CODE_002",
+          "type": "code_write",
+          "difficulty": "easy",
+          "question": "Write a Java program using switch that:\n- Asks for a number 1-7\n- Prints the day name (1=Monday...7=Sunday)\n- Prints 'Invalid' for anything else",
+          "model_answer": "import java.util.Scanner;\npublic class DayName {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter day (1-7): \");\n        int day = sc.nextInt();\n        switch (day) {\n            case 1: System.out.println(\"Monday\"); break;\n            case 2: System.out.println(\"Tuesday\"); break;\n            case 3: System.out.println(\"Wednesday\"); break;\n            case 4: System.out.println(\"Thursday\"); break;\n            case 5: System.out.println(\"Friday\"); break;\n            case 6: System.out.println(\"Saturday\"); break;\n            case 7: System.out.println(\"Sunday\"); break;\n            default: System.out.println(\"Invalid\");\n        }\n    }\n}"
+        },
+        {
+          "id": "L2_CODE_003",
+          "type": "code_write",
+          "difficulty": "hard",
+          "question": "Write a Java calculator program that:\n- Reads two doubles and a char operator (+, -, *, /)\n- Uses switch to perform the operation\n- For division: check if denominator is 0 and print 'Cannot divide by zero'\n- Has a default case for invalid operators",
+          "model_answer": "import java.util.Scanner;\npublic class Calculator {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter first number: \");\n        double a = sc.nextDouble();\n        System.out.print(\"Enter second number: \");\n        double b = sc.nextDouble();\n        System.out.print(\"Enter operator (+,-,*,/): \");\n        char op = sc.next().charAt(0);\n        switch (op) {\n            case '+': System.out.println(\"Result: \" + (a+b)); break;\n            case '-': System.out.println(\"Result: \" + (a-b)); break;\n            case '*': System.out.println(\"Result: \" + (a*b)); break;\n            case '/':\n                if (b != 0) {\n                    System.out.println(\"Result: \" + (a/b));\n                } else {\n                    System.out.println(\"Cannot divide by zero\");\n                }\n                break;\n            default: System.out.println(\"Invalid operator\");\n        }\n    }\n}"
+        },
+        {
+          "id": "L2_CODE_004",
+          "type": "code_write",
+          "difficulty": "hard",
+          "question": "Write a nested if login system that:\n- Asks for username\n- If username is 'admin': ask for password\n  - If password is '1234': print 'Login successful!'\n  - Else: print 'Wrong password!'\n- Else: print 'Username not found!'",
+          "model_answer": "import java.util.Scanner;\npublic class Login {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.print(\"Enter username: \");\n        String username = sc.nextLine();\n        if (username.equals(\"admin\")) {\n            System.out.print(\"Enter password: \");\n            String password = sc.nextLine();\n            if (password.equals(\"1234\")) {\n                System.out.println(\"Login successful!\");\n            } else {\n                System.out.println(\"Wrong password!\");\n            }\n        } else {\n            System.out.println(\"Username not found!\");\n        }\n    }\n}"
+        }
+      ]
+    },
+    {
+      "id": "lecture_3_4",
+      "title": "Loops in Java (for, while, do-while)",
+      "questions": [
+        {
+          "id": "L3_MCQ_C_001",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What are the three parts of a for loop in order?",
+          "options": {
+            "a": "condition; increment; initialization",
+            "b": "initialization; condition; increment",
+            "c": "increment; initialization; condition",
+            "d": "body; condition; increment"
+          },
+          "answer": "b",
+          "explanation": "for (initialization; condition; increment). Initialization runs once, condition is checked before each iteration, increment runs after each iteration."
+        },
+        {
+          "id": "L3_MCQ_C_002",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the minimum number of times a do-while loop body runs?",
+          "options": {
+            "a": "0",
+            "b": "2",
+            "c": "Depends on condition",
+            "d": "1"
+          },
+          "answer": "d",
+          "explanation": "do-while checks the condition AFTER the body runs. So the body always runs at least once, even if the condition is false from the start."
+        },
+        {
+          "id": "L3_MCQ_C_003",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Which loop is best when you need to display a menu at least once?",
+          "options": {
+            "a": "for loop",
+            "b": "while loop",
+            "c": "do-while loop",
+            "d": "Any loop works the same"
+          },
+          "answer": "c",
+          "explanation": "do-while guarantees the body runs at least once. A menu must show before the user can make a choice, so do-while is the natural fit."
+        },
+        {
+          "id": "L3_MCQ_C_004",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the result of for(;;) in Java?",
+          "options": {
+            "a": "Compile error",
+            "b": "Loop runs 0 times",
+            "c": "Infinite loop",
+            "d": "Loop runs once"
+          },
+          "answer": "c",
+          "explanation": "All three parts of a for loop are optional. for(;;) has no condition, which Java treats as always true — making it an infinite loop. Equivalent to while(true)."
+        },
+        {
+          "id": "L3_MCQ_C_005",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Why must factorial be initialized to 1 and NOT 0?",
+          "options": {
+            "a": "Java requires it",
+            "b": "0 times anything is 0, which destroys the multiplication result",
+            "c": "Because factorial of 0 is 1",
+            "d": "It does not matter"
+          },
+          "answer": "b",
+          "explanation": "Multiplication starts from 1 (neutral element). If you initialize to 0, every multiplication gives 0. Initialize sum to 0, factorial/product to 1."
+        },
+        {
+          "id": "L3_MCQ_C_006",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is a common cause of an infinite while loop?",
+          "options": {
+            "a": "Missing semicolon",
+            "b": "Forgetting to update the loop variable inside the body",
+            "c": "Using int instead of double",
+            "d": "Missing import statement"
+          },
+          "answer": "b",
+          "explanation": "If the loop variable never changes, the condition never becomes false, so the loop runs forever."
+        },
+        {
+          "id": "L3_MCQ_C_007",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "What is the difference between while and do-while when the initial condition is false?",
+          "options": {
+            "a": "They behave identically",
+            "b": "while runs 0 times; do-while runs exactly 1 time",
+            "c": "while runs once; do-while runs 0 times",
+            "d": "Both run 0 times"
+          },
+          "answer": "b",
+          "explanation": "while checks condition BEFORE body — if false initially, body never runs (0 times). do-while checks AFTER body — body always runs once even if condition is false."
+        },
+        {
+          "id": "L3_MCQ_C_008",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "How many times does this loop run: for(int i=0; i<5; i++)?",
+          "options": {
+            "a": "4",
+            "b": "6",
+            "c": "5",
+            "d": "Infinite"
+          },
+          "answer": "c",
+          "explanation": "i goes 0,1,2,3,4 — that is 5 values. When i=5, condition i<5 is false, loop exits. Runs 5 times."
+        },
+        {
+          "id": "L3_MCQ_C_009",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "What is the total number of iterations for this nested loop?\nfor(int i=1;i<=3;i++) for(int j=1;j<=4;j++)",
+          "options": {
+            "a": "7",
+            "b": "12",
+            "c": "3",
+            "d": "9"
+          },
+          "answer": "b",
+          "explanation": "Outer loop runs 3 times. For each outer iteration, inner loop runs 4 times. Total = 3 × 4 = 12."
+        },
+        {
+          "id": "L3_MCQ_C_010",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "What is the correct syntax for a do-while loop?",
+          "options": {
+            "a": "do { } while (condition)",
+            "b": "do { } while (condition);",
+            "c": "while (condition) do { }",
+            "d": "do while (condition) { }"
+          },
+          "answer": "b",
+          "explanation": "do-while REQUIRES a semicolon after the closing while(condition). Missing it is a compile error."
+        },
+        {
+          "id": "L3_MCQ_O_001",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nfor (int i = 1; i <= 3; i++) {\n    System.out.println(i);\n}",
+          "options": {
+            "a": "1 2 3",
+            "b": "0\n1\n2",
+            "c": "1\n2\n3",
+            "d": "1\n2\n3\n4"
+          },
+          "answer": "c",
+          "explanation": "i starts at 1, goes to 3 (inclusive with <=). Prints 1, 2, 3 each on new line."
+        },
+        {
+          "id": "L3_MCQ_O_002",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint sum = 0;\nfor (int i = 1; i <= 4; i++) {\n    sum += i;\n}\nSystem.out.println(sum);",
+          "options": {
+            "a": "4",
+            "b": "10",
+            "c": "6",
+            "d": "16"
+          },
+          "answer": "b",
+          "explanation": "sum = 0+1+2+3+4 = 10."
+        },
+        {
+          "id": "L3_MCQ_O_003",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint i = 0;\ndo {\n    System.out.println(i);\n    i++;\n} while (i < 0);",
+          "options": {
+            "a": "Nothing",
+            "b": "0\n1",
+            "c": "Infinite loop",
+            "d": "0"
+          },
+          "answer": "d",
+          "explanation": "do-while always runs the body ONCE first. Prints 0, then i becomes 1. Check: 1<0 is false. Exit. Output: 0."
+        },
+        {
+          "id": "L3_MCQ_O_004",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nfor (int i = 10; i >= 1; i -= 3) {\n    System.out.print(i + \" \");\n}",
+          "options": {
+            "a": "10 7 4",
+            "b": "10 7 4 1",
+            "c": "10 8 6 4 2",
+            "d": "Infinite loop"
+          },
+          "answer": "b",
+          "explanation": "i=10 (print), i=7 (print), i=4 (print), i=1 (print), i=-2 (fails >=1). Output: 10 7 4 1."
+        },
+        {
+          "id": "L3_MCQ_O_005",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "How many times does 'Hello' print?\n\nfor (int i = 0; i < 5; i += 2) {\n    System.out.println(\"Hello\");\n}",
+          "options": {
+            "a": "5",
+            "b": "2",
+            "c": "3",
+            "d": "4"
+          },
+          "answer": "c",
+          "explanation": "i goes: 0, 2, 4 — then i=6 fails i<5. Runs 3 times with i=0, i=2, i=4."
+        },
+        {
+          "id": "L3_MCQ_O_006",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nfor (int i = 0; i < 3; i++);\n{\n    System.out.println(\"Hello\");\n}",
+          "options": {
+            "a": "Hello\nHello\nHello",
+            "b": "Nothing",
+            "c": "Hello",
+            "d": "Compile error"
+          },
+          "answer": "c",
+          "explanation": "Semicolon after for() makes the loop body empty. The loop runs 3 times doing nothing. The block {} is independent and runs ONCE. Prints Hello once."
+        },
+        {
+          "id": "L3_MCQ_O_007",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint factorial = 1;\nfor (int i = 1; i <= 4; i++) {\n    factorial *= i;\n}\nSystem.out.println(factorial);",
+          "options": {
+            "a": "10",
+            "b": "16",
+            "c": "24",
+            "d": "4"
+          },
+          "answer": "c",
+          "explanation": "1*1=1, 1*2=2, 2*3=6, 6*4=24. 4! = 24."
+        },
+        {
+          "id": "L3_MCQ_O_008",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint result = 1;\nfor (int i = 1; i <= 3; i++) {\n    result *= 2;\n}\nSystem.out.println(result);",
+          "options": {
+            "a": "6",
+            "b": "9",
+            "c": "8",
+            "d": "4"
+          },
+          "answer": "c",
+          "explanation": "result=1*2=2, 2*2=4, 4*2=8. This calculates 2^3 = 8."
+        },
+        {
+          "id": "L3_MCQ_O_009",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nfor (int i = 1; i <= 3; i++) {\n    for (int j = 1; j <= 3; j++) {\n        System.out.print(\"* \");\n    }\n    System.out.println();\n}",
+          "options": {
+            "a": "9 stars in one line",
+            "b": "* * *\n* * *\n* * *",
+            "c": "* * * * * * * * *",
+            "d": "3 stars total"
+          },
+          "answer": "b",
+          "explanation": "Outer runs 3 times (rows). Inner prints '* ' 3 times per row. println() adds newline after each row. Result is a 3x3 grid."
+        },
+        {
+          "id": "L3_MCQ_O_010",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nfor (int i = 1; i <= 4; i++) {\n    for (int j = 1; j <= i; j++) {\n        System.out.print(\"* \");\n    }\n    System.out.println();\n}",
+          "options": {
+            "a": "* * * *\n* * * *\n* * * *\n* * * *",
+            "b": "* \n* * \n* * * \n* * * * ",
+            "c": "* * * *\n* * *\n* *\n*",
+            "d": "4 stars total"
+          },
+          "answer": "b",
+          "explanation": "Row 1: j<=1 → 1 star. Row 2: j<=2 → 2 stars. Row 3: j<=3 → 3 stars. Row 4: j<=4 → 4 stars. Triangle pattern."
+        },
+        {
+          "id": "L3_MCQ_O_011",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint sum = 0;\nfor (int i = 0; i <= 100; i++) {\n    sum += i;\n}\nSystem.out.println(sum);",
+          "options": {
+            "a": "100",
+            "b": "4950",
+            "c": "5050",
+            "d": "5151"
+          },
+          "answer": "c",
+          "explanation": "Sum of 0 to 100 = (100*101)/2 = 5050. This is a classic result your professor specifically highlighted."
+        },
+        {
+          "id": "L3_MCQ_O_012",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 1;\nwhile (x <= 10) {\n    if (x % 3 == 0) {\n        System.out.print(x + \" \");\n    }\n    x++;\n}",
+          "options": {
+            "a": "3 6 9",
+            "b": "1 2 4 5 7 8 10",
+            "c": "3 6 9 12",
+            "d": "3\n6\n9"
+          },
+          "answer": "a",
+          "explanation": "Prints numbers divisible by 3 from 1 to 10. Only 3, 6, 9 satisfy x%3==0."
+        },
+        {
+          "id": "L3_MCQ_O_013",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint i = 5;\nwhile (i > 0) {\n    System.out.print(i + \" \");\n    i -= 2;\n}",
+          "options": {
+            "a": "5 3 1",
+            "b": "5 4 3 2 1",
+            "c": "5 3 1 -1",
+            "d": "Infinite loop"
+          },
+          "answer": "a",
+          "explanation": "i=5 (print), i=3 (print), i=1 (print), i=-1 (fails i>0). Output: 5 3 1."
+        },
+        {
+          "id": "L3_MCQ_O_014",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nfor (int i = 1; i <= 3; i++) {\n    for (int j = 3; j >= i; j--) {\n        System.out.print(j + \" \");\n    }\n    System.out.println();\n}",
+          "options": {
+            "a": "3 2 1\n3 2\n3",
+            "b": "1 2 3\n2 3\n3",
+            "c": "3\n3 2\n3 2 1",
+            "d": "1\n2 1\n3 2 1"
+          },
+          "answer": "a",
+          "explanation": "Row i=1: j from 3 to 1 → 3 2 1. Row i=2: j from 3 to 2 → 3 2. Row i=3: j from 3 to 3 → 3."
+        },
+        {
+          "id": "L3_MCQ_O_015",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint x = 1;\nfor ( ; x < 4; x++) {\n    System.out.print(x + \" \");\n}",
+          "options": {
+            "a": "Compile error",
+            "b": "0 1 2 3",
+            "c": "1 2 3",
+            "d": "1 2 3 4"
+          },
+          "answer": "c",
+          "explanation": "All parts of for are optional. x is declared outside. Loop runs while x<4. x starts at 1. Prints 1 2 3."
+        },
+        {
+          "id": "L3_MCQ_O_016",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nfor (int i=0; i<3; i++) {\n    int j = i * 2;\n    System.out.print(j + \" \");\n}",
+          "options": {
+            "a": "0 1 2",
+            "b": "2 4 6",
+            "c": "0 2 4",
+            "d": "1 2 3"
+          },
+          "answer": "c",
+          "explanation": "i=0: j=0. i=1: j=2. i=2: j=4. Output: 0 2 4."
+        },
+        {
+          "id": "L3_MCQ_O_017",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint count = 0;\nfor (int i = 1; i <= 10; i++) {\n    if (i % 2 == 0) count++;\n}\nSystem.out.println(count);",
+          "options": {
+            "a": "10",
+            "b": "4",
+            "c": "6",
+            "d": "5"
+          },
+          "answer": "d",
+          "explanation": "Even numbers from 1 to 10: 2,4,6,8,10 — that is 5 numbers. count=5."
+        },
+        {
+          "id": "L3_MCQ_O_018",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint i = 1, sum = 0;\ndo {\n    sum += i;\n    i++;\n} while (i <= 3);\nSystem.out.println(sum);",
+          "options": {
+            "a": "3",
+            "b": "10",
+            "c": "6",
+            "d": "1"
+          },
+          "answer": "c",
+          "explanation": "i=1: sum=1, i=2. i=2: sum=3, i=3. i=3: sum=6, i=4. Check: 4<=3 false. sum=1+2+3=6."
+        },
+        {
+          "id": "L3_MCQ_E_001",
+          "type": "mcq_error",
+          "difficulty": "easy",
+          "question": "What is the error?\n\nint count = 0;\nwhile (count < 5) {\n    System.out.println(count);\n}",
+          "options": {
+            "a": "Wrong condition",
+            "b": "Missing semicolon",
+            "c": "count is never updated — infinite loop",
+            "d": "println should be print"
+          },
+          "answer": "c",
+          "explanation": "count is never incremented inside the loop. count always stays 0, condition always true — infinite loop. Add count++ inside."
+        },
+        {
+          "id": "L3_MCQ_E_002",
+          "type": "mcq_error",
+          "difficulty": "easy",
+          "question": "What is the error?\n\ndo {\n    System.out.println(\"Hello\");\n} while (true)",
+          "options": {
+            "a": "true is invalid in while",
+            "b": "Missing semicolon after while(true)",
+            "c": "do-while requires a condition variable",
+            "d": "Nothing is wrong"
+          },
+          "answer": "b",
+          "explanation": "do-while REQUIRES a semicolon after the while(condition). Missing semicolon is a compile error."
+        },
+        {
+          "id": "L3_MCQ_E_003",
+          "type": "mcq_error",
+          "difficulty": "hard",
+          "question": "What is the error?\n\nint result = 0;\nfor (int i = 1; i <= 5; i++) {\n    result *= i;\n}\nSystem.out.println(result);",
+          "options": {
+            "a": "Loop runs wrong number of times",
+            "b": "result initialized to 0 — any multiplication by 0 gives 0 always",
+            "c": "Missing break statement",
+            "d": "Nothing is wrong"
+          },
+          "answer": "b",
+          "explanation": "result=0. 0*1=0, 0*2=0... always 0. For multiplication/factorial, initialize to 1 not 0."
+        },
+        {
+          "id": "L3_MCQ_E_004",
+          "type": "mcq_error",
+          "difficulty": "hard",
+          "question": "What is the error?\n\nfor (int i = 0; i < 10; i++);\n{\n    System.out.println(\"Count: \" + i);\n}",
+          "options": {
+            "a": "Wrong loop range",
+            "b": "Two errors: semicolon makes loop empty AND i is out of scope in the block below",
+            "c": "println is wrong method",
+            "d": "Missing braces"
+          },
+          "answer": "b",
+          "explanation": "1) Semicolon ends the for loop — it runs 10 times doing nothing. 2) i was declared inside the for loop, so it's out of scope in the { } block — compile error."
+        },
+        {
+          "id": "L3_CODE_001",
+          "type": "code_write",
+          "difficulty": "easy",
+          "question": "Write a Java program using a for loop that prints all even numbers from 2 to 20.",
+          "model_answer": "public class EvenNumbers {\n    public static void main(String[] args) {\n        for (int i = 2; i <= 20; i += 2) {\n            System.out.print(i + \" \");\n        }\n    }\n}"
+        },
+        {
+          "id": "L3_CODE_002",
+          "type": "code_write",
+          "difficulty": "easy",
+          "question": "Write a Java program using a for loop that calculates and prints the factorial of 5.",
+          "model_answer": "public class Factorial {\n    public static void main(String[] args) {\n        int factorial = 1;\n        for (int i = 1; i <= 5; i++) {\n            factorial *= i;\n        }\n        System.out.println(\"5! = \" + factorial);\n    }\n}"
+        },
+        {
+          "id": "L3_CODE_003",
+          "type": "code_write",
+          "difficulty": "hard",
+          "question": "Write a Java program using a while loop that:\n- Keeps asking user to enter a number\n- Stops when user enters -1\n- Prints the sum of all entered numbers (not counting -1)",
+          "model_answer": "import java.util.Scanner;\npublic class SumInput {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int sum = 0;\n        int num = sc.nextInt();\n        while (num != -1) {\n            sum += num;\n            num = sc.nextInt();\n        }\n        System.out.println(\"Sum: \" + sum);\n    }\n}"
+        },
+        {
+          "id": "L3_CODE_004",
+          "type": "code_write",
+          "difficulty": "hard",
+          "question": "Write a Java program using a do-while loop that:\n- Shows menu: 1) Say Hello 2) Say Bye 3) Exit\n- Reads user choice\n- Prints appropriate message\n- Keeps looping until user picks 3",
+          "model_answer": "import java.util.Scanner;\npublic class Menu {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int choice;\n        do {\n            System.out.println(\"1) Say Hello\");\n            System.out.println(\"2) Say Bye\");\n            System.out.println(\"3) Exit\");\n            System.out.print(\"Choose: \");\n            choice = sc.nextInt();\n            if (choice == 1) System.out.println(\"Hello!\");\n            else if (choice == 2) System.out.println(\"Bye!\");\n        } while (choice != 3);\n        System.out.println(\"Goodbye!\");\n    }\n}"
+        },
+        {
+          "id": "L3_CODE_005",
+          "type": "code_write",
+          "difficulty": "hard",
+          "question": "Write a Java program using nested for loops to print this number triangle:\n1\n1 2\n1 2 3\n1 2 3 4\n1 2 3 4 5",
+          "model_answer": "public class Triangle {\n    public static void main(String[] args) {\n        for (int i = 1; i <= 5; i++) {\n            for (int j = 1; j <= i; j++) {\n                System.out.print(j + \" \");\n            }\n            System.out.println();\n        }\n    }\n}"
+        }
+      ]
+    },
+    {
+      "id": "lecture_5",
+      "title": "Single-Dimensional Arrays",
+      "questions": [
+        {
+          "id": "L5_MCQ_C_001",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the correct formal definition of an array?",
+          "options": {
+            "a": "A variable that holds one value",
+            "b": "A data structure that represents a collection of the same types of data",
+            "c": "A loop that processes multiple values",
+            "d": "A method that returns multiple values"
+          },
+          "answer": "b",
+          "explanation": "Formal definition from lecture: An array is a data structure that represents a collection of the same types of data."
+        },
+        {
+          "id": "L5_MCQ_C_002",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the index of the FIRST element in a Java array?",
+          "options": {
+            "a": "1",
+            "b": "-1",
+            "c": "Depends on array size",
+            "d": "0"
+          },
+          "answer": "d",
+          "explanation": "Java arrays are 0-based. First element is at index 0, last element is at index (length-1)."
+        },
+        {
+          "id": "L5_MCQ_C_003",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the default value for elements of a newly created int[] array?",
+          "options": {
+            "a": "null",
+            "b": "1",
+            "c": "undefined",
+            "d": "0"
+          },
+          "answer": "d",
+          "explanation": "Numeric array elements default to 0. boolean defaults to false. String/object defaults to null. char defaults to '\\u0000'."
+        },
+        {
+          "id": "L5_MCQ_C_004",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What is the correct way to get the length of an array called 'myList'?",
+          "options": {
+            "a": "myList.size()",
+            "b": "myList.length()",
+            "c": "length(myList)",
+            "d": "myList.length"
+          },
+          "answer": "d",
+          "explanation": ".length is a PROPERTY, not a method — no parentheses! Unlike String's .length() which has parentheses."
+        },
+        {
+          "id": "L5_MCQ_C_005",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Which is the preferred way to declare an array in Java?",
+          "options": {
+            "a": "double myList[]",
+            "b": "array double myList",
+            "c": "double[] myList",
+            "d": "myList double[]"
+          },
+          "answer": "c",
+          "explanation": "double[] myList is the preferred Java style — brackets after the type. double myList[] is allowed but not preferred."
+        },
+        {
+          "id": "L5_MCQ_C_006",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "Can you change the size of an array after it is created?",
+          "options": {
+            "a": "Yes, using resize()",
+            "b": "Yes, by reassigning length",
+            "c": "No, array size is fixed once created",
+            "d": "Yes, but only if it was declared with new"
+          },
+          "answer": "c",
+          "explanation": "Arrays have fixed size once created. length is read-only. You cannot change it. If you need a resizable collection, use ArrayList."
+        },
+        {
+          "id": "L5_MCQ_C_007",
+          "type": "mcq_concept",
+          "difficulty": "easy",
+          "question": "What was the enhanced for loop (for-each) introduced in?",
+          "options": {
+            "a": "JDK 1.0",
+            "b": "JDK 1.5",
+            "c": "JDK 2.0",
+            "d": "JDK 1.8"
+          },
+          "answer": "b",
+          "explanation": "The enhanced for loop (for-each) was introduced in JDK 1.5. Your lecture specifically states this."
+        },
+        {
+          "id": "L5_MCQ_C_008",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "What actually happens when you write: int[] copy = original;",
+          "options": {
+            "a": "Creates a new independent copy of the array",
+            "b": "Copies each element one by one",
+            "c": "Both variables point to the same array in memory — only one array exists",
+            "d": "Compile error"
+          },
+          "answer": "c",
+          "explanation": "= copies the REFERENCE (memory address), not the data. Both variables now point to the same single array. Change one — changes both."
+        },
+        {
+          "id": "L5_MCQ_C_009",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "Which of these correctly copies an array independently in ONE line?",
+          "options": {
+            "a": "int[] copy = original;",
+            "b": "int[] copy = original.copy();",
+            "c": "int[] copy = Arrays.copyOf(original, original.length);",
+            "d": "int[] copy = new int[](original);"
+          },
+          "answer": "c",
+          "explanation": "Arrays.copyOf(original, original.length) creates a true independent copy. Requires import java.util.Arrays."
+        },
+        {
+          "id": "L5_MCQ_C_010",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "When can you NOT use an enhanced for loop?",
+          "options": {
+            "a": "When the array has doubles",
+            "b": "When the array has more than 10 elements",
+            "c": "When you need the index, traverse in reverse, or modify elements",
+            "d": "When using int arrays"
+          },
+          "answer": "c",
+          "explanation": "Enhanced for loop reads sequentially without index. Use regular for when: you need the index number, traverse backwards, or need to modify array elements."
+        },
+        {
+          "id": "L5_MCQ_C_011",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "What import is required for Arrays.copyOf()?",
+          "options": {
+            "a": "import java.lang.Arrays;",
+            "b": "No import needed",
+            "c": "import java.util.Arrays;",
+            "d": "import java.io.Arrays;"
+          },
+          "answer": "c",
+          "explanation": "Arrays class is in java.util package: import java.util.Arrays; This is required before using Arrays.copyOf()."
+        },
+        {
+          "id": "L5_MCQ_C_012",
+          "type": "mcq_concept",
+          "difficulty": "hard",
+          "question": "What does int[] values = new int[5] do in one line?",
+          "options": {
+            "a": "Only declares the variable",
+            "b": "Only creates the array in memory",
+            "c": "Declares the variable, creates the array object, and assigns the reference to the variable",
+            "d": "Creates 5 separate int variables"
+          },
+          "answer": "c",
+          "explanation": "Three things happen: 1) declares the array reference variable 'values', 2) creates the array object in memory with new int[5], 3) assigns the reference (address) to 'values'."
+        },
+        {
+          "id": "L5_MCQ_O_001",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint[] arr = new int[5];\nSystem.out.println(arr[0]);",
+          "options": {
+            "a": "null",
+            "b": "undefined",
+            "c": "Error",
+            "d": "0"
+          },
+          "answer": "d",
+          "explanation": "int arrays are initialized to 0 by default. arr[0] = 0."
+        },
+        {
+          "id": "L5_MCQ_O_002",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint[] arr = {10, 20, 30, 40, 50};\nSystem.out.println(arr[2]);",
+          "options": {
+            "a": "20",
+            "b": "10",
+            "c": "30",
+            "d": "40"
+          },
+          "answer": "c",
+          "explanation": "Index 0=10, 1=20, 2=30. arr[2] = 30."
+        },
+        {
+          "id": "L5_MCQ_O_003",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint[] arr = {10, 20, 30};\nSystem.out.println(arr.length);",
+          "options": {
+            "a": "2",
+            "b": "30",
+            "c": "4",
+            "d": "3"
+          },
+          "answer": "d",
+          "explanation": "The array has 3 elements. .length returns 3. Note: no parentheses on .length."
+        },
+        {
+          "id": "L5_MCQ_O_004",
+          "type": "mcq_output",
+          "difficulty": "easy",
+          "question": "What is the output?\n\nint[] arr = {5, 10, 15, 20};\nint total = 0;\nfor (int i = 0; i < arr.length; i++) {\n    total += arr[i];\n}\nSystem.out.println(total);",
+          "options": {
+            "a": "20",
+            "b": "50",
+            "c": "15",
+            "d": "4"
+          },
+          "answer": "b",
+          "explanation": "5+10+15+20 = 50."
+        },
+        {
+          "id": "L5_MCQ_O_005",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint[] a = {1, 2, 3};\nint[] b = a;\nb[0] = 99;\nSystem.out.println(a[0]);",
+          "options": {
+            "a": "1",
+            "b": "0",
+            "c": "Error",
+            "d": "99"
+          },
+          "answer": "d",
+          "explanation": "b = a copies the REFERENCE, not data. Both a and b point to the same array. Changing b[0] changes a[0] too. Output: 99."
+        },
+        {
+          "id": "L5_MCQ_O_006",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint[] values = new int[5];\nfor (int i = 1; i < 5; i++) {\n    values[i] = i + values[i-1];\n}\nSystem.out.println(values[4]);",
+          "options": {
+            "a": "4",
+            "b": "10",
+            "c": "6",
+            "d": "16"
+          },
+          "answer": "b",
+          "explanation": "values[1]=1+0=1, values[2]=2+1=3, values[3]=3+3=6, values[4]=4+6=10."
+        },
+        {
+          "id": "L5_MCQ_O_007",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint[] values = new int[5];\nfor (int i = 1; i < 5; i++) {\n    values[i] = i + values[i-1];\n}\nvalues[0] = values[1] + values[4];\nSystem.out.println(values[0]);",
+          "options": {
+            "a": "1",
+            "b": "0",
+            "c": "11",
+            "d": "10"
+          },
+          "answer": "c",
+          "explanation": "After loop: values={0,1,3,6,10}. values[0] = values[1] + values[4] = 1 + 10 = 11."
+        },
+        {
+          "id": "L5_MCQ_O_008",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\ndouble[] myList = {10.5, 20.3, 30.7, 40.1, 50.9};\ndouble total = 0;\nfor (double val : myList) {\n    total += val;\n}\nSystem.out.println(total);",
+          "options": {
+            "a": "50.9",
+            "b": "101.8",
+            "c": "152.5",
+            "d": "5"
+          },
+          "answer": "c",
+          "explanation": "10.5+20.3+30.7+40.1+50.9 = 152.5."
+        },
+        {
+          "id": "L5_MCQ_O_009",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint[] myList = {10, 20, 30, 40, 50};\nint temp = myList[0];\nfor (int i = 1; i < myList.length; i++) {\n    myList[i-1] = myList[i];\n}\nmyList[myList.length-1] = temp;\nSystem.out.println(myList[0] + \" \" + myList[4]);",
+          "options": {
+            "a": "10 50",
+            "b": "50 10",
+            "c": "20 10",
+            "d": "10 20"
+          },
+          "answer": "c",
+          "explanation": "Shift left: {20,30,40,50,10}. myList[0]=20, myList[4]=10. Output: 20 10."
+        },
+        {
+          "id": "L5_MCQ_O_010",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint[] arr = {5, 3, 8, 1, 9};\nint max = arr[0];\nfor (int i = 1; i < arr.length; i++) {\n    if (arr[i] > max) {\n        max = arr[i];\n    }\n}\nSystem.out.println(max);",
+          "options": {
+            "a": "5",
+            "b": "1",
+            "c": "8",
+            "d": "9"
+          },
+          "answer": "d",
+          "explanation": "Start max=5. Compare 3(no), 8>5(max=8), 1(no), 9>8(max=9). Final max=9."
+        },
+        {
+          "id": "L5_MCQ_O_011",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nint[] arr = {1, 2, 3, 4};\nfor (int val : arr) {\n    val = 0;\n}\nSystem.out.println(arr[0] + \" \" + arr[1]);",
+          "options": {
+            "a": "0 0",
+            "b": "1 2",
+            "c": "Error",
+            "d": "0 2"
+          },
+          "answer": "b",
+          "explanation": "Enhanced for loop variable 'val' is a LOCAL COPY. Assigning 0 to val does NOT change the actual array. arr stays {1,2,3,4}. Output: 1 2."
+        },
+        {
+          "id": "L5_MCQ_O_012",
+          "type": "mcq_output",
+          "difficulty": "hard",
+          "question": "What is the output?\n\nimport java.util.Arrays;\nint[] original = {2, 4, 6};\nint[] copy = Arrays.copyOf(original, original.length);\ncopy[0] = 999;\nSystem.out.println(original[0] + \" \" + copy[0]);",
+          "options": {
+            "a": "999 999",
+            "b": "2 2",
+            "c": "999 2",
+            "d": "2 999"
+          },
+          "answer": "d",
+          "explanation": "Arrays.copyOf creates a TRUE independent copy. Changing copy[0] to 999 does NOT affect original. original[0]=2, copy[0]=999."
+        },
+        {
+          "id": "L5_MCQ_E_001",
+          "type": "mcq_error",
+          "difficulty": "easy",
+          "question": "What is the error?\n\nint[] numbers = new int[5];\nnumbers[5] = 10;",
+          "options": {
+            "a": "int[] is wrong declaration",
+            "b": "ArrayIndexOutOfBoundsException — valid indices are 0-4, index 5 does not exist",
+            "c": "new int[5] should be new int[6]",
+            "d": "Nothing is wrong"
+          },
+          "answer": "b",
+          "explanation": "Array of size 5 has indices 0 to 4. Index 5 is out of bounds. Causes ArrayIndexOutOfBoundsException at runtime."
+        },
+        {
+          "id": "L5_MCQ_E_002",
+          "type": "mcq_error",
+          "difficulty": "hard",
+          "question": "What is the error?\n\ndouble[] myList;\nmyList = {1.9, 2.9, 3.4};",
+          "options": {
+            "a": "Wrong data type",
+            "b": "Cannot split shorthand array initializer — must declare, create, and initialize in ONE statement",
+            "c": "Missing new keyword",
+            "d": "Array size not specified"
+          },
+          "answer": "b",
+          "explanation": "Shorthand initializer {1.9, 2.9, 3.4} must be used in the same statement as declaration. Must be: double[] myList = {1.9, 2.9, 3.4};"
+        },
+        {
+          "id": "L5_MCQ_E_003",
+          "type": "mcq_error",
+          "difficulty": "hard",
+          "question": "A developer wants to copy array 'original' to 'copy' independently but writes:\n\nint[] copy = original;\ncopy[0] = 99;\n// Expects original[0] to still be the old value\n\nWhat is wrong?",
+          "options": {
+            "a": "Nothing is wrong",
+            "b": "copy should be declared as double[]",
+            "c": "= copies the reference not the data — both point to same array, original[0] is also 99",
+            "d": "Need to use new keyword"
+          },
+          "answer": "c",
+          "explanation": "= only copies the reference (memory address). Use a loop, Arrays.copyOf(), or .clone() to create a true independent copy."
+        },
+        {
+          "id": "L5_CODE_001",
+          "type": "code_write",
+          "difficulty": "easy",
+          "question": "Write a Java program that:\n- Creates an int array of size 5 using Scanner input\n- Prints all elements using a for loop with their index",
+          "model_answer": "import java.util.Scanner;\npublic class ArrayInput {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int[] arr = new int[5];\n        for (int i = 0; i < arr.length; i++) {\n            arr[i] = sc.nextInt();\n        }\n        for (int i = 0; i < arr.length; i++) {\n            System.out.println(\"Index \" + i + \": \" + arr[i]);\n        }\n    }\n}"
+        },
+        {
+          "id": "L5_CODE_002",
+          "type": "code_write",
+          "difficulty": "easy",
+          "question": "Write a Java program that:\n- Creates array {3, 7, 1, 9, 4, 6, 2}\n- Finds and prints the maximum value\n- Uses the 'assume first is max' technique",
+          "model_answer": "public class FindMax {\n    public static void main(String[] args) {\n        int[] arr = {3, 7, 1, 9, 4, 6, 2};\n        int max = arr[0];\n        for (int i = 1; i < arr.length; i++) {\n            if (arr[i] > max) {\n                max = arr[i];\n            }\n        }\n        System.out.println(\"Maximum: \" + max);\n    }\n}"
+        },
+        {
+          "id": "L5_CODE_003",
+          "type": "code_write",
+          "difficulty": "easy",
+          "question": "Write a Java program that:\n- Creates array {72.5, 68.0, 75.3, 70.1, 69.8}\n- Calculates the average using enhanced for loop\n- Prints the number of elements and the average",
+          "model_answer": "public class Average {\n    public static void main(String[] args) {\n        double[] temps = {72.5, 68.0, 75.3, 70.1, 69.8};\n        double total = 0;\n        for (double t : temps) {\n            total += t;\n        }\n        double avg = total / temps.length;\n        System.out.println(\"Count: \" + temps.length);\n        System.out.println(\"Average: \" + avg);\n    }\n}"
+        },
+        {
+          "id": "L5_CODE_004",
+          "type": "code_write",
+          "difficulty": "hard",
+          "question": "Write a Java program that:\n- Creates array {10, 20, 30, 40, 50}\n- Makes a correct INDEPENDENT copy using a loop\n- Changes copy[0] to 999\n- Prints both original[0] and copy[0] to prove they are independent",
+          "model_answer": "public class ArrayCopy {\n    public static void main(String[] args) {\n        int[] original = {10, 20, 30, 40, 50};\n        int[] copy = new int[original.length];\n        for (int i = 0; i < original.length; i++) {\n            copy[i] = original[i];\n        }\n        copy[0] = 999;\n        System.out.println(\"original[0]: \" + original[0]);\n        System.out.println(\"copy[0]: \" + copy[0]);\n    }\n}"
+        },
+        {
+          "id": "L5_CODE_005",
+          "type": "code_write",
+          "difficulty": "hard",
+          "question": "Write a Java program that:\n- Creates array {10, 20, 30, 40, 50}\n- Shifts all elements LEFT (first element goes to last position)\n- Prints the result: should be {20, 30, 40, 50, 10}",
+          "model_answer": "public class ShiftLeft {\n    public static void main(String[] args) {\n        int[] arr = {10, 20, 30, 40, 50};\n        int temp = arr[0];\n        for (int i = 1; i < arr.length; i++) {\n            arr[i-1] = arr[i];\n        }\n        arr[arr.length - 1] = temp;\n        for (int i = 0; i < arr.length; i++) {\n            System.out.print(arr[i] + \" \");\n        }\n    }\n}"
+        }
+      ]
+    }
+  ]
+}
