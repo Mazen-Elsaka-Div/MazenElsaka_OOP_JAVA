@@ -1920,3 +1920,60 @@ body {
   box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
   filter: brightness(1.1);
 }
+
+/* ─── MOBILE RESPONSIVENESS FOR NEW FEATURES ─── */
+@media (max-width: 640px) {
+  /* Flashcards Responsive */
+  .fc-scene {
+    height: 320px;
+    margin-bottom: 20px;
+  }
+  .fc-face {
+    padding: 20px;
+  }
+  .fc-question-text {
+    font-size: 1.05rem;
+    margin: 10px 0;
+  }
+  .fc-answer-text {
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+  .fc-explanation {
+    font-size: 0.78rem;
+    padding: 10px 14px;
+  }
+  .fc-nav {
+    gap: 12px;
+    width: 100%;
+    justify-content: center;
+  }
+  .fc-nav-btn {
+    padding: 8px 12px;
+    font-size: 0.78rem;
+  }
+  
+  /* Resume Modal Responsive */
+  .modal-card {
+    padding: 24px 20px;
+  }
+  .modal-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .btn-modal {
+    width: 100%;
+    padding: 12px;
+  }
+  
+  /* Buttons and Progress */
+  .btn-results-flashcard {
+    width: 100%;
+    justify-content: center;
+    padding: 10px 20px;
+  }
+  .btn-flag {
+    padding: 4px 10px;
+    font-size: 0.75rem;
+  }
+}
